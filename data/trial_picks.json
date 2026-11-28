@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sat Nov 28 \u00b7 11:05 AM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 12:03 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -9407,6 +9407,27 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 9:16 AM PT",
       "recordedTs": 1795886181,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "pogoburger|KXNCAAFGAME-26NOV28LOUUK-LOU|Yes",
+      "nickname": "pogoburger",
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "eventTicker": "KXNCAAFGAME-26NOV28LOUUK",
+      "game": "Louisville vs Kentucky",
+      "backing": "Louisville",
+      "yesNo": "Yes",
+      "entry": 0.6,
+      "price": 0.34,
+      "cost": 5781.6,
+      "contracts": 9636.0,
+      "startTs": 1795885200,
+      "league": "NCAAF",
+      "bt": "Moneyline",
+      "recordedAt": "Sat Nov 28 \u00b7 12:03 PM PT",
+      "recordedTs": 1795896230,
       "status": "open",
       "result": null,
       "settledAt": null
