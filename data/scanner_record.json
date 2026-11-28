@@ -3548,7 +3548,33 @@
       "game": "Max Scherzer Next Team",
       "label": "Retires / No Team",
       "league": "MLB"
+    },
+    "ascoges|KXCHLLDPGAME-26NOV28COQDEP-COQ|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXCHLLDPGAME-26NOV28COQDEP-COQ",
+      "side": "Yes",
+      "price": 0.9864,
+      "startTs": 1795910400,
+      "firstTs": 1795906546,
+      "combo": false,
+      "status": "open",
+      "game": "Coquimbo vs Deportes Limache",
+      "label": "Coquimbo",
+      "league": "Sports"
+    },
+    "pogoburger|KXNCAAFGAME-26NOV28AUBALA-AUB|No": {
+      "capper": "pogoburger",
+      "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
+      "side": "No",
+      "price": 0.83,
+      "startTs": 1795912200,
+      "firstTs": 1795906546,
+      "combo": false,
+      "status": "open",
+      "game": "Auburn vs Alabama",
+      "label": "Auburn",
+      "league": "NCAAF"
     }
   },
-  "updatedTs": 1795903018
+  "updatedTs": 1795906546
 }

@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sat Nov 28 \u00b7 1:56 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 2:55 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -7475,9 +7475,9 @@
       "bt": "Spread",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 2:55 PM PT"
     },
     {
       "id": "Davmjxn|KXNCAAFSPREAD-26NOV28KSUISU-ISU5|No",
@@ -7496,9 +7496,9 @@
       "bt": "Spread",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 2:55 PM PT"
     },
     {
       "id": "Davmjxn|KXNCAAFSPREAD-26NOV28LIBMOSU-LIB18|No",
@@ -7517,9 +7517,9 @@
       "bt": "Spread",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 2:55 PM PT"
     },
     {
       "id": "Davmjxn|KXNCAAFTOTAL-26NOV28MICHOSU-38|Yes",
@@ -9470,6 +9470,48 @@
       "bt": "Other",
       "recordedAt": "Sat Nov 28 \u00b7 12:58 PM PT",
       "recordedTs": 1795899527,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "ascoges|KXCHLLDPGAME-26NOV28COQDEP-COQ|Yes",
+      "nickname": "ascoges",
+      "ticker": "KXCHLLDPGAME-26NOV28COQDEP-COQ",
+      "eventTicker": "KXCHLLDPGAME-26NOV28COQDEP",
+      "game": "Coquimbo vs Deportes Limache",
+      "backing": "Coquimbo",
+      "yesNo": "Yes",
+      "entry": 0.9864,
+      "price": 1.0,
+      "cost": 3396.27,
+      "contracts": 3443.0,
+      "startTs": 1795910400,
+      "league": "Sports",
+      "bt": "Moneyline",
+      "recordedAt": "Sat Nov 28 \u00b7 2:55 PM PT",
+      "recordedTs": 1795906546,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "pogoburger|KXNCAAFGAME-26NOV28AUBALA-AUB|No",
+      "nickname": "pogoburger",
+      "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
+      "eventTicker": "KXNCAAFGAME-26NOV28AUBALA",
+      "game": "Auburn vs Alabama",
+      "backing": "Auburn",
+      "yesNo": "No",
+      "entry": 0.7779,
+      "price": 0.83,
+      "cost": 8920.66,
+      "contracts": 11468.0,
+      "startTs": 1795912200,
+      "league": "NCAAF",
+      "bt": "Moneyline",
+      "recordedAt": "Sat Nov 28 \u00b7 2:55 PM PT",
+      "recordedTs": 1795906546,
       "status": "open",
       "result": null,
       "settledAt": null

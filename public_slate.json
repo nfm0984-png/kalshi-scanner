@@ -1,22 +1,31 @@
 {
   "source": "kalshi",
-  "ts": 1795904258,
-  "updatedAt": "Sat Nov 28 \u00b7 2:17 PM PT",
+  "ts": 1795907861,
+  "updatedAt": "Sat Nov 28 \u00b7 3:17 PM PT",
   "picks": [
+    {
+      "ticker": "KXCHLLDPGAME-26NOV28COQDEP-COQ",
+      "yesNo": "Yes",
+      "side": "Coquimbo",
+      "game": "Coquimbo vs Deportes Limache",
+      "startTs": 1795910400,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
+      "yesNo": "No",
+      "side": "Auburn",
+      "game": "Auburn vs Alabama",
+      "startTs": 1795912200,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG",
       "yesNo": "Yes",
       "side": "Stays with New York G or Retires",
       "game": "Kayvon Thibodeaux's Next Team",
-      "startTs": 1796137200,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLNEXTTEAM-26BTHOMAS7-JAC",
-      "yesNo": "Yes",
-      "side": "Jacksonville",
-      "game": "Brian Thomas Jr. Next Team",
       "startTs": 1796137200,
       "bt": "Other",
       "n": 1
