@@ -3474,10 +3474,11 @@
       "startTs": 1795885200,
       "firstTs": 1795881492,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Michigan vs Ohio St.: Total Points",
       "label": "Over 37.5 points",
-      "league": "NCAAF"
+      "league": "NCAAF",
+      "gradedTs": 1795899527
     },
     "DTWD|KXNCAAFTOTAL-26NOV28USMODU-49|No": {
       "capper": "DTWD",
@@ -3487,10 +3488,11 @@
       "startTs": 1795888800,
       "firstTs": 1795881492,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Southern Miss vs Old Dominion: Total Points",
       "label": "Over 48.5 points",
-      "league": "NCAAF"
+      "league": "NCAAF",
+      "gradedTs": 1795899527
     },
     "DTWD|KXNCAAFSPREAD-26NOV28ARMYRICE-ARMY5|No": {
       "capper": "DTWD",
@@ -3517,7 +3519,33 @@
       "game": "Moreirense vs Santa Clara Azores",
       "label": "Santa Clara Azores",
       "league": "Soccer"
+    },
+    "ascoges|KXSERIEAGAME-26NOV28INTGEN-INT|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
+      "side": "Yes",
+      "price": 0.9781,
+      "startTs": 1795905900,
+      "firstTs": 1795899527,
+      "combo": false,
+      "status": "open",
+      "game": "Inter vs Genoa",
+      "label": "Inter",
+      "league": "Soccer"
+    },
+    "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes": {
+      "capper": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26MSCHERZER31-NONE",
+      "side": "Yes",
+      "price": 0.86,
+      "startTs": 1796310000,
+      "firstTs": 1795899527,
+      "combo": false,
+      "status": "open",
+      "game": "Max Scherzer Next Team",
+      "label": "Retires / No Team",
+      "league": "MLB"
     }
   },
-  "updatedTs": 1795896230
+  "updatedTs": 1795899527
 }

@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sat Nov 28 \u00b7 12:03 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 12:58 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -881,9 +881,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 21 \u00b7 7:29 AM PT",
       "recordedTs": 1795274994,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
     },
     {
       "id": "coachlord66|KXNCAAFSPREAD-26NOV21TXAMOKLA-OKLA4|Yes",
@@ -7391,9 +7391,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
     },
     {
       "id": "Davmjxn|KXNCAAFGAME-26NOV28MICHOSU-OSU|Yes",
@@ -7412,9 +7412,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
     },
     {
       "id": "Davmjxn|KXNCAAFSPREAD-26NOV27MINNWIS-WIS8|No",
@@ -7538,9 +7538,9 @@
       "bt": "Totals",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
     },
     {
       "id": "Davmjxn|KXNFLSPREAD-26NOV25GBLAR-LAR3|No",
@@ -7685,9 +7685,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
     },
     {
       "id": "parspectives|KXNFLGAME-26NOV29SEASF-SF|Yes",
@@ -9407,9 +9407,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 9:16 AM PT",
       "recordedTs": 1795886181,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
     },
     {
       "id": "pogoburger|KXNCAAFGAME-26NOV28LOUUK-LOU|Yes",
@@ -9428,6 +9428,48 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 12:03 PM PT",
       "recordedTs": 1795896230,
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 12:58 PM PT"
+    },
+    {
+      "id": "ascoges|KXSERIEAGAME-26NOV28INTGEN-INT|Yes",
+      "nickname": "ascoges",
+      "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
+      "eventTicker": "KXSERIEAGAME-26NOV28INTGEN",
+      "game": "Inter vs Genoa",
+      "backing": "Inter",
+      "yesNo": "Yes",
+      "entry": 0.9781,
+      "price": 1.0,
+      "cost": 1846.64,
+      "contracts": 1888.0,
+      "startTs": 1795905900,
+      "league": "Soccer",
+      "bt": "Moneyline",
+      "recordedAt": "Sat Nov 28 \u00b7 12:58 PM PT",
+      "recordedTs": 1795899527,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+      "nickname": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26MSCHERZER31-NONE",
+      "eventTicker": "KXMLBNEXTTEAM-26MSCHERZER31",
+      "game": "Max Scherzer Next Team",
+      "backing": "Retires / No Team",
+      "yesNo": "Yes",
+      "entry": 0.804,
+      "price": 0.86,
+      "cost": 1677.16,
+      "contracts": 2086.0,
+      "startTs": 1796310000,
+      "league": "MLB",
+      "bt": "Other",
+      "recordedAt": "Sat Nov 28 \u00b7 12:58 PM PT",
+      "recordedTs": 1795899527,
       "status": "open",
       "result": null,
       "settledAt": null

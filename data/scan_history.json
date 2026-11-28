@@ -1,6 +1,23 @@
 {
-  "updatedAt": "Sat Nov 28 \u00b7 12:03 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 12:58 PM PT",
   "scans": [
+    {
+      "ts": 1795899527,
+      "at": "Sat Nov 28 \u00b7 12:58 PM PT",
+      "names": 180,
+      "newFollows": [],
+      "followed": 100,
+      "target": 100,
+      "openPicks": 5,
+      "ids": [
+        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
+        "KXSERIEAGAME-26NOV28INTGEN-INT|Yes",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795896230,
       "at": "Sat Nov 28 \u00b7 12:03 PM PT",
@@ -926,34 +943,6 @@
         "KXNFLSPREAD-26NOV25GBLAR-LAR3|No",
         "KXNFLTOTAL-26NOV25GBLAR-44|No",
         "KXMVECROSSCATEGORY-S2026IMEXQNUCNMYNCR2F-2JRARNROM|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes"
-      ]
-    },
-    {
-      "ts": 1795640926,
-      "at": "Wed Nov 25 \u00b7 1:08 PM PT",
-      "names": 874,
-      "newFollows": [
-        "empiremaker70",
-        "Confubae",
-        "Onepunchpanda"
-      ],
-      "followed": 72,
-      "target": 100,
-      "openPicks": 13,
-      "ids": [
-        "KXMVECROSSCATEGORY-S2026T2SUBIIENLUDKS47-AZMF7MT76|Yes",
-        "KXNCAAMBGAME-26NOV25MISSARIZ-ARIZ|Yes",
-        "KXMVECROSSCATEGORY-S20264HOX6JL3HWJVL2V4-RX76GJSHJ|Yes",
-        "KXNCAAMBSPREAD-26NOV25MEMPSU-MEM4|No",
-        "KXWTACHALLENGERMATCH-26NOV25IPERIE-RIE|Yes",
-        "KXUCLGAME-26NOV25SPOMUN-MUN|Yes",
-        "KXNCAAMBSPREAD-26NOV25CONNDUKE-DUKE2|No",
-        "KXNBAGAME-26NOV25MINOKC-MIN|Yes",
-        "KXMVECROSSCATEGORY-S2026C4QGZXXNFRL42WUR-OTECSUBXP|Yes",
-        "KXMVECROSSCATEGORY-S2026CZZGGFKBLHD5QAKN-WK5FZXCNB|Yes",
-        "KXNFLSPREAD-26NOV25GBLAR-LAR3|No",
-        "KXNFLGAME-26NOV27DENPIT-DEN|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes"
       ]
     }
