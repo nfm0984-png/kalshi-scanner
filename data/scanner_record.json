@@ -1352,8 +1352,9 @@
       "startTs": 1795476600,
       "firstTs": 1795467369,
       "combo": true,
-      "status": "open",
-      "seeded": true
+      "status": "win",
+      "seeded": true,
+      "gradedTs": 1795903018
     },
     "WorkerTrader|KXSERIEAGAME-26NOV23MONFIO-FIO|No": {
       "capper": "WorkerTrader",
@@ -3502,10 +3503,11 @@
       "startTs": 1795892400,
       "firstTs": 1795881492,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Army vs Rice: Spread",
       "label": "Army wins by over 4.5 points",
-      "league": "NCAAF"
+      "league": "NCAAF",
+      "gradedTs": 1795903018
     },
     "ascoges|KXLIGAPORTUGALGAME-26NOV28MORSCL-SCL|Yes": {
       "capper": "ascoges",
@@ -3515,10 +3517,11 @@
       "startTs": 1795890600,
       "firstTs": 1795886181,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Moreirense vs Santa Clara Azores",
       "label": "Santa Clara Azores",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1795903018
     },
     "ascoges|KXSERIEAGAME-26NOV28INTGEN-INT|Yes": {
       "capper": "ascoges",
@@ -3547,5 +3550,5 @@
       "league": "MLB"
     }
   },
-  "updatedTs": 1795899527
+  "updatedTs": 1795903018
 }
