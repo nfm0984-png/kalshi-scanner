@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1795982604,
-  "updatedAt": "Sun Nov 29 \u00b7 12:03 PM PT",
+  "ts": 1795986059,
+  "updatedAt": "Sun Nov 29 \u00b7 1:00 PM PT",
   "picks": [
     {
       "ticker": "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5",
@@ -22,21 +22,21 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
+      "yesNo": "Yes",
+      "side": "Baltimore",
+      "game": "Baltimore vs Houston",
+      "startTs": 1795975200,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN11",
       "yesNo": "No",
       "side": "Cincinnati wins by over 10.5 points",
       "game": "New Orleans vs Cincinnati: Spread",
       "startTs": 1795975200,
       "bt": "Spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXELITESERIENGAME-26NOV29VIKVIF-VIK",
-      "yesNo": "Yes",
-      "side": "Viking",
-      "game": "Viking vs Valerenga",
-      "startTs": 1795986900,
-      "bt": "Moneyline",
       "n": 1
     },
     {
