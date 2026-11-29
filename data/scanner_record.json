@@ -3560,10 +3560,11 @@
       "startTs": 1795910400,
       "firstTs": 1795906546,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Coquimbo vs Deportes Limache",
       "label": "Coquimbo",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1795921236
     },
     "pogoburger|KXNCAAFGAME-26NOV28AUBALA-AUB|No": {
       "capper": "pogoburger",
@@ -3590,7 +3591,33 @@
       "game": "Philadelphia vs Houston",
       "label": "Houston",
       "league": "NBA"
+    },
+    "ippeiarbs|KXCOACHOUTMLB-26DEC01-TVIT|No": {
+      "capper": "ippeiarbs",
+      "ticker": "KXCOACHOUTMLB-26DEC01-TVIT",
+      "side": "No",
+      "price": 1.0,
+      "startTs": 1796137200,
+      "firstTs": 1795921236,
+      "combo": false,
+      "status": "open",
+      "game": "Pro Baseball: Managers Out",
+      "label": "Tony Vitello",
+      "league": "Sports"
+    },
+    "ippeiarbs|KXCOACHOUTMLB-26DEC01-MQUA|No": {
+      "capper": "ippeiarbs",
+      "ticker": "KXCOACHOUTMLB-26DEC01-MQUA",
+      "side": "No",
+      "price": 1.0,
+      "startTs": 1796137200,
+      "firstTs": 1795921236,
+      "combo": false,
+      "status": "open",
+      "game": "Pro Baseball: Managers Out",
+      "label": "Matt Quatraro",
+      "league": "Sports"
     }
   },
-  "updatedTs": 1795915638
+  "updatedTs": 1795921236
 }

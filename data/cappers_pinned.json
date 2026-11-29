@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Sat Nov 28 \u00b7 5:27 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 7:00 PM PT",
   "target": 100,
   "note": "Best Cappers is a rotating top 100 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -162,16 +162,16 @@
       "addedAt": "2026-11-22"
     },
     {
-      "nickname": "door.whale",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-21"
-    },
-    {
       "nickname": "bernardHFT",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-26"
+    },
+    {
+      "nickname": "door.whale",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-21"
     },
     {
       "nickname": "iluminado",
@@ -294,16 +294,16 @@
       "addedAt": "2026-11-22"
     },
     {
-      "nickname": "grooy",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-25"
-    },
-    {
       "nickname": "CMasters3",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-27"
+    },
+    {
+      "nickname": "grooy",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-25"
     },
     {
       "nickname": "YoungGriff",
@@ -354,7 +354,7 @@
       "addedAt": "2026-11-25"
     },
     {
-      "nickname": "lockinatorr",
+      "nickname": "cheery.panda7511",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-28"
@@ -364,6 +364,18 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-24"
+    },
+    {
+      "nickname": "lockinatorr",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "brick.noon",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
     },
     {
       "nickname": "Davmjxn",
@@ -540,13 +552,13 @@
       "addedAt": "2026-11-27"
     },
     {
-      "nickname": "clintmyers",
+      "nickname": "emji.emji",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-28"
     },
     {
-      "nickname": "emji.emji",
+      "nickname": "clintmyers",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-28"
@@ -648,18 +660,6 @@
       "addedAt": "2026-11-23"
     },
     {
-      "nickname": "mild.fire",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-21"
-    },
-    {
-      "nickname": "d.palombo",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-22"
-    },
-    {
       "nickname": "BWmarkets",
       "tag": "Best Cappers",
       "source": "manual",
@@ -690,8 +690,8 @@
     "pogoburger",
     "absolute.turtle7508",
     "reluctant.fox5394",
-    "door.whale",
     "bernardHFT",
+    "door.whale",
     "iluminado",
     "yunktrader",
     "AllHunnsNo20sR10s",
@@ -712,8 +712,8 @@
     "Kyle.Ligthart",
     "gavguy",
     "nshrd",
-    "grooy",
     "CMasters3",
+    "grooy",
     "YoungGriff",
     "dear.bet",
     "direct.cottontail0920",
@@ -722,8 +722,10 @@
     "opposite.dolphin8700",
     "ChasingUnits",
     "dant",
-    "lockinatorr",
+    "cheery.panda7511",
     "Bigbone69",
+    "lockinatorr",
+    "brick.noon",
     "Davmjxn",
     "crucial.rooster5887",
     "fen.dachi",
@@ -753,8 +755,8 @@
     "Bobbyoracle",
     "biscuitshooker",
     "nskubic24",
-    "clintmyers",
     "emji.emji",
+    "clintmyers",
     "fattii",
     "international.starling4828",
     "Rev.Z",
@@ -771,8 +773,6 @@
     "jakem12",
     "Onepunchpanda",
     "bdadams",
-    "mild.fire",
-    "d.palombo",
     "BWmarkets",
     "falcon999"
   ]
