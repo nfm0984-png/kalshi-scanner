@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sat Nov 28 \u00b7 8:10 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 9:19 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -9512,9 +9512,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 2:55 PM PT",
       "recordedTs": 1795906546,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 9:19 PM PT"
     },
     {
       "id": "djcheecake|KXNBAGAME-26NOV28PHIHOU-HOU|Yes",
@@ -9575,9 +9575,9 @@
       "bt": "Combo",
       "recordedAt": "Sat Nov 28 \u00b7 5:27 PM PT",
       "recordedTs": 1795915638,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 9:19 PM PT"
     },
     {
       "id": "direct.cottontail0920|KXMVECROSSCATEGORY-S2026NN46TITFBW2EGTLL-NHBFKP3WK|Yes",
@@ -9596,9 +9596,9 @@
       "bt": "Combo",
       "recordedAt": "Sat Nov 28 \u00b7 5:27 PM PT",
       "recordedTs": 1795915638,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 9:19 PM PT"
     },
     {
       "id": "iknowballmorethanu|KXNCAAFGAME-26NOV28AUBALA-ALA|Yes",
@@ -9617,9 +9617,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 5:27 PM PT",
       "recordedTs": 1795915638,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 9:19 PM PT"
     },
     {
       "id": "direct.cottontail0920|KXNCAAFSPREAD-26NOV28AUBALA-ALA5|No",
@@ -9743,9 +9743,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 8:10 PM PT",
       "recordedTs": 1795925406,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 9:19 PM PT"
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."

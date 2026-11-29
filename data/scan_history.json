@@ -1,6 +1,26 @@
 {
-  "updatedAt": "Sat Nov 28 \u00b7 8:10 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 9:19 PM PT",
   "scans": [
+    {
+      "ts": 1795929544,
+      "at": "Sat Nov 28 \u00b7 9:19 PM PT",
+      "names": 180,
+      "newFollows": [
+        "dutch.bass",
+        "d.palombo"
+      ],
+      "followed": 100,
+      "target": 100,
+      "openPicks": 4,
+      "ids": [
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795925406,
       "at": "Sat Nov 28 \u00b7 8:10 PM PT",
@@ -882,28 +902,6 @@
       "ids": [
         "KXMVECROSSCATEGORY-S2026ZUE265OUV2S6QLHV-734SIHOSX|Yes",
         "KXMVECROSSCATEGORY-S2026E7X5H33MBIGKX7LU-XZYQRN5JD|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "KXNFLSPREAD-26NOV29WASARI-WAS7|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795670726,
-      "at": "Wed Nov 25 \u00b7 9:25 PM PT",
-      "names": 1022,
-      "newFollows": [
-        "getabrainclown",
-        "arbitrary.lovebird6719",
-        "wet.ape",
-        "flying.hare7791"
-      ],
-      "followed": 87,
-      "target": 100,
-      "openPicks": 5,
-      "ids": [
-        "KXNBAGAME-26NOV25SASPOR-SAS|Yes",
-        "KXNBAGAME-26NOV25SASPOR-POR|No",
-        "KXMVECROSSCATEGORY-S2026ZUE265OUV2S6QLHV-734SIHOSX|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "KXNFLSPREAD-26NOV29WASARI-WAS7|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"

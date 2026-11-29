@@ -3574,10 +3574,11 @@
       "startTs": 1795912200,
       "firstTs": 1795906546,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Auburn vs Alabama",
       "label": "Auburn",
-      "league": "NCAAF"
+      "league": "NCAAF",
+      "gradedTs": 1795929544
     },
     "djcheecake|KXNBAGAME-26NOV28PHIHOU-HOU|Yes": {
       "capper": "djcheecake",
@@ -3620,5 +3621,5 @@
       "league": "Sports"
     }
   },
-  "updatedTs": 1795925406
+  "updatedTs": 1795929544
 }

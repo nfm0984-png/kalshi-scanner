@@ -16,7 +16,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "uuqoo",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "bama0037": {
@@ -25,7 +25,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bama0037",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "jackivouce": {
@@ -34,7 +34,7 @@
       "l": 49,
       "pnl": -2078.98,
       "name": "jackivouce",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "autofade": {
@@ -43,7 +43,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "autofade",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "loyal.lion9691": {
@@ -378,7 +378,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "mild.fire",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "lebronthanos": {
@@ -397,7 +397,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "d.palombo",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "drib": {
@@ -672,7 +672,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "empiremaker70",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "confubae": {
@@ -710,7 +710,7 @@
       "l": 1,
       "pnl": 25.28,
       "name": "classic.toucan",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "firm.tip": {
@@ -719,7 +719,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "firm.tip",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "clintmyers": {
@@ -1097,13 +1097,13 @@
       "boost": false
     },
     "direct.cottontail0920": {
-      "n": 29,
-      "w": 12,
-      "l": 17,
-      "pnl": 5156.02,
+      "n": 31,
+      "w": 13,
+      "l": 18,
+      "pnl": 7300.49,
       "name": "direct.cottontail0920",
-      "ts": 1795881492,
-      "boost": false
+      "ts": 1795929544,
+      "boost": true
     },
     "alphap": {
       "n": 0,
@@ -1255,7 +1255,7 @@
       "l": 4,
       "pnl": -45.82,
       "name": "lay.pipe",
-      "ts": 1795881492,
+      "ts": 1795929544,
       "boost": false
     },
     "emji.emji": {
@@ -1302,9 +1302,18 @@
       "name": "brick.noon",
       "ts": 1795921236,
       "boost": false
+    },
+    "dutch.bass": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "dutch.bass",
+      "ts": 1795929544,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795925406,
+  "updatedTs": 1795929544,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
