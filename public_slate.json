@@ -1,14 +1,14 @@
 {
   "source": "kalshi",
-  "ts": 1795907861,
-  "updatedAt": "Sat Nov 28 \u00b7 3:17 PM PT",
+  "ts": 1795911370,
+  "updatedAt": "Sat Nov 28 \u00b7 4:16 PM PT",
   "picks": [
     {
-      "ticker": "KXCHLLDPGAME-26NOV28COQDEP-COQ",
+      "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
       "yesNo": "Yes",
-      "side": "Coquimbo",
-      "game": "Coquimbo vs Deportes Limache",
-      "startTs": 1795910400,
+      "side": "Missouri",
+      "game": "Oklahoma vs Missouri",
+      "startTs": 1795900500,
       "bt": "Moneyline",
       "n": 1
     },
@@ -18,6 +18,15 @@
       "side": "Auburn",
       "game": "Auburn vs Alabama",
       "startTs": 1795912200,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Houston",
+      "game": "Philadelphia vs Houston",
+      "startTs": 1795915800,
       "bt": "Moneyline",
       "n": 1
     },

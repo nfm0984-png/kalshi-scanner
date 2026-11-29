@@ -2158,7 +2158,8 @@
       "startTs": 1795897800,
       "firstTs": 1795560493,
       "combo": false,
-      "status": "open"
+      "status": "loss",
+      "gradedTs": 1795910060
     },
     "iknowballmorethanu|KXNBAREB-26NOV24DETORL-ORLWCARTER34-8|No": {
       "capper": "iknowballmorethanu",
@@ -3422,10 +3423,11 @@
       "startTs": 1795897800,
       "firstTs": 1795841621,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "USC vs UCLA",
       "label": "UCLA",
-      "league": "NCAAF"
+      "league": "NCAAF",
+      "gradedTs": 1795910060
     },
     "sej4974|KXITFMATCH-26NOV28JAVREJ-JAV|Yes": {
       "capper": "sej4974",
@@ -3574,7 +3576,20 @@
       "game": "Auburn vs Alabama",
       "label": "Auburn",
       "league": "NCAAF"
+    },
+    "djcheecake|KXNBAGAME-26NOV28PHIHOU-HOU|Yes": {
+      "capper": "djcheecake",
+      "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU",
+      "side": "Yes",
+      "price": 0.83,
+      "startTs": 1795915800,
+      "firstTs": 1795910060,
+      "combo": false,
+      "status": "open",
+      "game": "Philadelphia vs Houston",
+      "label": "Houston",
+      "league": "NBA"
     }
   },
-  "updatedTs": 1795906546
+  "updatedTs": 1795910060
 }
