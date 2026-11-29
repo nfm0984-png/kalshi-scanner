@@ -1,6 +1,27 @@
 {
-  "updatedAt": "Sat Nov 28 \u00b7 10:59 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 12:28 AM PT",
   "scans": [
+    {
+      "ts": 1795940924,
+      "at": "Sun Nov 29 \u00b7 12:28 AM PT",
+      "names": 419,
+      "newFollows": [
+        "tcsp.dad",
+        "bird.pointer",
+        "yard.work"
+      ],
+      "followed": 124,
+      "target": 200,
+      "openPicks": 5,
+      "ids": [
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795935582,
       "at": "Sat Nov 28 \u00b7 10:59 PM PT",
@@ -913,23 +934,6 @@
       "ids": [
         "KXNCAAMBGAME-26NOV26UGACIN-UGA|Yes",
         "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795706167,
-      "at": "Thu Nov 26 \u00b7 7:16 AM PT",
-      "names": 167,
-      "newFollows": [
-        "her.king.091519",
-        "TheRealJag",
-        "blond.class"
-      ],
-      "followed": 90,
-      "target": 100,
-      "openPicks": 1,
-      "ids": [
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]
