@@ -52,7 +52,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "loyal.lion9691",
-      "ts": 1795886181,
+      "ts": 1795935582,
       "boost": false
     },
     "workertrader": {
@@ -61,7 +61,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "WorkerTrader",
-      "ts": 1795886181,
+      "ts": 1795935582,
       "boost": false
     },
     "profitprofet": {
@@ -388,7 +388,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lebronthanos",
-      "ts": 1795881492,
+      "ts": 1795935582,
       "boost": false
     },
     "d.palombo": {
@@ -490,7 +490,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Contango",
-      "ts": 1795886181,
+      "ts": 1795935582,
       "boost": false
     },
     "vaaaaaaa.11": {
@@ -500,7 +500,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "VAAAAAAA.11",
-      "ts": 1795838943,
+      "ts": 1795935582,
       "boost": false
     },
     "ffun": {
@@ -546,7 +546,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "deadpoet086",
-      "ts": 1795838943,
+      "ts": 1795935582,
       "boost": false
     },
     "beaudane": {
@@ -555,7 +555,7 @@
       "l": 30,
       "pnl": 1.17,
       "name": "beaudane",
-      "ts": 1795838943,
+      "ts": 1795935582,
       "boost": true
     },
     "absolute.turtle7508": {
@@ -984,7 +984,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dry.elk1499",
-      "ts": 1795850921,
+      "ts": 1795935582,
       "boost": false
     },
     "eatingworms": {
@@ -993,7 +993,7 @@
       "l": 1,
       "pnl": 42.4,
       "name": "Eatingworms",
-      "ts": 1795875311,
+      "ts": 1795935582,
       "boost": false
     },
     "due.clay": {
@@ -1120,7 +1120,7 @@
       "l": 8,
       "pnl": -1169.55,
       "name": "l3g1a",
-      "ts": 1795886181,
+      "ts": 1795935582,
       "boost": false
     },
     "ezmoney713": {
@@ -1339,9 +1339,27 @@
       "name": "truewonder",
       "ts": 1795931258,
       "boost": false
+    },
+    "maximus2162": {
+      "n": 82,
+      "w": 45,
+      "l": 37,
+      "pnl": 362.98,
+      "name": "maximus2162",
+      "ts": 1795935582,
+      "boost": true
+    },
+    "jmoc32": {
+      "n": 4,
+      "w": 3,
+      "l": 1,
+      "pnl": 41.68,
+      "name": "jmoc32",
+      "ts": 1795935582,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795931258,
+  "updatedTs": 1795935582,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

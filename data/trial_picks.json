@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sat Nov 28 \u00b7 9:47 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 10:59 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -9764,9 +9764,30 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 9:47 PM PT",
       "recordedTs": 1795931258,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 10:59 PM PT"
+    },
+    {
+      "id": "ascoges|KXJ2LEAGUEGAME-26NOV29VEGMON-VEG|Yes",
+      "nickname": "ascoges",
+      "ticker": "KXJ2LEAGUEGAME-26NOV29VEGMON-VEG",
+      "eventTicker": "KXJ2LEAGUEGAME-26NOV29VEGMON",
+      "game": "Vegalta vs Montedio",
+      "backing": "Vegalta",
+      "yesNo": "Yes",
+      "entry": 0.9727,
+      "price": 1.0,
+      "cost": 2764.55,
+      "contracts": 2842.0,
+      "startTs": 1795939200,
+      "league": "Sports",
+      "bt": "Moneyline",
+      "recordedAt": "Sat Nov 28 \u00b7 10:59 PM PT",
+      "recordedTs": 1795935582,
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 10:59 PM PT"
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."
