@@ -1,8 +1,44 @@
 {
   "source": "kalshi",
-  "ts": 1795971340,
-  "updatedAt": "Sun Nov 29 \u00b7 8:55 AM PT",
+  "ts": 1795975004,
+  "updatedAt": "Sun Nov 29 \u00b7 9:56 AM PT",
   "picks": [
+    {
+      "ticker": "KXT20MATCH-26NOV290930GULDES-GUL",
+      "yesNo": "Yes",
+      "side": "Gulf Giants",
+      "game": "Desert Vipers vs Gulf Giants",
+      "startTs": 1795962600,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXT20MATCH-26NOV290930GULDES-DES",
+      "yesNo": "Yes",
+      "side": "Desert Vipers",
+      "game": "Desert Vipers vs Gulf Giants",
+      "startTs": 1795962600,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML",
+      "yesNo": "Yes",
+      "side": "no Atlanta wins by over 3.5 points,yes Cincinnati wins by over 1.5 points \u00b7 2-leg combo",
+      "game": "Atlanta vs Minnesota",
+      "startTs": 1795975200,
+      "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXSUPERLIGGAME-26NOV29FENERZ-FEN",
+      "yesNo": "Yes",
+      "side": "Fenerbahce",
+      "game": "Fenerbahce vs Erzurum",
+      "startTs": 1795978800,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXCOACHOUTMLB-26DEC01-TVIT",
       "yesNo": "No",

@@ -147,11 +147,11 @@
     },
     "714smith": {
       "n": 397,
-      "w": 217,
-      "l": 180,
-      "pnl": 264.11,
+      "w": 219,
+      "l": 178,
+      "pnl": 284.28,
       "name": "714Smith",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": true
     },
     "opposite.dolphin8700": {
@@ -169,7 +169,7 @@
       "l": 1,
       "pnl": -5.0,
       "name": "nshrd",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "younggriff": {
@@ -828,7 +828,7 @@
       "l": 1,
       "pnl": 424.86,
       "name": "wet.ape",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "flying.hare7791": {
@@ -939,7 +939,7 @@
       "l": 3,
       "pnl": -41.33,
       "name": "gradysue",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "holmeswand": {
@@ -948,16 +948,16 @@
       "l": 1,
       "pnl": -19.99,
       "name": "HolmesWand",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "governing.dinosaur": {
       "n": 17,
-      "w": 10,
-      "l": 7,
-      "pnl": 33.09,
+      "w": 9,
+      "l": 8,
+      "pnl": -25.95,
       "name": "governing.dinosaur",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "harsh.aid": {
@@ -1057,7 +1057,7 @@
       "l": 3,
       "pnl": -126.0,
       "name": "crucial.rooster5887",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "fjuarez7": {
@@ -1183,7 +1183,7 @@
       "l": 11,
       "pnl": -4.07,
       "name": "Ajp9211",
-      "ts": 1795896230,
+      "ts": 1795974075,
       "boost": false
     },
     "nskubic24": {
@@ -1465,9 +1465,45 @@
       "name": "brettlin",
       "ts": 1795970545,
       "boost": false
+    },
+    "glowing.fern7609": {
+      "n": 6,
+      "w": 3,
+      "l": 3,
+      "pnl": -2031.83,
+      "name": "glowing.fern7609",
+      "ts": 1795974075,
+      "boost": false
+    },
+    "jimj": {
+      "n": 90,
+      "w": 38,
+      "l": 52,
+      "pnl": -165.31,
+      "name": "jimj",
+      "ts": 1795974075,
+      "boost": false
+    },
+    "c00rsc0nsumer": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -20.0,
+      "name": "c00rsc0nsumer",
+      "ts": 1795974075,
+      "boost": false
+    },
+    "milouhlenkott": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "milouhlenkott",
+      "ts": 1795974075,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795970545,
+  "updatedTs": 1795974075,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

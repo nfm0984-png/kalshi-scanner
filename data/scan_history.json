@@ -1,6 +1,32 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 8:42 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 9:41 AM PT",
   "scans": [
+    {
+      "ts": 1795974075,
+      "at": "Sun Nov 29 \u00b7 9:41 AM PT",
+      "names": 433,
+      "newFollows": [
+        "jimj",
+        "glowing.fern7609",
+        "c00rsc0nsumer",
+        "milouhlenkott"
+      ],
+      "followed": 138,
+      "target": 200,
+      "openPicks": 9,
+      "ids": [
+        "KXT20MATCH-26NOV290930GULDES-GUL|Yes",
+        "KXT20MATCH-26NOV290930GULDES-DES|Yes",
+        "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
+        "KXSUPERLIGGAME-26NOV29FENERZ-FEN|Yes",
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795970545,
       "at": "Sun Nov 29 \u00b7 8:42 AM PT",
@@ -925,25 +951,6 @@
       "ids": [
         "KXNFLGAME-26NOV26CHIDET-DET|Yes",
         "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
-        "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795724160,
-      "at": "Thu Nov 26 \u00b7 12:16 PM PT",
-      "names": 172,
-      "newFollows": [
-        "caughtintheusa"
-      ],
-      "followed": 93,
-      "target": 100,
-      "openPicks": 5,
-      "ids": [
-        "KXNFLGAME-26NOV26CHIDET-DET|Yes",
-        "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
-        "KXATPCHALLENGERMATCH-26NOV26NEFWIL-NEF|Yes",
         "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
