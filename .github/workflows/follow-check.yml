@@ -1,10 +1,10 @@
 name: Kalshi follow-check
 # Starts at :25 and :50 UTC in hours when 6:30 AM–midnight PT can fall,
-# and re-checks every Best Capper's public book about every 5 minutes until
-# just before the :20 full scan. A second cron in the hour recovers when
-# GitHub delays the first job past the :18–:20 yield window (a late :30
-# start was often doing only one pass). GitHub's */5 cron is too often
-# delayed or dropped.
+# and re-checks every Best Capper's public book about every 5 minutes.
+# Full scans now run at :00 and :30 (with :10/:40 backups) in their own
+# concurrency group, so this loop can run alongside a scan without evicting it.
+# A second cron in the hour recovers when GitHub delays the first job.
+# GitHub's */5 cron is too often delayed or dropped.
 # Quiet window: 12:00 AM–6:30 AM America/Los_Angeles (do not run). Cron is
 # written for PT = UTC-8 (current PST) and also fires 13:50 UTC so 6:50 AM
 # PDT is still covered after DST; an in-job America/Los_Angeles guard

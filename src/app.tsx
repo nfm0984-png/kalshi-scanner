@@ -11,7 +11,7 @@ const PAGE = "#F5F3FF";
 const GREEN = "#15803D";
 const RED = "#B91C1C";
 const AMBER = "#B45309";
-const TARGET_FOLLOW = 100;
+const TARGET_FOLLOW = 200;
 interface Last20 { dots: string; w: number; l: number; n: number; pnl: number }
 function capperDatabase(): CapperDatabase {
   const fol = DATA.following || {};

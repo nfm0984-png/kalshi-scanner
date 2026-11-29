@@ -1,19 +1,23 @@
 name: Kalshi scanner
-# :20 UTC = full hourly scan (minute :20 PT as well while the offset is whole hours).
-# 5-minute followed-checks live in follow-check.yml (hourly :30 start, loop every 5 min).
+# Full scans at :00 and :30 UTC (same minutes in PT while the offset is whole hours).
+# Backup crons at :10 and :40 recover when GitHub starts the :00/:30 job late or drops it.
+# A backup exits immediately if a full scan published in the last 25 minutes, so it
+# cannot pile onto a scan that already ran. Follow-checks live in follow-check.yml
+# (own concurrency group) and do not evict a queued full scan.
 # Scheduled runs no-op from midnight–6 AM America/Los_Angeles (DST-safe).
 # workflow_dispatch: leave mode blank (or "scan") for a full scan; "follow-check" for a light run.
 # Frontend pushes are deployed by deploy.yml, not here.
 # Manual dispatch is always allowed, including overnight.
 on:
   schedule:
-    - cron: "20 * * * *"
+    - cron: "0,30 * * * *"
+    - cron: "10,40 * * * *"
   workflow_dispatch:
     inputs:
       new_names:
         description: "How many new names to inspect (full scans only; 0 = review the queue only)"
         required: false
-        default: "30"
+        default: "100"
         type: string
       review_new:
         description: "Also inspect the newly queued names in this same full scan"
@@ -33,9 +37,11 @@ on:
 # can never evict a waiting full scan (GitHub keeps only one pending run per
 # group). The 5-minute follow-check loop runs in parallel in its own group.
 # Publishing happens in deploy.yml (dispatched below).
-# Manual and scheduled full scans use separate groups so a new hourly cron
+# Manual and scheduled full scans use separate groups so a new cron
 # cannot cancel a waiting workflow_dispatch (GitHub keeps only one pending
-# run per group). Rebase-on-push still serializes data commits.
+# run per group). Primary and backup crons share the scheduled group so
+# they never run two full scans at once; the backup then exits cheaply
+# if the primary already published. Rebase-on-push still serializes data commits.
 concurrency:
   group: kalshi-full-scan-${{ github.event_name == 'workflow_dispatch' && 'manual' || 'scheduled' }}
   cancel-in-progress: false
@@ -47,7 +53,7 @@ permissions:
 jobs:
   scan-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 90
     env:
       KALSHI_SCANNER_PASSCODE: ${{ secrets.KALSHI_SCANNER_PASSCODE }}
     steps:
@@ -69,32 +75,73 @@ jobs:
 
       - uses: actions/checkout@v4
         if: github.event_name != 'schedule' || steps.quiet.outputs.skip != '1'
+        with:
+          ref: main
+          fetch-depth: 1
+
+      # Backup cron only: if a full scan already published in the last 25 minutes,
+      # exit without scanning. Primary :00/:30 runs always proceed (outside quiet hours).
+      # Manual dispatch always proceeds. public_slate.ts is the last full-scan time
+      # (follow-checks do not update that file).
+      - name: Skip backup if a full scan just published
+        id: recent
+        if: github.event_name == 'schedule' && steps.quiet.outputs.skip != '1' && github.event.schedule == '10,40 * * * *'
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main || true
+          python3 - <<'PY'
+          import json, os, time
+          from pathlib import Path
+          p = Path("public_slate.json")
+          skip = "0"
+          age = None
+          ts = None
+          updated = ""
+          if p.exists():
+              try:
+                  d = json.loads(p.read_text())
+                  ts = int(d.get("ts") or 0)
+                  updated = str(d.get("updatedAt") or "")
+                  if ts:
+                      age = time.time() - ts
+                      if 0 <= age < 25 * 60:
+                          skip = "1"
+              except Exception as e:
+                  print("could not read public_slate.json:", e)
+          if skip == "1":
+              print("Backup cron exiting: a full scan published %.1f minutes ago (%s)." % (age / 60.0, updated or ts))
+          else:
+              print("Backup cron will scan (last full scan age_min=%s, updatedAt=%s)." % (None if age is None else round(age / 60.0, 1), updated))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("skip=%s\n" % skip)
+          PY
 
       - uses: actions/setup-python@v5
-        if: github.event_name != 'schedule' || steps.quiet.outputs.skip != '1'
+        if: (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1') && steps.recent.outputs.skip != '1'
         with:
           python-version: "3.12"
 
       - name: Scan or followed-check
-        if: github.event_name != 'push' && (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1')
+        if: github.event_name != 'push' && (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1') && steps.recent.outputs.skip != '1'
         env:
-          NEW_NAMES: ${{ github.event.inputs.new_names || '30' }}
-          NEW_PER_SCAN: ${{ github.event.inputs.new_names || '30' }}
+          NEW_NAMES: ${{ github.event.inputs.new_names || '100' }}
+          NEW_PER_SCAN: ${{ github.event.inputs.new_names || '100' }}
+          HOURLY_CANDIDATE_BATCH: "300"
           REVIEW_NEW: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.mode != 'follow-check' && github.event.inputs.review_new) && '1' || '' }}
           KALSHI_SCAN_MODE: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'follow-check') && 'follow' || (github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *') && 'follow' || 'scan' }}
         run: |
           set -euo pipefail
           if [ "${KALSHI_SCAN_MODE}" = "follow" ] && [ "${{ github.event_name }}" = "schedule" ]; then
             MIN=$(python3 -c "from datetime import datetime, timezone; print(datetime.now(timezone.utc).minute)")
-            if [ "$MIN" -ge 18 ] && [ "$MIN" -le 22 ]; then
-              echo "Skipping the 5-minute check near :20 UTC so the hourly full scan can run."
+            if [ "$MIN" -ge 58 ] || [ "$MIN" -le 2 ] || { [ "$MIN" -ge 28 ] && [ "$MIN" -le 32 ]; }; then
+              echo "Skipping the 5-minute check near :00/:30 UTC so the full scan can run."
               mkdir -p scanner
               echo 0 > scanner/.follow_changed
               exit 0
             fi
           fi
           pip install -q cryptography
-          python scanner/scan.py
+          python -u scanner/scan.py
           if [ "${KALSHI_SCAN_MODE}" = "follow" ]; then
             echo "follow-check finished"
           else
@@ -102,7 +149,7 @@ jobs:
           fi
 
       - name: Read follow-check change flag
-        if: github.event_name != 'push' && (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1')
+        if: github.event_name != 'push' && (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1') && steps.recent.outputs.skip != '1'
         id: changed
         run: |
           set -euo pipefail

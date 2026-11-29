@@ -186,8 +186,8 @@ PINNED_TAGS = {PINNED_TAG, "My 40", "Top 10", "Following"}  # accept older badge
 def is_pin_tag(v):
     return (v or "") in PINNED_TAGS
 
-TARGET_FOLLOW = 100  # persistent top 100 of *good* cappers; manuals stay pinned
-# Best Cappers is a persistent top-100 database of official-leaderboard cappers whose public
+TARGET_FOLLOW = 200  # persistent top 200 of *good* cappers; manuals stay pinned
+# Best Cappers is a persistent top-200 database of official-leaderboard cappers whose public
 # positions or posts are viewable, official all-time profit is positive, and the
 # closed record is a real winning sample (n>=10, W>L; if n>=100 the win rate
 # must be at least 52.5%, otherwise Wilson lower bound >= 0.40) with recent
@@ -200,12 +200,13 @@ MIN_FOLLOW_LARGE_N = 100
 MIN_FOLLOW_LARGE_WR = 0.525  # n>=100 must clear 52.5% (drops coin-flip whales)
 MIN_FOLLOW_FORM_N = 5
 MIN_FOLLOW_PNL = 0.01  # any official profit > 0
-FOLLOW_WORKERS = 10  # parallel inspect in follow-check so 100 names finish in ~5 min
+FOLLOW_WORKERS = 12  # parallel inspect in follow-check so ~200 names finish in about 5–8 min
+SCAN_WORKERS = 6  # parallel inspect on the full scan so 200 pins + 200 rotates fit the job timeout
 MIN_FOLLOW_PNL_EARNER = 100000.0  # unused for follows; no-trade earners are Watching
 FOLLOW_HORIZON_DAYS = 30  # Best Cappers keeps near-term sports only, not months-out futures
 FOLLOW_HORIZON_SECS = FOLLOW_HORIZON_DAYS * 86400
-NEW_PER_SCAN_DEFAULT = 40  # hourly cron: new official-board + tape names get first claim on the candidate batch
-HOURLY_CANDIDATE_BATCH_DEFAULT = 80  # new/unreviewed + rotating actives (Best Cappers are always refreshed on top of this)
+NEW_PER_SCAN_DEFAULT = 100  # each full scan: new official-board + tape names get first claim on the candidate batch
+HOURLY_CANDIDATE_BATCH_DEFAULT = 300  # new/unreviewed + rotating actives (Best Cappers are always refreshed on top of this)
 
 
 def _env_int(name, default, lo=0, hi=200):
@@ -219,7 +220,7 @@ def _env_int(name, default, lo=0, hi=200):
 
 
 NEW_PER_SCAN = _env_int("NEW_PER_SCAN", _env_int("NEW_NAMES", NEW_PER_SCAN_DEFAULT))
-HOURLY_CANDIDATE_BATCH = _env_int("HOURLY_CANDIDATE_BATCH", HOURLY_CANDIDATE_BATCH_DEFAULT, lo=20, hi=200)
+HOURLY_CANDIDATE_BATCH = _env_int("HOURLY_CANDIDATE_BATCH", HOURLY_CANDIDATE_BATCH_DEFAULT, lo=20, hi=500)
 REVIEW_NEW = os.environ.get("REVIEW_NEW", "").strip().lower() in ("1", "true", "yes")
 SCAN_MODE = os.environ.get("KALSHI_SCAN_MODE", "scan").strip().lower()  # "scan" | "follow"
 
@@ -821,7 +822,7 @@ def reconcile_follow_list(active, pinned, cappers, people, now, log=print, rotat
         current = pinned_names(pinned)
         if current:
             pinned["lastGoodFollows"] = current
-    log("follow: %d/%d pinned%s; discovery continues every hour" % (
+    log("follow: %d/%d pinned%s; discovery continues every half hour" % (
         len(pinned["cappers"]), TARGET_FOLLOW, "" if rotate else " (list held)"))
     save_pinned_file(pinned, now)
     pinset = {nick_key(r.get("nickname") if isinstance(r, dict) else r).lower() for r in (pinned.get("cappers") or [])}
@@ -3177,18 +3178,10 @@ def best_capper_nicks(pinned, active=None):
     return names
 
 
-def refresh_active_row(http, row, people, now, mcache, ecache, log, rejected, pinned_hidden, live_cappers, cov):
-    """Refresh one active-db row. Returns ('keep', stored, live_cap) or ('drop', None, None)."""
-    nick = nick_key(row.get("nickname"))
-    if not nick:
-        return "skip", None, None
-    if nick in rejected_set(rejected) and not is_pinned(nick):
-        return "drop", None, None
-    try:
-        pages = 80 if is_pinned(nick) else 20
-        verdict = inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=pages, old=row)
-    except Exception as e:
-        log("active refresh failed %s: %s — keeping in active" % (nick, e))
+def _apply_active_verdict(nick, row, verdict, err, now, log, rejected, pinned_hidden, live_cappers, cov):
+    """Apply one inspect_visible result. Returns ('keep', stored, live_cap) or ('drop', None, None)."""
+    if err is not None:
+        log("active refresh failed %s: %s — keeping in active" % (nick, err))
         if is_pinned(nick):
             row = dict(row, pinned=True, tag=PINNED_TAG, tier=row.get("tier") or PINNED_TAG)
         live_cappers.append(dict(row, picks=row.get("picks") or []))
@@ -3221,6 +3214,64 @@ def refresh_active_row(http, row, people, now, mcache, ecache, log, rejected, pi
     live_cappers.append(cap)
     cov["activeRefreshed"] += 1
     return "keep", stored, cap
+
+
+def refresh_active_row(http, row, people, now, mcache, ecache, log, rejected, pinned_hidden, live_cappers, cov):
+    """Refresh one active-db row. Returns ('keep', stored, live_cap) or ('drop', None, None)."""
+    nick = nick_key(row.get("nickname"))
+    if not nick:
+        return "skip", None, None
+    if nick in rejected_set(rejected) and not is_pinned(nick):
+        return "drop", None, None
+    try:
+        pages = 80 if is_pinned(nick) else 20
+        verdict = inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=pages, old=row)
+        err = None
+    except Exception as e:
+        verdict, err = None, e
+    return _apply_active_verdict(nick, row, verdict, err, now, log, rejected, pinned_hidden, live_cappers, cov)
+
+
+def refresh_active_rows(rows, people, now, log, rejected, pinned_hidden, live_cappers, cov, workers=None):
+    """Refresh many active-db rows. Inspects in parallel; applies keep/drop on this thread."""
+    prepared = []
+    for row in rows:
+        nick = nick_key(row.get("nickname"))
+        if not nick:
+            continue
+        if nick in rejected_set(rejected) and not is_pinned(nick):
+            continue
+        prepared.append(row)
+    if not prepared:
+        return []
+    workers = min(max(1, workers if workers is not None else SCAN_WORKERS), len(prepared))
+
+    def _inspect(row):
+        nick = nick_key(row.get("nickname"))
+        local_http = lib.Http()
+        pages = 80 if is_pinned(nick) else 20
+        try:
+            verdict = inspect_visible(local_http, nick, now, {}, {}, people, log, trades_pages=pages, old=row)
+            return nick, row, verdict, None, local_http.calls, local_http.retries_429
+        except Exception as e:
+            return nick, row, None, e, local_http.calls, local_http.retries_429
+
+    if workers <= 1 or len(prepared) == 1:
+        results = [_inspect(row) for row in prepared]
+    else:
+        results = [None] * len(prepared)
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futs = {pool.submit(_inspect, row): i for i, row in enumerate(prepared)}
+            for fut in as_completed(futs):
+                results[futs[fut]] = fut.result()
+
+    out = []
+    for nick, row, verdict, err, calls, retries in results:
+        cov["calls"] = (cov.get("calls") or 0) + (calls or 0)
+        cov["retries429"] = (cov.get("retries429") or 0) + (retries or 0)
+        status, stored, cap = _apply_active_verdict(nick, row, verdict, err, now, log, rejected, pinned_hidden, live_cappers, cov)
+        out.append((nick, status, stored, cap))
+    return out
 
 
 def build(now=None, log=print):
@@ -3274,7 +3325,7 @@ def build(now=None, log=print):
     global DROP_COV
     DROP_COV = cov
 
-    # Hourly full scan (Noel, Nov 25 / t1071u): always refresh Best Cappers, then spend a
+    # Full scan: always refresh Best Cappers, then spend a
     # bounded candidate batch on NEW / unreviewed official-board + sports-tape names first,
     # then leftover queue, then the oldest-checked non-followed actives. Unrefreshed actives
     # are carried forward. Target ~5–15 min instead of refreshing all ~992 actives (~54 min).
@@ -3294,11 +3345,10 @@ def build(now=None, log=print):
         if k not in still_by:
             still_by[k] = {"nickname": nick, "pinned": True, "tag": PINNED_TAG, "tier": PINNED_TAG, "addedAt": today_pt(now)}
 
-    # 1) Always refresh Best Cappers (fast; the 5-min follow-check path is unchanged).
-    for nick in best_nicks:
+    # 1) Always refresh Best Cappers (parallel; the 5-min follow-check path is unchanged).
+    phase1_rows = [still_by.get(nick_key(nick)) or {"nickname": nick} for nick in best_nicks]
+    for nick, status, stored, _cap in refresh_active_rows(phase1_rows, people, now, log, rejected, pinned_hidden, live_cappers, cov):
         k = nick_key(nick)
-        row = still_by.get(k) or {"nickname": nick}
-        status, stored, _cap = refresh_active_row(http, row, people, now, mcache, ecache, log, rejected, pinned_hidden, live_cappers, cov)
         if status == "keep" and stored is not None:
             still_by[k] = stored
         elif status == "drop":
@@ -3308,7 +3358,7 @@ def build(now=None, log=print):
     log("phase 1: refreshed %d Best Cappers (activeRefreshed=%d)" % (len(best_nicks), cov["activeRefreshed"]))
 
     # 2) Discover first: enqueue new official-board / tape names at the FRONT of the queue
-    # so they are reviewed this hour, ahead of leftover older queue names and rotating actives.
+    # so they are reviewed this scan, ahead of leftover older queue names and rotating actives.
     known = known_nicks(active, queue, rejected)
     added = enqueue_new(queue, people, known, NEW_PER_SCAN, now, log, front=True)
     cov["queuedNew"] = len(added)
@@ -3347,9 +3397,9 @@ def build(now=None, log=print):
                 continue
             rot_candidates.append(row)
         rot_candidates.sort(key=lambda r: (r.get("lastChecked") or 0, (r.get("nickname") or "").lower()))
-        for row in rot_candidates[:rotate_budget]:
-            k = nick_key(row.get("nickname"))
-            status, stored, _cap = refresh_active_row(http, row, people, now, mcache, ecache, log, rejected, pinned_hidden, live_cappers, cov)
+        rot_rows = rot_candidates[:rotate_budget]
+        for nick, status, stored, _cap in refresh_active_rows(rot_rows, people, now, log, rejected, pinned_hidden, live_cappers, cov):
+            k = nick_key(nick)
             if status == "keep" and stored is not None:
                 still_by[k] = stored
             elif status == "drop":
@@ -3369,10 +3419,10 @@ def build(now=None, log=print):
     cov["namesChecked"] = (cov.get("activeRefreshed") or 0) + (cov.get("queueInspected") or 0)
     cov["newPerScan"] = NEW_PER_SCAN
     cov["reviewNew"] = bool(REVIEW_NEW)
-    log("hourly batch: Best Cappers %d, new/queue inspected %d (queued new %d), rotated actives %d, carried unrefreshed %d (budget %d)" % (
+    log("scan batch: Best Cappers %d, new/queue inspected %d (queued new %d), rotated actives %d, carried unrefreshed %d (budget %d)" % (
         len(best_nicks), queue_inspected, len(added), rotated, carried, batch))
 
-    # Manual REVIEW_NEW=1 can finish the rest of the queue in this run (not used by hourly cron).
+    # Manual REVIEW_NEW=1 can finish the rest of the queue in this run (not used by the scheduled cron).
     if REVIEW_NEW and (queue.get("cappers") or []):
         log("REVIEW_NEW: reviewing remaining %d queued names in this run" % len(queue.get("cappers") or []))
         review_queue(http, queue, active, rejected, live_cappers, people, now, mcache, ecache, cov, log, limit=None)
@@ -3409,8 +3459,8 @@ def build(now=None, log=print):
 
     # Ranked / Coming Up are built after reconcile so they only include Best Cappers picks.
     games, dropped = [], []
-    cov["calls"] = http.calls
-    cov["retries429"] = http.retries_429
+    cov["calls"] = (cov.get("calls") or 0) + http.calls
+    cov["retries429"] = (cov.get("retries429") or 0) + http.retries_429
     cov["secs"] = round(time.time() - t0, 1)
     cov["dbActive"] = len(active.get("cappers") or [])
     cov["dbQueue"] = len(queue.get("cappers") or [])
@@ -3476,7 +3526,7 @@ def build(now=None, log=print):
         "scannedAt": pt(now),
         "ts": now,
         "source": {
-            "note": "Kalshi public social + trade APIs. No official profit time series and no 30-day leaderboard exist; monthly Sports projected P&L is the stand-in for a 30-day window, weekly for 7 days. All-time profit is the profile metrics PnL (never invented). 7d/30d sports-tape profit is reconstructed only from settled public sports trades. Names come from Sports, Politics, Economics, Crypto and Mentions boards (all-time, monthly, weekly, yearly; projected PnL and volume, top 100) plus traders seen on active traditional-sports series tapes. Picks are traditional sports singles and sports combos only — esports is excluded. Hidden books, market makers, and traders with no traditional-sports activity are rejected and never rechecked, except followed Best Cappers, who stay in the active db. Visible sports traders stay in the active db even with no open pick today. Open picks come from public positions and, when the book is hidden, from public profile posts/ideas. Closed-position or settled-post W–L, ROI, and official profile-metrics profit are shown. The page lists only cappers whose positions or posts we can actually view — the watching pool is not displayed. Best Cappers is a persistent good-only database (target 100), reranked about every 5 minutes by closed-position grade, veterans first. If fewer than 100 qualify, the true count is shown. Near-term traditional-sports picks (starting within 30 days; long-dated futures are excluded) are copied when that capper’s total stake on that side of that market is at least $1,000 for a single or a combo. They are graded from official Kalshi results after settlement. New viewable cappers are still discovered every hour. Negative official profit is added to doNotPin and can never re-enter. W-L is never invented.",
+            "note": "Kalshi public social + trade APIs. No official profit time series and no 30-day leaderboard exist; monthly Sports projected P&L is the stand-in for a 30-day window, weekly for 7 days. All-time profit is the profile metrics PnL (never invented). 7d/30d sports-tape profit is reconstructed only from settled public sports trades. Names come from Sports, Politics, Economics, Crypto and Mentions boards (all-time, monthly, weekly, yearly; projected PnL and volume, top 100) plus traders seen on active traditional-sports series tapes. Picks are traditional sports singles and sports combos only — esports is excluded. Hidden books, market makers, and traders with no traditional-sports activity are rejected and never rechecked, except followed Best Cappers, who stay in the active db. Visible sports traders stay in the active db even with no open pick today. Open picks come from public positions and, when the book is hidden, from public profile posts/ideas. Closed-position or settled-post W–L, ROI, and official profile-metrics profit are shown. The page lists only cappers whose positions or posts we can actually view — the watching pool is not displayed. Best Cappers is a persistent good-only database (target 200), reranked about every 5 minutes by closed-position grade, veterans first. If fewer than 200 qualify, the true count is shown. Near-term traditional-sports picks (starting within 30 days; long-dated futures are excluded) are copied when that capper’s total stake on that side of that market is at least $1,000 for a single or a combo. They are graded from official Kalshi results after settlement. New viewable cappers are still discovered every half hour. Negative official profit is added to doNotPin and can never re-enter. W-L is never invented.",
             "periodUsed": "monthly (no 30-day board exists)",
             "coverage": cov,
             "db": {
