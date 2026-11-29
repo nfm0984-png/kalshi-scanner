@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1795922543,
-  "updatedAt": "Sat Nov 28 \u00b7 7:22 PM PT",
+  "ts": 1795926662,
+  "updatedAt": "Sat Nov 28 \u00b7 8:31 PM PT",
   "picks": [
     {
       "ticker": "KXMVECROSSCATEGORY-S2026BFO5HJBGIBXIHTJ7-5O7ASPOC2",
@@ -22,56 +22,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
-      "yesNo": "No",
-      "side": "Auburn",
-      "game": "Auburn vs Alabama",
-      "startTs": 1795912200,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA",
+      "ticker": "KXNCAAFGAME-26NOV28WASHORE-WASH",
       "yesNo": "Yes",
-      "side": "Alabama",
-      "game": "Auburn vs Alabama",
+      "side": "Washington",
+      "game": "WASH vs ORE (Nov 28)",
       "startTs": 1795912200,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28AUBALA-ALA5",
-      "yesNo": "No",
-      "side": "Alabama wins by over 4.5 points",
-      "game": "Auburn vs Alabama: Spread",
-      "startTs": 1795912200,
-      "bt": "Spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28INDCHI-IND",
-      "yesNo": "No",
-      "side": "Indiana",
-      "game": "Indiana vs Chicago",
-      "startTs": 1795914000,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
-      "yesNo": "Yes",
-      "side": "Oklahoma City",
-      "game": "Oklahoma City vs Milwaukee",
-      "startTs": 1795914000,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Houston",
-      "game": "Philadelphia vs Houston",
-      "startTs": 1795915800,
       "bt": "Moneyline",
       "n": 1
     },

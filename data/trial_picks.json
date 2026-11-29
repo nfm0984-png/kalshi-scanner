@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sat Nov 28 \u00b7 7:00 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 8:10 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -9533,9 +9533,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 3:54 PM PT",
       "recordedTs": 1795910060,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sat Nov 28 \u00b7 8:10 PM PT"
     },
     {
       "id": "iknowballmorethanu|KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ|Yes",
@@ -9638,9 +9638,9 @@
       "bt": "Spread",
       "recordedAt": "Sat Nov 28 \u00b7 7:00 PM PT",
       "recordedTs": 1795921236,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 8:10 PM PT"
     },
     {
       "id": "ippeiarbs|KXCOACHOUTMLB-26DEC01-MQUA|No",
@@ -9701,9 +9701,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 7:00 PM PT",
       "recordedTs": 1795921236,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 8:10 PM PT"
     },
     {
       "id": "regine|KXNBAGAME-26NOV28OKCMIL-OKC|Yes",
@@ -9722,6 +9722,27 @@
       "bt": "Moneyline",
       "recordedAt": "Sat Nov 28 \u00b7 7:00 PM PT",
       "recordedTs": 1795921236,
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sat Nov 28 \u00b7 8:10 PM PT"
+    },
+    {
+      "id": "tru3f0rmr|KXNCAAFGAME-26NOV28WASHORE-WASH|Yes",
+      "nickname": "tru3f0rmr",
+      "ticker": "KXNCAAFGAME-26NOV28WASHORE-WASH",
+      "eventTicker": "KXNCAAFGAME-26NOV28WASHORE",
+      "game": "WASH vs ORE (Nov 28)",
+      "backing": "Washington",
+      "yesNo": "Yes",
+      "entry": 0.3557,
+      "price": 0.46,
+      "cost": 1999.99,
+      "contracts": 5622.58,
+      "startTs": 1795912200,
+      "league": "NCAAF",
+      "bt": "Moneyline",
+      "recordedAt": "Sat Nov 28 \u00b7 8:10 PM PT",
+      "recordedTs": 1795925406,
       "status": "open",
       "result": null,
       "settledAt": null

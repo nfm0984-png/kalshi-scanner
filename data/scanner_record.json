@@ -3587,10 +3587,11 @@
       "startTs": 1795915800,
       "firstTs": 1795910060,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Philadelphia vs Houston",
       "label": "Houston",
-      "league": "NBA"
+      "league": "NBA",
+      "gradedTs": 1795925406
     },
     "ippeiarbs|KXCOACHOUTMLB-26DEC01-TVIT|No": {
       "capper": "ippeiarbs",
@@ -3619,5 +3620,5 @@
       "league": "Sports"
     }
   },
-  "updatedTs": 1795921236
+  "updatedTs": 1795925406
 }

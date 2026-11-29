@@ -1,6 +1,28 @@
 {
-  "updatedAt": "Sat Nov 28 \u00b7 7:00 PM PT",
+  "updatedAt": "Sat Nov 28 \u00b7 8:10 PM PT",
   "scans": [
+    {
+      "ts": 1795925406,
+      "at": "Sat Nov 28 \u00b7 8:10 PM PT",
+      "names": 180,
+      "newFollows": [
+        "mild.fire"
+      ],
+      "followed": 100,
+      "target": 100,
+      "openPicks": 7,
+      "ids": [
+        "KXMVECROSSCATEGORY-S2026BFO5HJBGIBXIHTJ7-5O7ASPOC2|Yes",
+        "KXMVECROSSCATEGORY-S2026NN46TITFBW2EGTLL-NHBFKP3WK|Yes",
+        "KXNCAAFGAME-26NOV28WASHORE-WASH|Yes",
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795921236,
       "at": "Sat Nov 28 \u00b7 7:00 PM PT",
@@ -884,24 +906,6 @@
         "KXMVECROSSCATEGORY-S2026ZUE265OUV2S6QLHV-734SIHOSX|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "KXNFLSPREAD-26NOV29WASARI-WAS7|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795666595,
-      "at": "Wed Nov 25 \u00b7 8:16 PM PT",
-      "names": 1019,
-      "newFollows": [
-        "spot.ship"
-      ],
-      "followed": 83,
-      "target": 100,
-      "openPicks": 4,
-      "ids": [
-        "KXNFLSPREAD-26NOV25GBLAR-LAR3|No",
-        "KXNBAGAME-26NOV25SACGSW-SAC|Yes",
-        "KXMVECROSSCATEGORY-S2026ZUE265OUV2S6QLHV-734SIHOSX|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]
     }

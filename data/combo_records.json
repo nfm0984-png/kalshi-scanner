@@ -305,7 +305,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "fattii",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "eibriham": {
@@ -324,16 +324,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "tru3f0rmr",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "kelab": {
-      "n": 1,
+      "n": 2,
       "w": 0,
-      "l": 1,
-      "pnl": -10.0,
+      "l": 2,
+      "pnl": -11.69,
       "name": "kelab",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "dimesy": {
@@ -342,7 +342,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Dimesy",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "whig": {
@@ -351,7 +351,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "whig",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "jakem12": {
@@ -360,7 +360,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "jakem12",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "bdadams": {
@@ -369,7 +369,7 @@
       "l": 1,
       "pnl": 13.4,
       "name": "bdadams",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "mild.fire": {
@@ -747,7 +747,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "ChasingUnits",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "don.tony": {
@@ -903,7 +903,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "basquetipster",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "chopchophtx": {
@@ -1020,7 +1020,7 @@
       "l": 1,
       "pnl": -5.47,
       "name": "conventional.dove4438",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "captainamerica.": {
@@ -1232,21 +1232,21 @@
       "boost": false
     },
     "arsenalcaddie": {
-      "n": 4,
+      "n": 5,
       "w": 0,
-      "l": 4,
-      "pnl": -2726.76,
+      "l": 5,
+      "pnl": -5055.89,
       "name": "ArsenalCaddie",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "imperial.deer3359": {
-      "n": 14,
-      "w": 12,
-      "l": 2,
-      "pnl": 480.21,
+      "n": 16,
+      "w": 13,
+      "l": 3,
+      "pnl": 405.19,
       "name": "imperial.deer3359",
-      "ts": 1795877962,
+      "ts": 1795925406,
       "boost": false
     },
     "lay.pipe": {
@@ -1305,6 +1305,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1795921236,
+  "updatedTs": 1795925406,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
