@@ -1,42 +1,15 @@
 {
   "source": "kalshi",
-  "ts": 1795986059,
-  "updatedAt": "Sun Nov 29 \u00b7 1:00 PM PT",
+  "ts": 1795989342,
+  "updatedAt": "Sun Nov 29 \u00b7 1:55 PM PT",
   "picks": [
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5",
+      "ticker": "KXNHLGAME-26NOV29VANBOS-BOS",
       "yesNo": "Yes",
-      "side": "no Baltimore wins by over 14.5 points,no New Orleans wins by over 10.5 points,no Indianapolis wins by over 14.5 points,no Miami wins by over 14.5 points,no Tennessee wins by over 7.5 points,yes Baltimore over 7.5 points,yes Houston over 10.5 points,yes Cincinnati over 14.5 points,yes New Orleans over 3.5 points,yes Indianapolis over 3.5 points,yes New York G over 10.5 points,yes Miami over 3.5 points,yes New York J over 10.5 points,yes Jacksonville over 14.5 points,yes Tennessee over 3.5 points \u00b7 15-leg combo",
-      "game": "Baltimore vs Houston",
-      "startTs": 1795975200,
-      "bt": "Combo",
-      "n": 1
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML",
-      "yesNo": "Yes",
-      "side": "no Atlanta wins by over 3.5 points,yes Cincinnati wins by over 1.5 points \u00b7 2-leg combo",
-      "game": "Atlanta vs Minnesota",
-      "startTs": 1795975200,
-      "bt": "Combo",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
-      "yesNo": "Yes",
-      "side": "Baltimore",
-      "game": "Baltimore vs Houston",
-      "startTs": 1795975200,
+      "side": "Boston",
+      "game": "Vancouver vs Boston",
+      "startTs": 1795989600,
       "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN11",
-      "yesNo": "No",
-      "side": "Cincinnati wins by over 10.5 points",
-      "game": "New Orleans vs Cincinnati: Spread",
-      "startTs": 1795975200,
-      "bt": "Spread",
       "n": 1
     },
     {
@@ -72,15 +45,6 @@
       "side": "Jacksonville",
       "game": "Brian Thomas Jr. Next Team",
       "startTs": 1796137200,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLBNEXTTEAM-26JCHISHOLM13-TOR",
-      "yesNo": "Yes",
-      "side": "Toronto",
-      "game": "Jazz Chisholm Jr. Next Team",
-      "startTs": 1796310000,
       "bt": "Other",
       "n": 1
     },

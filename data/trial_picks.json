@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sun Nov 29 \u00b7 12:46 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 1:42 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -9848,9 +9848,9 @@
       "bt": "Combo",
       "recordedAt": "Sun Nov 29 \u00b7 9:41 AM PT",
       "recordedTs": 1795974075,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 1:42 PM PT"
     },
     {
       "id": "king.45|KXT20MATCH-26NOV290930GULDES-DES|Yes",
@@ -9890,9 +9890,9 @@
       "bt": "Spread",
       "recordedAt": "Sun Nov 29 \u00b7 10:44 AM PT",
       "recordedTs": 1795977876,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 1:42 PM PT"
     },
     {
       "id": "Profitprofet|KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5|Yes",
@@ -9911,9 +9911,9 @@
       "bt": "Combo",
       "recordedAt": "Sun Nov 29 \u00b7 10:44 AM PT",
       "recordedTs": 1795977876,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 1:42 PM PT"
     },
     {
       "id": "ascoges|KXCZEFLGAME-26NOV29FCZSPA-SPA|Yes",
@@ -9995,9 +9995,9 @@
       "bt": "Other",
       "recordedAt": "Sun Nov 29 \u00b7 11:50 AM PT",
       "recordedTs": 1795981813,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 1:42 PM PT"
     },
     {
       "id": "Profitprofet|KXNFLGAME-26NOV29BALHOU-BAL|Yes",
@@ -10016,6 +10016,27 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 12:46 PM PT",
       "recordedTs": 1795985173,
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 1:42 PM PT"
+    },
+    {
+      "id": "Snowyweeb|KXNHLGAME-26NOV29VANBOS-BOS|Yes",
+      "nickname": "Snowyweeb",
+      "ticker": "KXNHLGAME-26NOV29VANBOS-BOS",
+      "eventTicker": "KXNHLGAME-26NOV29VANBOS",
+      "game": "Vancouver vs Boston",
+      "backing": "Boston",
+      "yesNo": "Yes",
+      "entry": 0.75,
+      "price": 0.75,
+      "cost": 4913.98,
+      "contracts": 6552.0,
+      "startTs": 1795989600,
+      "league": "NHL",
+      "bt": "Moneyline",
+      "recordedAt": "Sun Nov 29 \u00b7 1:42 PM PT",
+      "recordedTs": 1795988555,
       "status": "open",
       "result": null,
       "settledAt": null

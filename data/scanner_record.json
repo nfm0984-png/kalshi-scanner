@@ -3656,10 +3656,11 @@
       "startTs": 1795975200,
       "firstTs": 1795966828,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Tennessee vs Jacksonville",
       "label": "Tennessee",
-      "league": "NFL"
+      "league": "NFL",
+      "gradedTs": 1795988555
     },
     "glowing.fern7609|KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes": {
       "capper": "glowing.fern7609",
@@ -3669,10 +3670,11 @@
       "startTs": 1795975200,
       "firstTs": 1795974075,
       "combo": true,
-      "status": "open",
+      "status": "win",
       "game": "Atlanta vs Minnesota",
       "label": "no Atlanta wins by over 3.5 points,yes Cincinnati wins by over 1.5 points",
-      "league": "NFL"
+      "league": "NFL",
+      "gradedTs": 1795988555
     },
     "ascoges|KXSUPERLIGGAME-26NOV29FENERZ-FEN|Yes": {
       "capper": "ascoges",
@@ -3682,10 +3684,11 @@
       "startTs": 1795978800,
       "firstTs": 1795974075,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Fenerbahce vs Erzurum",
       "label": "Fenerbahce",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1795988555
     },
     "ascoges|KXCZEFLGAME-26NOV29FCZSPA-SPA|Yes": {
       "capper": "ascoges",
@@ -3738,7 +3741,20 @@
       "game": "Jazz Chisholm Jr. Next Team",
       "label": "Toronto",
       "league": "MLB"
+    },
+    "Snowyweeb|KXNHLGAME-26NOV29VANBOS-BOS|Yes": {
+      "capper": "Snowyweeb",
+      "ticker": "KXNHLGAME-26NOV29VANBOS-BOS",
+      "side": "Yes",
+      "price": 0.75,
+      "startTs": 1795989600,
+      "firstTs": 1795988555,
+      "combo": false,
+      "status": "open",
+      "game": "Vancouver vs Boston",
+      "label": "Boston",
+      "league": "NHL"
     }
   },
-  "updatedTs": 1795985173
+  "updatedTs": 1795988555
 }
