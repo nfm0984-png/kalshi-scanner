@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 3:41 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10058,9 +10058,9 @@
       "bt": "Spread",
       "recordedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
       "recordedTs": 1795992172,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 3:41 PM PT"
     },
     {
       "id": "DTWD|KXNFLTOTAL-26NOV29SEASF-41|No",
@@ -10100,9 +10100,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
       "recordedTs": 1795992172,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 3:41 PM PT"
     },
     {
       "id": "djcheecake|KXNBAGAME-26NOV29DENTOR-DEN|Yes",

@@ -378,7 +378,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "mild.fire",
-      "ts": 1795929544,
+      "ts": 1795995663,
       "boost": false
     },
     "lebronthanos": {
@@ -397,7 +397,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "d.palombo",
-      "ts": 1795929544,
+      "ts": 1795995663,
       "boost": false
     },
     "drib": {
@@ -672,7 +672,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "empiremaker70",
-      "ts": 1795929544,
+      "ts": 1795995663,
       "boost": false
     },
     "confubae": {
@@ -710,7 +710,7 @@
       "l": 1,
       "pnl": 25.28,
       "name": "classic.toucan",
-      "ts": 1795929544,
+      "ts": 1795995663,
       "boost": false
     },
     "firm.tip": {
@@ -719,7 +719,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "firm.tip",
-      "ts": 1795929544,
+      "ts": 1795995663,
       "boost": false
     },
     "clintmyers": {
@@ -1097,13 +1097,13 @@
       "boost": false
     },
     "direct.cottontail0920": {
-      "n": 31,
-      "w": 13,
-      "l": 18,
-      "pnl": 7300.49,
+      "n": 29,
+      "w": 12,
+      "l": 17,
+      "pnl": 7701.3,
       "name": "direct.cottontail0920",
-      "ts": 1795929544,
-      "boost": true
+      "ts": 1795995663,
+      "boost": false
     },
     "alphap": {
       "n": 0,
@@ -1255,7 +1255,7 @@
       "l": 4,
       "pnl": -45.82,
       "name": "lay.pipe",
-      "ts": 1795929544,
+      "ts": 1795995663,
       "boost": false
     },
     "emji.emji": {
@@ -1318,7 +1318,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Scottaholic",
-      "ts": 1795931258,
+      "ts": 1795995663,
       "boost": false
     },
     "seanlikesrice": {
@@ -1609,9 +1609,45 @@
       "name": "drysparrow",
       "ts": 1795992172,
       "boost": false
+    },
+    "loan.jazz": {
+      "n": 10,
+      "w": 3,
+      "l": 7,
+      "pnl": -54.12,
+      "name": "loan.jazz",
+      "ts": 1795995663,
+      "boost": false
+    },
+    "bdubx88": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "BDUBx88",
+      "ts": 1795995663,
+      "boost": false
+    },
+    "empirical.goldfish4569": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "empirical.goldfish4569",
+      "ts": 1795995663,
+      "boost": false
+    },
+    "thatcbrboi": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": -2.69,
+      "name": "Thatcbrboi",
+      "ts": 1795995663,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795992172,
+  "updatedTs": 1795995663,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

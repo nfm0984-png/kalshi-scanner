@@ -1,25 +1,16 @@
 {
   "source": "kalshi",
-  "ts": 1795993125,
-  "updatedAt": "Sun Nov 29 \u00b7 2:58 PM PT",
+  "ts": 1795996423,
+  "updatedAt": "Sun Nov 29 \u00b7 3:53 PM PT",
   "picks": [
     {
-      "ticker": "KXNCAAMBSPREAD-26NOV29QUCHOU-HOU31",
-      "yesNo": "No",
-      "side": "Houston wins by over 30.5 points",
-      "game": "Queens University vs Houston: Spread",
-      "startTs": 1795986000,
-      "bt": "Spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "San Francisco",
-      "game": "Seattle vs San Francisco",
+      "game": "SEA vs SF (Nov 29)",
       "startTs": 1795987500,
       "bt": "Moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNFLTOTAL-26NOV29SEASF-41",
@@ -45,15 +36,6 @@
       "side": "Denver",
       "game": "Denver vs Toronto",
       "startTs": 1795993200,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCHLLDPGAME-26NOV29UCHUA-UC",
-      "yesNo": "Yes",
-      "side": "Universidad Catolica",
-      "game": "Universidad Catolica vs Huachipato",
-      "startTs": 1795996800,
       "bt": "Moneyline",
       "n": 1
     },
