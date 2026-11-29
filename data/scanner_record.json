@@ -3533,10 +3533,11 @@
       "startTs": 1795905900,
       "firstTs": 1795899527,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Inter vs Genoa",
       "label": "Inter",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1795915638
     },
     "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes": {
       "capper": "ippeiarbs",
@@ -3591,5 +3592,5 @@
       "league": "NBA"
     }
   },
-  "updatedTs": 1795910060
+  "updatedTs": 1795915638
 }

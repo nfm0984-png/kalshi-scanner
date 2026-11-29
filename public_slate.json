@@ -1,21 +1,39 @@
 {
   "source": "kalshi",
-  "ts": 1795911370,
-  "updatedAt": "Sat Nov 28 \u00b7 4:16 PM PT",
+  "ts": 1795916832,
+  "updatedAt": "Sat Nov 28 \u00b7 5:47 PM PT",
   "picks": [
     {
-      "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
+      "ticker": "KXMVECROSSCATEGORY-S2026BFO5HJBGIBXIHTJ7-5O7ASPOC2",
       "yesNo": "Yes",
-      "side": "Missouri",
-      "game": "Oklahoma vs Missouri",
-      "startTs": 1795900500,
-      "bt": "Moneyline",
+      "side": "yes Alabama,yes Oregon \u00b7 2-leg combo",
+      "game": "Auburn vs Alabama",
+      "startTs": 1795912200,
+      "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026NN46TITFBW2EGTLL-NHBFKP3WK",
+      "yesNo": "Yes",
+      "side": "no Alabama wins by over 16.5 points,yes Over 50.5 points \u00b7 2-leg combo",
+      "game": "Auburn vs Alabama",
+      "startTs": 1795912200,
+      "bt": "Combo",
       "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
       "yesNo": "No",
       "side": "Auburn",
+      "game": "Auburn vs Alabama",
+      "startTs": 1795912200,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA",
+      "yesNo": "Yes",
+      "side": "Alabama",
       "game": "Auburn vs Alabama",
       "startTs": 1795912200,
       "bt": "Moneyline",

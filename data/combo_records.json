@@ -1275,9 +1275,18 @@
       "name": "extraordinary.dachshund2124",
       "ts": 1795903018,
       "boost": false
+    },
+    "dradmiral": {
+      "n": 63,
+      "w": 31,
+      "l": 32,
+      "pnl": 8.37,
+      "name": "dradmiral",
+      "ts": 1795915638,
+      "boost": true
     }
   },
   "minN": 30,
-  "updatedTs": 1795910060,
+  "updatedTs": 1795915638,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
