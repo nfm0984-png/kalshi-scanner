@@ -3628,10 +3628,11 @@
       "startTs": 1795933800,
       "firstTs": 1795931258,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Portland vs Dallas",
       "label": "Tie",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1795963454
     },
     "ascoges|KXJ2LEAGUEGAME-26NOV29VEGMON-VEG|Yes": {
       "capper": "ascoges",
@@ -3641,11 +3642,12 @@
       "startTs": 1795939200,
       "firstTs": 1795935582,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Vegalta vs Montedio",
       "label": "Vegalta",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1795963454
     }
   },
-  "updatedTs": 1795940924
+  "updatedTs": 1795963454
 }

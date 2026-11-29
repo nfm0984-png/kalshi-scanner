@@ -1,6 +1,28 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 12:28 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 6:44 AM PT",
   "scans": [
+    {
+      "ts": 1795963454,
+      "at": "Sun Nov 29 \u00b7 6:44 AM PT",
+      "names": 423,
+      "newFollows": [
+        "calm.lizard1107",
+        "MauricioHeredia",
+        "xenogeneic.toucan0825",
+        "chartered.maltese1755"
+      ],
+      "followed": 128,
+      "target": 200,
+      "openPicks": 5,
+      "ids": [
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795940924,
       "at": "Sun Nov 29 \u00b7 12:28 AM PT",
@@ -916,23 +938,6 @@
         "KXNCAAMBGAME-26NOV26UGACIN-UGA|Yes",
         "KXNCAAMBGAME-26NOV26OKLAPUR-PUR|Yes",
         "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
-        "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795709940,
-      "at": "Thu Nov 26 \u00b7 8:19 AM PT",
-      "names": 170,
-      "newFollows": [
-        "gavguy"
-      ],
-      "followed": 90,
-      "target": 100,
-      "openPicks": 3,
-      "ids": [
-        "KXNCAAMBGAME-26NOV26UGACIN-UGA|Yes",
         "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"

@@ -88,7 +88,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "pogoburger",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "door.whale": {
@@ -481,7 +481,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Rev.Z",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "contango": {
@@ -509,7 +509,7 @@
       "l": 4,
       "pnl": 117.28,
       "name": "FFun",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "stiinzy": {
@@ -756,7 +756,7 @@
       "l": 3,
       "pnl": 60.64,
       "name": "don.tony",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "fit.shirt": {
@@ -765,7 +765,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "fit.shirt",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "arbitrary.lovebird6719": {
@@ -1039,7 +1039,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "jspana99",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "sej4974": {
@@ -1093,7 +1093,7 @@
       "l": 0,
       "pnl": 10.6,
       "name": "chartered.maltese1755",
-      "ts": 1795810225,
+      "ts": 1795963454,
       "boost": false
     },
     "direct.cottontail0920": {
@@ -1138,7 +1138,7 @@
       "l": 5,
       "pnl": -4.37,
       "name": "Kyle.Ligthart",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "international.starling4828": {
@@ -1147,7 +1147,7 @@
       "l": 3,
       "pnl": -1.62,
       "name": "international.starling4828",
-      "ts": 1795888504,
+      "ts": 1795963454,
       "boost": false
     },
     "bed.catch": {
@@ -1375,9 +1375,36 @@
       "name": "yard.work",
       "ts": 1795940924,
       "boost": false
+    },
+    "calm.lizard1107": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "calm.lizard1107",
+      "ts": 1795963454,
+      "boost": false
+    },
+    "mauricioheredia": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "pnl": 1.29,
+      "name": "MauricioHeredia",
+      "ts": 1795963454,
+      "boost": false
+    },
+    "xenogeneic.toucan0825": {
+      "n": 25,
+      "w": 4,
+      "l": 21,
+      "pnl": 47.79,
+      "name": "xenogeneic.toucan0825",
+      "ts": 1795963454,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795940924,
+  "updatedTs": 1795963454,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
