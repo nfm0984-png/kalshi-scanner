@@ -1,8 +1,17 @@
 {
   "source": "kalshi",
-  "ts": 1795930816,
-  "updatedAt": "Sat Nov 28 \u00b7 9:40 PM PT",
+  "ts": 1795932080,
+  "updatedAt": "Sat Nov 28 \u00b7 10:01 PM PT",
   "picks": [
+    {
+      "ticker": "KXMLSGAME-26NOV28PORDAL-TIE",
+      "yesNo": "Yes",
+      "side": "Tie",
+      "game": "Portland vs Dallas",
+      "startTs": 1795933800,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXCOACHOUTMLB-26DEC01-TVIT",
       "yesNo": "No",
@@ -26,6 +35,15 @@
       "yesNo": "Yes",
       "side": "Stays with New York G or Retires",
       "game": "Kayvon Thibodeaux's Next Team",
+      "startTs": 1796137200,
+      "bt": "Other",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLNEXTTEAM-26BTHOMAS7-JAC",
+      "yesNo": "Yes",
+      "side": "Jacksonville",
+      "game": "Brian Thomas Jr. Next Team",
       "startTs": 1796137200,
       "bt": "Other",
       "n": 1

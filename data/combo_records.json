@@ -406,7 +406,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "drib",
-      "ts": 1795817299,
+      "ts": 1795931258,
       "boost": false
     },
     "watsons.burnerr": {
@@ -425,7 +425,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "milesdavis",
-      "ts": 1795817299,
+      "ts": 1795931258,
       "boost": false
     },
     "bullishkirby": {
@@ -434,7 +434,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bullishkirby",
-      "ts": 1795817299,
+      "ts": 1795931258,
       "boost": false
     },
     "bananastand21": {
@@ -443,7 +443,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bananastand21",
-      "ts": 1795817299,
+      "ts": 1795931258,
       "boost": false
     },
     "norrisfan": {
@@ -452,7 +452,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "norrisfan",
-      "ts": 1795760009,
+      "ts": 1795931258,
       "boost": false
     },
     "kevin702": {
@@ -461,7 +461,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "kevin702",
-      "ts": 1795764918,
+      "ts": 1795931258,
       "boost": false
     },
     "bwmarkets": {
@@ -838,7 +838,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "flying.hare7791",
-      "ts": 1795800239,
+      "ts": 1795931258,
       "boost": false
     },
     "dant": {
@@ -876,7 +876,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "TheRealJag",
-      "ts": 1795813730,
+      "ts": 1795931258,
       "boost": false
     },
     "blond.class": {
@@ -1002,7 +1002,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "due.clay",
-      "ts": 1795810225,
+      "ts": 1795931258,
       "boost": false
     },
     "brope6": {
@@ -1311,9 +1311,37 @@
       "name": "dutch.bass",
       "ts": 1795929544,
       "boost": false
+    },
+    "scottaholic": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Scottaholic",
+      "ts": 1795931258,
+      "boost": false
+    },
+    "seanlikesrice": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "SeanLikesRice",
+      "ts": 1795931258,
+      "boost": false
+    },
+    "truewonder": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "truewonder",
+      "ts": 1795931258,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795929544,
+  "updatedTs": 1795931258,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

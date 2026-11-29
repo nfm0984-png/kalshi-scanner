@@ -3619,7 +3619,20 @@
       "game": "Pro Baseball: Managers Out",
       "label": "Matt Quatraro",
       "league": "Sports"
+    },
+    "ascoges|KXMLSGAME-26NOV28PORDAL-TIE|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXMLSGAME-26NOV28PORDAL-TIE",
+      "side": "Yes",
+      "price": 0.78,
+      "startTs": 1795933800,
+      "firstTs": 1795931258,
+      "combo": false,
+      "status": "open",
+      "game": "Portland vs Dallas",
+      "label": "Tie",
+      "league": "Soccer"
     }
   },
-  "updatedTs": 1795929544
+  "updatedTs": 1795931258
 }

@@ -1,8 +1,8 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Sat Nov 28 \u00b7 9:19 PM PT",
-  "target": 100,
-  "note": "Best Cappers is a rotating top 100 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
+  "updatedAt": "Sat Nov 28 \u00b7 9:47 PM PT",
+  "target": 200,
+  "note": "Best Cappers is a rotating top 200 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
     {
       "nickname": "devex",
@@ -58,11 +58,6 @@
       "nickname": "benstef22",
       "reason": "negative profit",
       "at": "Sun Nov 22 \u00b7 5:16 PM PT"
-    },
-    {
-      "nickname": "truewonder",
-      "reason": "negative profit",
-      "at": "Mon Nov 23 \u00b7 9:14 PM PT"
     },
     {
       "nickname": "larrry33",
@@ -256,6 +251,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-22"
+    },
+    {
+      "nickname": "Scottaholic",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
     },
     {
       "nickname": "brope6",
@@ -534,6 +535,12 @@
       "addedAt": "2026-11-27"
     },
     {
+      "nickname": "SeanLikesRice",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
       "nickname": "Bobbyoracle",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -592,6 +599,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-25"
+    },
+    {
+      "nickname": "truewonder",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
     },
     {
       "nickname": "jeffpaulIA",
@@ -660,6 +673,102 @@
       "addedAt": "2026-11-28"
     },
     {
+      "nickname": "Stiinzy",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "lebronthanos",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "dry.elk1499",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "drib",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "VAAAAAAA.11",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "Eatingworms",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "milesdavis",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "deadpoet086",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "beaudane",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "bullishkirby",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "bananastand21",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "due.clay",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "flying.hare7791",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "norrisfan",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "TheRealJag",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "nickname": "kevin702",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
       "nickname": "BWmarkets",
       "tag": "Best Cappers",
       "source": "manual",
@@ -706,6 +815,7 @@
     "howlongsoon",
     "fit.shirt",
     "regine",
+    "Scottaholic",
     "brope6",
     "governing.dinosaur",
     "HolmesWand",
@@ -752,6 +862,7 @@
     "kelab",
     "empiremaker70",
     "nskubic24",
+    "SeanLikesRice",
     "Bobbyoracle",
     "biscuitshooker",
     "emji.emji",
@@ -762,6 +873,7 @@
     "jspana99",
     "Fjuarez7",
     "Confubae",
+    "truewonder",
     "jeffpaulIA",
     "whig",
     "captainamerica.",
@@ -773,6 +885,22 @@
     "bdadams",
     "mild.fire",
     "d.palombo",
+    "Stiinzy",
+    "lebronthanos",
+    "dry.elk1499",
+    "drib",
+    "VAAAAAAA.11",
+    "Eatingworms",
+    "milesdavis",
+    "deadpoet086",
+    "beaudane",
+    "bullishkirby",
+    "bananastand21",
+    "due.clay",
+    "flying.hare7791",
+    "norrisfan",
+    "TheRealJag",
+    "kevin702",
     "BWmarkets",
     "falcon999"
   ]
