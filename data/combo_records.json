@@ -7,7 +7,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "falcon999",
-      "ts": 1795888504,
+      "ts": 1795966828,
       "boost": false
     },
     "uuqoo": {
@@ -97,7 +97,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "door.whale",
-      "ts": 1795892746,
+      "ts": 1795966828,
       "boost": false
     },
     "reluctant.fox5394": {
@@ -106,7 +106,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "reluctant.fox5394",
-      "ts": 1795892746,
+      "ts": 1795966828,
       "boost": false
     },
     "yunktrader": {
@@ -124,7 +124,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "iluminado",
-      "ts": 1795892746,
+      "ts": 1795966828,
       "boost": false
     },
     "regine": {
@@ -564,7 +564,7 @@
       "l": 4,
       "pnl": -1.18,
       "name": "absolute.turtle7508",
-      "ts": 1795892746,
+      "ts": 1795966828,
       "boost": false
     },
     "frankcash": {
@@ -801,7 +801,7 @@
       "l": 7,
       "pnl": -6960.05,
       "name": "jeffpaulIA",
-      "ts": 1795888504,
+      "ts": 1795966828,
       "boost": false
     },
     "spot.ship": {
@@ -1160,12 +1160,12 @@
       "boost": false
     },
     "ascoges": {
-      "n": 821,
-      "w": 644,
-      "l": 177,
-      "pnl": 2950.6,
+      "n": 828,
+      "w": 653,
+      "l": 175,
+      "pnl": 2489.89,
       "name": "ascoges",
-      "ts": 1795892746,
+      "ts": 1795966828,
       "boost": true
     },
     "ippeiarbs": {
@@ -1402,9 +1402,54 @@
       "name": "xenogeneic.toucan0825",
       "ts": 1795963454,
       "boost": false
+    },
+    "dtwd": {
+      "n": 20,
+      "w": 6,
+      "l": 14,
+      "pnl": 9852.97,
+      "name": "DTWD",
+      "ts": 1795966828,
+      "boost": false
+    },
+    "collective.goat1258": {
+      "n": 152,
+      "w": 79,
+      "l": 73,
+      "pnl": 1156.58,
+      "name": "collective.goat1258",
+      "ts": 1795966828,
+      "boost": true
+    },
+    "phillnmyself229": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "phillnmyself229",
+      "ts": 1795966828,
+      "boost": false
+    },
+    "trojanhorsey": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "trojanhorsey",
+      "ts": 1795966828,
+      "boost": false
+    },
+    "mischievouspolarbear": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "MischievousPolarBear",
+      "ts": 1795966828,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795963454,
+  "updatedTs": 1795966828,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

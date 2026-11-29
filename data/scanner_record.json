@@ -3647,7 +3647,20 @@
       "label": "Vegalta",
       "league": "Sports",
       "gradedTs": 1795963454
+    },
+    "sharp.curve|KXNFLGAME-26NOV29TENJAC-TEN|Yes": {
+      "capper": "sharp.curve",
+      "ticker": "KXNFLGAME-26NOV29TENJAC-TEN",
+      "side": "Yes",
+      "price": 0.13,
+      "startTs": 1795975200,
+      "firstTs": 1795966828,
+      "combo": false,
+      "status": "open",
+      "game": "Tennessee vs Jacksonville",
+      "label": "Tennessee",
+      "league": "NFL"
     }
   },
-  "updatedTs": 1795963454
+  "updatedTs": 1795966828
 }

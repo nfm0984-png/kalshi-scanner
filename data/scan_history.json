@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 6:44 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 7:40 AM PT",
   "scans": [
+    {
+      "ts": 1795966828,
+      "at": "Sun Nov 29 \u00b7 7:40 AM PT",
+      "names": 428,
+      "newFollows": [
+        "DTWD",
+        "collective.goat1258",
+        "phillnmyself229",
+        "trojanhorsey",
+        "MischievousPolarBear"
+      ],
+      "followed": 133,
+      "target": 200,
+      "openPicks": 6,
+      "ids": [
+        "KXNFLGAME-26NOV29TENJAC-TEN|Yes",
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795963454,
       "at": "Sun Nov 29 \u00b7 6:44 AM PT",
@@ -915,28 +939,6 @@
       "openPicks": 4,
       "ids": [
         "KXNFLGAME-26NOV26CHIDET-DET|Yes",
-        "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
-        "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795713926,
-      "at": "Thu Nov 26 \u00b7 9:25 AM PT",
-      "names": 170,
-      "newFollows": [
-        "basquetipster",
-        "ChopChopHTX",
-        "biscuitshooker"
-      ],
-      "followed": 92,
-      "target": 100,
-      "openPicks": 6,
-      "ids": [
-        "KXNCAAMBGAME-26NOV26UGACIN-CIN|Yes",
-        "KXNCAAMBGAME-26NOV26UGACIN-UGA|Yes",
-        "KXNCAAMBGAME-26NOV26OKLAPUR-PUR|Yes",
         "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
         "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
