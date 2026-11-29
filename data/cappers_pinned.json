@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Sun Nov 29 \u00b7 9:41 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 10:44 AM PT",
   "target": 200,
   "note": "Best Cappers is a rotating top 200 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -187,6 +187,12 @@
       "addedAt": "2026-11-22"
     },
     {
+      "nickname": "FRANKCASH",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-24"
+    },
+    {
       "nickname": "dradmiral",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -197,12 +203,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-23"
-    },
-    {
-      "nickname": "FRANKCASH",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-24"
     },
     {
       "nickname": "FFun",
@@ -349,16 +349,16 @@
       "addedAt": "2026-11-22"
     },
     {
-      "nickname": "child.cop",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-27"
-    },
-    {
       "nickname": "tcsp.dad",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-29"
+    },
+    {
+      "nickname": "child.cop",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-27"
     },
     {
       "nickname": "DTWD",
@@ -439,16 +439,16 @@
       "addedAt": "2026-11-25"
     },
     {
-      "nickname": "gap.sauce",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-23"
-    },
-    {
       "nickname": "conventional.dove4438",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-26"
+    },
+    {
+      "nickname": "gap.sauce",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-23"
     },
     {
       "nickname": "lay.pipe",
@@ -521,12 +521,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-22"
-    },
-    {
-      "nickname": "ArsenalCaddie",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-28"
     },
     {
       "nickname": "don.tony",
@@ -709,6 +703,12 @@
       "addedAt": "2026-11-28"
     },
     {
+      "nickname": "jmoc32",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
+    },
+    {
       "nickname": "yard.work",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -719,12 +719,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-22"
-    },
-    {
-      "nickname": "jmoc32",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-28"
     },
     {
       "nickname": "trojanhorsey",
@@ -811,6 +805,12 @@
       "addedAt": "2026-11-29"
     },
     {
+      "nickname": "MischievousPolarBear",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-29"
+    },
+    {
       "nickname": "milesdavis",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -845,12 +845,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-28"
-    },
-    {
-      "nickname": "MischievousPolarBear",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-29"
     },
     {
       "nickname": "due.clay",
@@ -918,9 +912,9 @@
     "dutch.bass",
     "bernardHFT",
     "yunktrader",
+    "FRANKCASH",
     "dradmiral",
     "AllHunnsNo20sR10s",
-    "FRANKCASH",
     "FFun",
     "Contango",
     "Ajp9211",
@@ -945,8 +939,8 @@
     "YoungGriff",
     "direct.cottontail0920",
     "successful.koi2475",
-    "child.cop",
     "tcsp.dad",
+    "child.cop",
     "DTWD",
     "opposite.dolphin8700",
     "ChasingUnits",
@@ -960,8 +954,8 @@
     "fen.dachi",
     "MauricioHeredia",
     "wet.ape",
-    "gap.sauce",
     "conventional.dove4438",
+    "gap.sauce",
     "lay.pipe",
     "classic.toucan",
     "king.45",
@@ -974,7 +968,6 @@
     "l3g1a",
     "888max",
     "Snoz3berries",
-    "ArsenalCaddie",
     "don.tony",
     "djcheecake",
     "tru3f0rmr",
@@ -1005,9 +998,9 @@
     "captainamerica.",
     "imperial.deer3359",
     "dazzling.seahorse1688",
+    "jmoc32",
     "yard.work",
     "Dimesy",
-    "jmoc32",
     "trojanhorsey",
     "jakem12",
     "Onepunchpanda",
@@ -1022,13 +1015,13 @@
     "drib",
     "Eatingworms",
     "c00rsc0nsumer",
+    "MischievousPolarBear",
     "milesdavis",
     "deadpoet086",
     "beaudane",
     "milouhlenkott",
     "bullishkirby",
     "bananastand21",
-    "MischievousPolarBear",
     "due.clay",
     "flying.hare7791",
     "norrisfan",

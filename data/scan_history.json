@@ -1,6 +1,29 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 9:41 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 10:44 AM PT",
   "scans": [
+    {
+      "ts": 1795977876,
+      "at": "Sun Nov 29 \u00b7 10:44 AM PT",
+      "names": 436,
+      "newFollows": [],
+      "followed": 137,
+      "target": 200,
+      "openPicks": 10,
+      "ids": [
+        "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5|Yes",
+        "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
+        "KXNFLGAME-26NOV29BALHOU-BAL|Yes",
+        "KXNFLSPREAD-26NOV29NOCIN-CIN11|No",
+        "KXCZEFLGAME-26NOV29FCZSPA-SPA|Yes",
+        "KXHNLGAME-26NOV29HAJRUD-HAJ|Yes",
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795974075,
       "at": "Sun Nov 29 \u00b7 9:41 AM PT",
@@ -934,24 +957,6 @@
         "KXMVECROSSCATEGORY-S2026BTAJGJHZ3UVMSTIT-VFSODX444|Yes",
         "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
         "KXNCAAMBGAME-26NOV26BAYGONZ-BAY|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795727154,
-      "at": "Thu Nov 26 \u00b7 1:05 PM PT",
-      "names": 173,
-      "newFollows": [
-        "gradysue"
-      ],
-      "followed": 93,
-      "target": 100,
-      "openPicks": 4,
-      "ids": [
-        "KXNFLGAME-26NOV26CHIDET-DET|Yes",
-        "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
-        "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]

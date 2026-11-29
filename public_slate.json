@@ -1,24 +1,15 @@
 {
   "source": "kalshi",
-  "ts": 1795975004,
-  "updatedAt": "Sun Nov 29 \u00b7 9:56 AM PT",
+  "ts": 1795978864,
+  "updatedAt": "Sun Nov 29 \u00b7 11:01 AM PT",
   "picks": [
     {
-      "ticker": "KXT20MATCH-26NOV290930GULDES-GUL",
+      "ticker": "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5",
       "yesNo": "Yes",
-      "side": "Gulf Giants",
-      "game": "Desert Vipers vs Gulf Giants",
-      "startTs": 1795962600,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXT20MATCH-26NOV290930GULDES-DES",
-      "yesNo": "Yes",
-      "side": "Desert Vipers",
-      "game": "Desert Vipers vs Gulf Giants",
-      "startTs": 1795962600,
-      "bt": "Moneyline",
+      "side": "no Baltimore wins by over 14.5 points,no New Orleans wins by over 10.5 points,no Indianapolis wins by over 14.5 points,no Miami wins by over 14.5 points,no Tennessee wins by over 7.5 points,yes Baltimore over 7.5 points,yes Houston over 10.5 points,yes Cincinnati over 14.5 points,yes New Orleans over 3.5 points,yes Indianapolis over 3.5 points,yes New York G over 10.5 points,yes Miami over 3.5 points,yes New York J over 10.5 points,yes Jacksonville over 14.5 points,yes Tennessee over 3.5 points \u00b7 15-leg combo",
+      "game": "Baltimore vs Houston",
+      "startTs": 1795975200,
+      "bt": "Combo",
       "n": 1
     },
     {
@@ -31,11 +22,38 @@
       "n": 1
     },
     {
-      "ticker": "KXSUPERLIGGAME-26NOV29FENERZ-FEN",
+      "ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
       "yesNo": "Yes",
-      "side": "Fenerbahce",
-      "game": "Fenerbahce vs Erzurum",
-      "startTs": 1795978800,
+      "side": "Baltimore",
+      "game": "BAL vs HOU (Nov 29)",
+      "startTs": 1795975200,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN11",
+      "yesNo": "No",
+      "side": "Cincinnati wins by over 10.5 points",
+      "game": "New Orleans vs Cincinnati: Spread",
+      "startTs": 1795975200,
+      "bt": "Spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCZEFLGAME-26NOV29FCZSPA-SPA",
+      "yesNo": "Yes",
+      "side": "Sparta Prague",
+      "game": "Zlin vs Sparta Prague",
+      "startTs": 1795982400,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXHNLGAME-26NOV29HAJRUD-HAJ",
+      "yesNo": "Yes",
+      "side": "Hajduk",
+      "game": "Hajduk vs Rudes Zagreb",
+      "startTs": 1795982400,
       "bt": "Moneyline",
       "n": 1
     },
@@ -62,15 +80,6 @@
       "yesNo": "Yes",
       "side": "Stays with New York G or Retires",
       "game": "Kayvon Thibodeaux's Next Team",
-      "startTs": 1796137200,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLNEXTTEAM-26BTHOMAS7-JAC",
-      "yesNo": "Yes",
-      "side": "Jacksonville",
-      "game": "Brian Thomas Jr. Next Team",
       "startTs": 1796137200,
       "bt": "Other",
       "n": 1

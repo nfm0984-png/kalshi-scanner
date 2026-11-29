@@ -3686,7 +3686,33 @@
       "game": "Fenerbahce vs Erzurum",
       "label": "Fenerbahce",
       "league": "Sports"
+    },
+    "ascoges|KXCZEFLGAME-26NOV29FCZSPA-SPA|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXCZEFLGAME-26NOV29FCZSPA-SPA",
+      "side": "Yes",
+      "price": 0.9822,
+      "startTs": 1795982400,
+      "firstTs": 1795977876,
+      "combo": false,
+      "status": "open",
+      "game": "Zlin vs Sparta Prague",
+      "label": "Sparta Prague",
+      "league": "Sports"
+    },
+    "ascoges|KXHNLGAME-26NOV29HAJRUD-HAJ|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXHNLGAME-26NOV29HAJRUD-HAJ",
+      "side": "Yes",
+      "price": 0.9642,
+      "startTs": 1795982400,
+      "firstTs": 1795977876,
+      "combo": false,
+      "status": "open",
+      "game": "Hajduk vs Rudes Zagreb",
+      "label": "Hajduk",
+      "league": "Sports"
     }
   },
-  "updatedTs": 1795974075
+  "updatedTs": 1795977876
 }
