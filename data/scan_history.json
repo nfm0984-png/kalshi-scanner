@@ -1,6 +1,26 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 7:40 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 8:42 AM PT",
   "scans": [
+    {
+      "ts": 1795970545,
+      "at": "Sun Nov 29 \u00b7 8:42 AM PT",
+      "names": 433,
+      "newFollows": [
+        "notTopGyet",
+        "brettlin"
+      ],
+      "followed": 135,
+      "target": 200,
+      "openPicks": 5,
+      "ids": [
+        "KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1795966828,
       "at": "Sun Nov 29 \u00b7 7:40 AM PT",
@@ -924,22 +944,6 @@
         "KXNFLGAME-26NOV26CHIDET-DET|Yes",
         "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
         "KXATPCHALLENGERMATCH-26NOV26NEFWIL-NEF|Yes",
-        "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795720406,
-      "at": "Thu Nov 26 \u00b7 11:13 AM PT",
-      "names": 172,
-      "newFollows": [],
-      "followed": 92,
-      "target": 100,
-      "openPicks": 4,
-      "ids": [
-        "KXNFLGAME-26NOV26CHIDET-DET|Yes",
-        "KXNFLGAME-26NOV26CHIDET-CHI|Yes",
         "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
