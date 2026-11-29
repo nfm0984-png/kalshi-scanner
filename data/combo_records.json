@@ -250,7 +250,7 @@
       "l": 1,
       "pnl": -19.99,
       "name": "brand.breeze",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "snoz3berries": {
@@ -259,7 +259,7 @@
       "l": 1,
       "pnl": -100.0,
       "name": "Snoz3berries",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "parspectives": {
@@ -278,7 +278,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "ustrader",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "coolness77": {
@@ -296,7 +296,7 @@
       "l": 0,
       "pnl": 1684.82,
       "name": "Muffat00",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "fattii": {
@@ -582,7 +582,7 @@
       "l": 1,
       "pnl": -549.92,
       "name": "djcheecake",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "bobbyoracle": {
@@ -591,7 +591,7 @@
       "l": 1,
       "pnl": -10.0,
       "name": "Bobbyoracle",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "gbaby50": {
@@ -728,7 +728,7 @@
       "l": 1,
       "pnl": -99.96,
       "name": "clintmyers",
-      "ts": 1795886181,
+      "ts": 1795981813,
       "boost": false
     },
     "djm975": {
@@ -1273,16 +1273,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "extraordinary.dachshund2124",
-      "ts": 1795903018,
+      "ts": 1795981813,
       "boost": false
     },
     "dradmiral": {
-      "n": 63,
+      "n": 64,
       "w": 31,
-      "l": 32,
-      "pnl": 8.37,
+      "l": 33,
+      "pnl": 5.86,
       "name": "dradmiral",
-      "ts": 1795915638,
+      "ts": 1795981813,
       "boost": true
     },
     "cheery.panda7511": {
@@ -1501,9 +1501,36 @@
       "name": "milouhlenkott",
       "ts": 1795974075,
       "boost": false
+    },
+    "sleep.rim": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -10.0,
+      "name": "sleep.rim",
+      "ts": 1795981813,
+      "boost": false
+    },
+    "totalopath": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -0.09,
+      "name": "Totalopath",
+      "ts": 1795981813,
+      "boost": false
+    },
+    "generichuman19": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "generichuman19",
+      "ts": 1795981813,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795977876,
+  "updatedTs": 1795981813,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

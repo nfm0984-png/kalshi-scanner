@@ -3712,7 +3712,33 @@
       "game": "Hajduk vs Rudes Zagreb",
       "label": "Hajduk",
       "league": "Sports"
+    },
+    "ascoges|KXELITESERIENGAME-26NOV29VIKVIF-VIK|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXELITESERIENGAME-26NOV29VIKVIF-VIK",
+      "side": "Yes",
+      "price": 0.99,
+      "startTs": 1795986900,
+      "firstTs": 1795981813,
+      "combo": false,
+      "status": "open",
+      "game": "Viking vs Valerenga",
+      "label": "Viking",
+      "league": "Sports"
+    },
+    "ippeiarbs|KXMLBNEXTTEAM-26JCHISHOLM13-TOR|Yes": {
+      "capper": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26JCHISHOLM13-TOR",
+      "side": "Yes",
+      "price": 0.987,
+      "startTs": 1796310000,
+      "firstTs": 1795981813,
+      "combo": false,
+      "status": "open",
+      "game": "Jazz Chisholm Jr. Next Team",
+      "label": "Toronto",
+      "league": "MLB"
     }
   },
-  "updatedTs": 1795977876
+  "updatedTs": 1795981813
 }

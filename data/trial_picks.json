@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sun Nov 29 \u00b7 10:44 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 11:50 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -9806,9 +9806,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 9:41 AM PT",
       "recordedTs": 1795974075,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 11:50 AM PT"
     },
     {
       "id": "ascoges|KXSUPERLIGGAME-26NOV29FENERZ-FEN|Yes",
@@ -9869,9 +9869,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 9:41 AM PT",
       "recordedTs": 1795974075,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 11:50 AM PT"
     },
     {
       "id": "DTWD|KXNFLSPREAD-26NOV29NOCIN-CIN11|No",
@@ -9956,6 +9956,48 @@
       "status": "win",
       "result": "yes",
       "settledAt": "Sun Nov 29 \u00b7 10:44 AM PT"
+    },
+    {
+      "id": "ascoges|KXELITESERIENGAME-26NOV29VIKVIF-VIK|Yes",
+      "nickname": "ascoges",
+      "ticker": "KXELITESERIENGAME-26NOV29VIKVIF-VIK",
+      "eventTicker": "KXELITESERIENGAME-26NOV29VIKVIF",
+      "game": "Viking vs Valerenga",
+      "backing": "Viking",
+      "yesNo": "Yes",
+      "entry": 0.99,
+      "price": 1.0,
+      "cost": 2197.8,
+      "contracts": 2220.0,
+      "startTs": 1795986900,
+      "league": "Sports",
+      "bt": "Moneyline",
+      "recordedAt": "Sun Nov 29 \u00b7 11:50 AM PT",
+      "recordedTs": 1795981813,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "ippeiarbs|KXMLBNEXTTEAM-26JCHISHOLM13-TOR|Yes",
+      "nickname": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26JCHISHOLM13-TOR",
+      "eventTicker": "KXMLBNEXTTEAM-26JCHISHOLM13",
+      "game": "Jazz Chisholm Jr. Next Team",
+      "backing": "Toronto",
+      "yesNo": "Yes",
+      "entry": 0.987,
+      "price": 1.0,
+      "cost": 9067.87,
+      "contracts": 9187.0,
+      "startTs": 1796310000,
+      "league": "MLB",
+      "bt": "Other",
+      "recordedAt": "Sun Nov 29 \u00b7 11:50 AM PT",
+      "recordedTs": 1795981813,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."

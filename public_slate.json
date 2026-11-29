@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1795978864,
-  "updatedAt": "Sun Nov 29 \u00b7 11:01 AM PT",
+  "ts": 1795982604,
+  "updatedAt": "Sun Nov 29 \u00b7 12:03 PM PT",
   "picks": [
     {
       "ticker": "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5",
@@ -22,15 +22,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
-      "yesNo": "Yes",
-      "side": "Baltimore",
-      "game": "BAL vs HOU (Nov 29)",
-      "startTs": 1795975200,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN11",
       "yesNo": "No",
       "side": "Cincinnati wins by over 10.5 points",
@@ -40,20 +31,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCZEFLGAME-26NOV29FCZSPA-SPA",
+      "ticker": "KXELITESERIENGAME-26NOV29VIKVIF-VIK",
       "yesNo": "Yes",
-      "side": "Sparta Prague",
-      "game": "Zlin vs Sparta Prague",
-      "startTs": 1795982400,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXHNLGAME-26NOV29HAJRUD-HAJ",
-      "yesNo": "Yes",
-      "side": "Hajduk",
-      "game": "Hajduk vs Rudes Zagreb",
-      "startTs": 1795982400,
+      "side": "Viking",
+      "game": "Viking vs Valerenga",
+      "startTs": 1795986900,
       "bt": "Moneyline",
       "n": 1
     },
@@ -81,6 +63,24 @@
       "side": "Stays with New York G or Retires",
       "game": "Kayvon Thibodeaux's Next Team",
       "startTs": 1796137200,
+      "bt": "Other",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLNEXTTEAM-26BTHOMAS7-JAC",
+      "yesNo": "Yes",
+      "side": "Jacksonville",
+      "game": "Brian Thomas Jr. Next Team",
+      "startTs": 1796137200,
+      "bt": "Other",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLBNEXTTEAM-26JCHISHOLM13-TOR",
+      "yesNo": "Yes",
+      "side": "Toronto",
+      "game": "Jazz Chisholm Jr. Next Team",
+      "startTs": 1796310000,
       "bt": "Other",
       "n": 1
     },

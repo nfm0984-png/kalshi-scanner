@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 10:44 AM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 11:50 AM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -15743,6 +15743,41 @@
       "date": "2026-11-29",
       "ts": 1795977876,
       "detail": "mostly maker fills; open=90 trades=200"
+    },
+    {
+      "nickname": "principal.shark8945",
+      "reason": "hidden book",
+      "date": "2026-11-29",
+      "ts": 1795981813,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "salty.sheep0054",
+      "reason": "hidden book",
+      "date": "2026-11-29",
+      "ts": 1795981813,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "Toemato",
+      "reason": "hidden book",
+      "date": "2026-11-29",
+      "ts": 1795981813,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "molecular.oriole3529",
+      "reason": "hidden book",
+      "date": "2026-11-29",
+      "ts": 1795981813,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "Sarose550",
+      "reason": "market-maker",
+      "date": "2026-11-29",
+      "ts": 1795981813,
+      "detail": "mostly maker fills; open=32 trades=200"
     }
   ]
 }
