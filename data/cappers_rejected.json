@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 1:42 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -15820,6 +15820,20 @@
       "date": "2026-11-29",
       "ts": 1795988555,
       "detail": "many fills in minutes, mostly maker fills; open=35 trades=7359"
+    },
+    {
+      "nickname": "jhank",
+      "reason": "hidden book",
+      "date": "2026-11-29",
+      "ts": 1795992172,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "brown.race",
+      "reason": "market-maker",
+      "date": "2026-11-29",
+      "ts": 1795992172,
+      "detail": "mostly maker fills; open=107 trades=200"
     }
   ]
 }

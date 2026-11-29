@@ -16,7 +16,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "uuqoo",
-      "ts": 1795929544,
+      "ts": 1795992172,
       "boost": false
     },
     "bama0037": {
@@ -25,17 +25,17 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bama0037",
-      "ts": 1795929544,
+      "ts": 1795992172,
       "boost": false
     },
     "jackivouce": {
       "n": 2999,
-      "w": 2950,
-      "l": 49,
-      "pnl": -2078.98,
+      "w": 2951,
+      "l": 48,
+      "pnl": 2789.87,
       "name": "jackivouce",
-      "ts": 1795929544,
-      "boost": false
+      "ts": 1795992172,
+      "boost": true
     },
     "autofade": {
       "n": 0,
@@ -43,7 +43,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "autofade",
-      "ts": 1795929544,
+      "ts": 1795992172,
       "boost": false
     },
     "loyal.lion9691": {
@@ -342,7 +342,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Dimesy",
-      "ts": 1795925406,
+      "ts": 1795992172,
       "boost": false
     },
     "whig": {
@@ -351,7 +351,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "whig",
-      "ts": 1795925406,
+      "ts": 1795992172,
       "boost": false
     },
     "jakem12": {
@@ -360,7 +360,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "jakem12",
-      "ts": 1795925406,
+      "ts": 1795992172,
       "boost": false
     },
     "bdadams": {
@@ -369,7 +369,7 @@
       "l": 1,
       "pnl": 13.4,
       "name": "bdadams",
-      "ts": 1795925406,
+      "ts": 1795992172,
       "boost": false
     },
     "mild.fire": {
@@ -1309,7 +1309,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dutch.bass",
-      "ts": 1795929544,
+      "ts": 1795992172,
       "boost": false
     },
     "scottaholic": {
@@ -1582,9 +1582,36 @@
       "name": "CharlyG35",
       "ts": 1795988555,
       "boost": false
+    },
+    "saulgoedman": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": 0.26,
+      "name": "saulgoedman",
+      "ts": 1795992172,
+      "boost": false
+    },
+    "okieredraider": {
+      "n": 10,
+      "w": 6,
+      "l": 4,
+      "pnl": 224.05,
+      "name": "Okieredraider",
+      "ts": 1795992172,
+      "boost": false
+    },
+    "drysparrow": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "drysparrow",
+      "ts": 1795992172,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1795988555,
+  "updatedTs": 1795992172,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
