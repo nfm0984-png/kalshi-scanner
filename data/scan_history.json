@@ -1,6 +1,27 @@
 {
-  "updatedAt": "Mon Nov 30 \u00b7 9:04 AM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 10:26 AM PT",
   "scans": [
+    {
+      "ts": 1796063167,
+      "at": "Mon Nov 30 \u00b7 10:26 AM PT",
+      "names": 486,
+      "newFollows": [
+        "CharlyG35",
+        "jealous.akita4059",
+        "mahimahi",
+        "davethebabe",
+        "straightforward.owl1649"
+      ],
+      "followed": 190,
+      "target": 300,
+      "openPicks": 4,
+      "ids": [
+        "KXATPCHALLENGERMATCH-26NOV30TENHER-HER|Yes",
+        "KXNFLGAME-26NOV30CARTB-TB|No",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"
+      ]
+    },
     {
       "ts": 1796058241,
       "at": "Mon Nov 30 \u00b7 9:04 AM PT",
@@ -1016,27 +1037,6 @@
       "openPicks": 3,
       "ids": [
         "KXNCAAMBGAME-26NOV27CINBC-BC|Yes",
-        "KXNBAGAME-26NOV27LALSAS-LAL|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795817299,
-      "at": "Fri Nov 27 \u00b7 2:08 PM PT",
-      "names": 180,
-      "newFollows": [
-        "direct.cottontail0920",
-        "alphap"
-      ],
-      "followed": 100,
-      "target": 100,
-      "openPicks": 6,
-      "ids": [
-        "KXNFLSPREAD-26NOV27DENPIT-PIT4|Yes",
-        "KXNFLSPREAD-26NOV27DENPIT-PIT15|No",
-        "KXNFLSPREAD-26NOV27DENPIT-DEN5|No",
-        "KXNHLGAME-26NOV27VGKSJ-VGK|Yes",
         "KXNBAGAME-26NOV27LALSAS-LAL|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"

@@ -3841,7 +3841,20 @@
       "game": "Indiana vs UCLA",
       "label": "no UCLA wins by over 3.5 points,no Texas wins by over 3.5 points,no Wake Forest wins by over 17.5 points",
       "league": "NCAAF"
+    },
+    "dependent.snail8369|KXATPCHALLENGERMATCH-26NOV30TENHER-HER|Yes": {
+      "capper": "dependent.snail8369",
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30TENHER-HER",
+      "side": "Yes",
+      "price": 0.84,
+      "startTs": 1796065800,
+      "firstTs": 1796063167,
+      "combo": false,
+      "status": "open",
+      "game": "Tenti vs Hernandez Ramirez",
+      "label": "Sergio Luis Hernandez Ramirez",
+      "league": "Tennis"
     }
   },
-  "updatedTs": 1796058241
+  "updatedTs": 1796063167
 }

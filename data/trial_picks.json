@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Mon Nov 30 \u00b7 9:04 AM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 10:26 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10313,6 +10313,27 @@
       "status": "win",
       "result": "yes",
       "settledAt": "Mon Nov 30 \u00b7 7:44 AM PT"
+    },
+    {
+      "id": "dependent.snail8369|KXATPCHALLENGERMATCH-26NOV30TENHER-HER|Yes",
+      "nickname": "dependent.snail8369",
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30TENHER-HER",
+      "eventTicker": "KXATPCHALLENGERMATCH-26NOV30TENHER",
+      "game": "Tenti vs Hernandez Ramirez",
+      "backing": "Sergio Luis Hernandez Ramirez",
+      "yesNo": "Yes",
+      "entry": 0.94,
+      "price": 0.84,
+      "cost": 11999.1,
+      "contracts": 12765.0,
+      "startTs": 1796065800,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Mon Nov 30 \u00b7 10:26 AM PT",
+      "recordedTs": 1796063167,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."
