@@ -61,7 +61,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "WorkerTrader",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "profitprofet": {
@@ -74,12 +74,12 @@
       "boost": true
     },
     "dependent.snail8369": {
-      "n": 123,
-      "w": 65,
-      "l": 58,
-      "pnl": 2163.87,
+      "n": 125,
+      "w": 68,
+      "l": 57,
+      "pnl": 5425.95,
       "name": "dependent.snail8369",
-      "ts": 1795727154,
+      "ts": 1796006281,
       "boost": true
     },
     "pogoburger": {
@@ -388,7 +388,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lebronthanos",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "d.palombo": {
@@ -490,7 +490,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Contango",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "vaaaaaaa.11": {
@@ -546,16 +546,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "deadpoet086",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "beaudane": {
-      "n": 64,
-      "w": 34,
-      "l": 30,
-      "pnl": 1.17,
+      "n": 65,
+      "w": 33,
+      "l": 32,
+      "pnl": 0.4,
       "name": "beaudane",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": true
     },
     "absolute.turtle7508": {
@@ -984,7 +984,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dry.elk1499",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "eatingworms": {
@@ -993,7 +993,7 @@
       "l": 1,
       "pnl": 42.4,
       "name": "Eatingworms",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "due.clay": {
@@ -1115,12 +1115,12 @@
       "boost": false
     },
     "l3g1a": {
-      "n": 14,
-      "w": 6,
+      "n": 15,
+      "w": 7,
       "l": 8,
-      "pnl": -1169.55,
+      "pnl": -966.48,
       "name": "l3g1a",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "ezmoney713": {
@@ -1341,21 +1341,21 @@
       "boost": false
     },
     "maximus2162": {
-      "n": 82,
-      "w": 45,
-      "l": 37,
-      "pnl": 362.98,
+      "n": 85,
+      "w": 47,
+      "l": 38,
+      "pnl": 369.59,
       "name": "maximus2162",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": true
     },
     "jmoc32": {
-      "n": 4,
+      "n": 5,
       "w": 3,
-      "l": 1,
-      "pnl": 41.68,
+      "l": 2,
+      "pnl": 16.68,
       "name": "jmoc32",
-      "ts": 1795935582,
+      "ts": 1796006281,
       "boost": false
     },
     "tcsp.dad": {
@@ -1654,9 +1654,18 @@
       "name": "puglifemrbutters",
       "ts": 1796000538,
       "boost": false
+    },
+    "prospective.beetle3089": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "pnl": 232.37,
+      "name": "prospective.beetle3089",
+      "ts": 1796006281,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796000538,
+  "updatedTs": 1796006281,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

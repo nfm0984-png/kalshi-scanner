@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sun Nov 29 \u00b7 5:02 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 6:38 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10121,9 +10121,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
       "recordedTs": 1795992172,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 6:38 PM PT"
     },
     {
       "id": "glowing.fern7609|KXNFLGAME-26NOV29SEASF-SF|Yes",
@@ -10184,9 +10184,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 5:02 PM PT",
       "recordedTs": 1796000538,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 6:38 PM PT"
     },
     {
       "id": "regine|KXNBAGAME-26NOV29ORLDET-DET|Yes",
@@ -10205,9 +10205,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 5:02 PM PT",
       "recordedTs": 1796000538,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 6:38 PM PT"
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."

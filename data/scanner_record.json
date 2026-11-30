@@ -3768,10 +3768,11 @@
       "startTs": 1795993200,
       "firstTs": 1795992172,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Denver vs Toronto",
       "label": "Denver",
-      "league": "NBA"
+      "league": "NBA",
+      "gradedTs": 1796006281
     },
     "ascoges|KXCHLLDPGAME-26NOV29UCHUA-UC|Yes": {
       "capper": "ascoges",
@@ -3781,11 +3782,12 @@
       "startTs": 1795996800,
       "firstTs": 1795992172,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Universidad Catolica vs Huachipato",
       "label": "Universidad Catolica",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1796006281
     }
   },
-  "updatedTs": 1796000538
+  "updatedTs": 1796006281
 }
