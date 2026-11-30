@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 1:52 PM PT",
   "target": 300,
   "note": "Best Cappers is a rotating top 300 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -217,6 +217,12 @@
       "addedAt": "2026-11-22"
     },
     {
+      "nickname": "UPaid4MyCondoms",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
+    },
+    {
       "nickname": "dradmiral",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -227,12 +233,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-23"
-    },
-    {
-      "nickname": "UPaid4MyCondoms",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-30"
     },
     {
       "nickname": "unknown.address",
@@ -307,13 +307,13 @@
       "addedAt": "2026-11-26"
     },
     {
-      "nickname": "new.jackal9072",
+      "nickname": "chosen.bovid",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-30"
     },
     {
-      "nickname": "chosen.bovid",
+      "nickname": "new.jackal9072",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-30"
@@ -487,22 +487,28 @@
       "addedAt": "2026-11-26"
     },
     {
+      "nickname": "anz.wins",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
+    },
+    {
       "nickname": "MauricioHeredia",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-29"
     },
     {
-      "nickname": "CharlyG35",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-30"
-    },
-    {
       "nickname": "Bigbone69",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-24"
+    },
+    {
+      "nickname": "CharlyG35",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "Davmjxn",
@@ -515,6 +521,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-27"
+    },
+    {
+      "nickname": "crack.stand",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "hicksypoo97",
@@ -539,12 +551,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-25"
-    },
-    {
-      "nickname": "crack.stand",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-30"
     },
     {
       "nickname": "king.45",
@@ -587,12 +593,6 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-29"
-    },
-    {
-      "nickname": "brand.breeze",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-22"
     },
     {
       "nickname": "l3g1a",
@@ -809,6 +809,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-27"
+    },
+    {
+      "nickname": "Naystradamus",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "glowing.fern7609",
@@ -1259,9 +1265,9 @@
     "bernardHFT",
     "FRANKCASH",
     "yunktrader",
+    "UPaid4MyCondoms",
     "dradmiral",
     "AllHunnsNo20sR10s",
-    "UPaid4MyCondoms",
     "unknown.address",
     "Contango",
     "howlongsoon",
@@ -1274,8 +1280,8 @@
     "calm.lizard1107",
     "brope6",
     "governing.dinosaur",
-    "new.jackal9072",
     "chosen.bovid",
+    "new.jackal9072",
     "jimj",
     "puglifemrbutters",
     "Kyle.Ligthart",
@@ -1304,16 +1310,17 @@
     "Rich426",
     "dant",
     "caughtintheusa",
+    "anz.wins",
     "MauricioHeredia",
-    "CharlyG35",
     "Bigbone69",
+    "CharlyG35",
     "Davmjxn",
     "crucial.rooster5887",
+    "crack.stand",
     "hicksypoo97",
     "miky2002",
     "fen.dachi",
     "wet.ape",
-    "crack.stand",
     "king.45",
     "lay.pipe",
     "conventional.dove4438",
@@ -1321,7 +1328,6 @@
     "gap.sauce",
     "DegenTrustFund",
     "notTopGyet",
-    "brand.breeze",
     "l3g1a",
     "sleep.rim",
     "maximus2162",
@@ -1358,6 +1364,7 @@
     "beckford",
     "davethebabe",
     "international.starling4828",
+    "Naystradamus",
     "glowing.fern7609",
     "phillnmyself229",
     "Razorlines",

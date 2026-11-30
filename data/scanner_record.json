@@ -3850,10 +3850,11 @@
       "startTs": 1796065800,
       "firstTs": 1796063167,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Tenti vs Hernandez Ramirez",
       "label": "Sergio Luis Hernandez Ramirez",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796075558
     },
     "jeffpaulIA|KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes": {
       "capper": "jeffpaulIA",
@@ -3867,7 +3868,20 @@
       "game": "Iowa vs Purdue",
       "label": "Iowa",
       "league": "NCAAB"
+    },
+    "djcheecake|KXNBAGAME-26NOV30BOSDAL-DAL|Yes": {
+      "capper": "djcheecake",
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "side": "Yes",
+      "price": 0.44,
+      "startTs": 1796086800,
+      "firstTs": 1796075558,
+      "combo": false,
+      "status": "open",
+      "game": "BOS vs DAL (Nov 30)",
+      "label": "Dallas",
+      "league": "NBA"
     }
   },
-  "updatedTs": 1796071435
+  "updatedTs": 1796075558
 }

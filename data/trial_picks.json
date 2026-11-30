@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 1:52 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10352,6 +10352,27 @@
       "bt": "Moneyline",
       "recordedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
       "recordedTs": 1796071435,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "djcheecake|KXNBAGAME-26NOV30BOSDAL-DAL|Yes",
+      "nickname": "djcheecake",
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "eventTicker": "KXNBAGAME-26NOV30BOSDAL",
+      "game": "BOS vs DAL (Nov 30)",
+      "backing": "Dallas",
+      "yesNo": "Yes",
+      "entry": 0.4673,
+      "price": 0.44,
+      "cost": 2999.99,
+      "contracts": 6419.51,
+      "startTs": 1796086800,
+      "league": "NBA",
+      "bt": "Moneyline",
+      "recordedAt": "Mon Nov 30 \u00b7 1:52 PM PT",
+      "recordedTs": 1796075558,
       "status": "open",
       "result": null,
       "settledAt": null
