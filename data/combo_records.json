@@ -232,7 +232,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "gap.sauce",
-      "ts": 1795977876,
+      "ts": 1796071435,
       "boost": false
     },
     "doll.breast": {
@@ -245,12 +245,12 @@
       "boost": false
     },
     "brand.breeze": {
-      "n": 1,
-      "w": 0,
-      "l": 1,
-      "pnl": -19.99,
+      "n": 10,
+      "w": 4,
+      "l": 6,
+      "pnl": 1.98,
       "name": "brand.breeze",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": false
     },
     "snoz3berries": {
@@ -259,7 +259,7 @@
       "l": 1,
       "pnl": -100.0,
       "name": "Snoz3berries",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": false
     },
     "parspectives": {
@@ -296,7 +296,7 @@
       "l": 0,
       "pnl": 1684.82,
       "name": "Muffat00",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": false
     },
     "fattii": {
@@ -582,7 +582,7 @@
       "l": 1,
       "pnl": -549.92,
       "name": "djcheecake",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": false
     },
     "bobbyoracle": {
@@ -1067,7 +1067,7 @@
       "l": 1,
       "pnl": -9.99,
       "name": "Fjuarez7",
-      "ts": 1795977876,
+      "ts": 1796071435,
       "boost": false
     },
     "cmasters3": {
@@ -1193,7 +1193,7 @@
       "l": 1,
       "pnl": -49.97,
       "name": "nskubic24",
-      "ts": 1795977876,
+      "ts": 1796071435,
       "boost": false
     },
     "child.cop": {
@@ -1274,16 +1274,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "extraordinary.dachshund2124",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": false
     },
     "dradmiral": {
-      "n": 64,
-      "w": 31,
+      "n": 66,
+      "w": 33,
       "l": 33,
-      "pnl": 5.86,
+      "pnl": 9.01,
       "name": "dradmiral",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": true
     },
     "cheery.panda7511": {
@@ -1509,7 +1509,7 @@
       "l": 1,
       "pnl": -10.0,
       "name": "sleep.rim",
-      "ts": 1795981813,
+      "ts": 1796071435,
       "boost": false
     },
     "totalopath": {
@@ -2162,9 +2162,28 @@
       "name": "town.dad",
       "ts": 1796067508,
       "boost": false
+    },
+    "sack.sportduuva1": {
+      "n": 23,
+      "w": 10,
+      "l": 13,
+      "pnl": 140.13,
+      "name": "sack.sportDuuva1",
+      "ts": 1796071435,
+      "boost": false
+    },
+    "doobie007": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Doobie007",
+      "ts": 1796071435,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796067508,
+  "updatedTs": 1796071435,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

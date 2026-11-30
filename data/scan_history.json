@@ -1,6 +1,24 @@
 {
-  "updatedAt": "Mon Nov 30 \u00b7 11:38 AM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
   "scans": [
+    {
+      "ts": 1796071435,
+      "at": "Mon Nov 30 \u00b7 12:43 PM PT",
+      "names": 492,
+      "newFollows": [
+        "sack.sportDuuva1",
+        "Doobie007"
+      ],
+      "followed": 194,
+      "target": 300,
+      "openPicks": 3,
+      "ids": [
+        "KXNFLGAME-26NOV30CARTB-TB|No",
+        "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes"
+      ]
+    },
     {
       "ts": 1796067508,
       "at": "Mon Nov 30 \u00b7 11:38 AM PT",
@@ -1019,25 +1037,6 @@
         "KXNCAAFSPREAD-26NOV27TEXTXAM-TEX11|No",
         "KXNCAAFTOTAL-26NOV27TEXTXAM-42|Yes",
         "KXNCAAFSPREAD-26NOV27WVUUTAH-UTAH25|Yes",
-        "KXNBAGAME-26NOV27LALSAS-LAL|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795824877,
-      "at": "Fri Nov 27 \u00b7 4:14 PM PT",
-      "names": 180,
-      "newFollows": [
-        "HawkeyeMug"
-      ],
-      "followed": 100,
-      "target": 100,
-      "openPicks": 5,
-      "ids": [
-        "KXNBATOTAL-26NOV27MIANYK-230|Yes",
-        "KXNCAAFSPREAD-26NOV27TEXTXAM-TEX11|No",
-        "KXNCAAFTOTAL-26NOV27TEXTXAM-42|Yes",
         "KXNBAGAME-26NOV27LALSAS-LAL|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"

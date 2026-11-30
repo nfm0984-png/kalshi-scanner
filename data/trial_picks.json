@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Mon Nov 30 \u00b7 11:38 AM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10334,6 +10334,27 @@
       "status": "win",
       "result": "yes",
       "settledAt": "Mon Nov 30 \u00b7 11:38 AM PT"
+    },
+    {
+      "id": "jeffpaulIA|KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes",
+      "nickname": "jeffpaulIA",
+      "ticker": "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA",
+      "eventTicker": "KXNCAAMBGAME-26DEC01IOWAPUR",
+      "game": "Iowa vs Purdue",
+      "backing": "Iowa",
+      "yesNo": "Yes",
+      "entry": 0.5065,
+      "price": 0.48,
+      "cost": 1933.18,
+      "contracts": 3817.0,
+      "startTs": 1796169600,
+      "league": "NCAAB",
+      "bt": "Moneyline",
+      "recordedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
+      "recordedTs": 1796071435,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."

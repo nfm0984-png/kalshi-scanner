@@ -3854,7 +3854,20 @@
       "game": "Tenti vs Hernandez Ramirez",
       "label": "Sergio Luis Hernandez Ramirez",
       "league": "Tennis"
+    },
+    "jeffpaulIA|KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes": {
+      "capper": "jeffpaulIA",
+      "ticker": "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA",
+      "side": "Yes",
+      "price": 0.48,
+      "startTs": 1796169600,
+      "firstTs": 1796071435,
+      "combo": false,
+      "status": "open",
+      "game": "Iowa vs Purdue",
+      "label": "Iowa",
+      "league": "NCAAB"
     }
   },
-  "updatedTs": 1796067508
+  "updatedTs": 1796071435
 }
