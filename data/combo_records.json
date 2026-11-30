@@ -7,7 +7,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "falcon999",
-      "ts": 1795966828,
+      "ts": 1796023540,
       "boost": false
     },
     "uuqoo": {
@@ -115,7 +115,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "yunktrader",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "iluminado": {
@@ -133,7 +133,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "regine",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "allhunnsno20sr10s": {
@@ -142,7 +142,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "AllHunnsNo20sR10s",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "714smith": {
@@ -573,7 +573,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "FRANKCASH",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "djcheecake": {
@@ -801,7 +801,7 @@
       "l": 7,
       "pnl": -6960.05,
       "name": "jeffpaulIA",
-      "ts": 1795966828,
+      "ts": 1796023540,
       "boost": false
     },
     "spot.ship": {
@@ -925,12 +925,12 @@
       "boost": false
     },
     "caughtintheusa": {
-      "n": 102,
-      "w": 53,
-      "l": 49,
-      "pnl": -339.4,
+      "n": 108,
+      "w": 56,
+      "l": 52,
+      "pnl": -276.97,
       "name": "caughtintheusa",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "gradysue": {
@@ -975,7 +975,7 @@
       "l": 3,
       "pnl": -2646.81,
       "name": "bernardHFT",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "dry.elk1499": {
@@ -1174,7 +1174,7 @@
       "l": 1,
       "pnl": 171.94,
       "name": "ippeiarbs",
-      "ts": 1795970545,
+      "ts": 1796023540,
       "boost": false
     },
     "ajp9211": {
@@ -1436,7 +1436,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "trojanhorsey",
-      "ts": 1795966828,
+      "ts": 1796023540,
       "boost": false
     },
     "mischievouspolarbear": {
@@ -1445,7 +1445,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "MischievousPolarBear",
-      "ts": 1795966828,
+      "ts": 1796023540,
       "boost": false
     },
     "nottopgyet": {
@@ -1726,9 +1726,19 @@
       "name": "boobvoo",
       "ts": 1796017535,
       "boost": false
+    },
+    "razorlines": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Razorlines",
+      "ts": 1796023540,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796017535,
+  "updatedTs": 1796023540,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
