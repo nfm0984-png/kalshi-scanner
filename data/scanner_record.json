@@ -3796,10 +3796,11 @@
       "startTs": 1796018400,
       "firstTs": 1796013952,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Cruz Azul vs Leon",
       "label": "Cruz Azul advances",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796049878
     },
     "reluctant.fox5394|KXLIGAMXGAME-26NOV29CRALEO-LEO|Yes": {
       "capper": "reluctant.fox5394",
@@ -3809,10 +3810,11 @@
       "startTs": 1796018400,
       "firstTs": 1796013952,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Cruz Azul vs Leon: Regulation Time Moneyline",
       "label": "Reg Time: Leon",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796049878
     },
     "worthwhile.platypus1457|KXNFLGAME-26NOV30CARTB-TB|No": {
       "capper": "worthwhile.platypus1457",
@@ -3841,5 +3843,5 @@
       "league": "NCAAF"
     }
   },
-  "updatedTs": 1796023540
+  "updatedTs": 1796049878
 }

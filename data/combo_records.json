@@ -519,7 +519,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Stiinzy",
-      "ts": 1795970545,
+      "ts": 1796049878,
       "boost": false
     },
     "bigbone69": {
@@ -528,7 +528,7 @@
       "l": 1,
       "pnl": -99.98,
       "name": "Bigbone69",
-      "ts": 1795970545,
+      "ts": 1796049878,
       "boost": false
     },
     "888max": {
@@ -537,7 +537,7 @@
       "l": 2,
       "pnl": -6.99,
       "name": "888max",
-      "ts": 1795970545,
+      "ts": 1796049878,
       "boost": false
     },
     "deadpoet086": {
@@ -1449,12 +1449,12 @@
       "boost": false
     },
     "nottopgyet": {
-      "n": 0,
-      "w": 0,
+      "n": 1,
+      "w": 1,
       "l": 0,
-      "pnl": 0.0,
+      "pnl": 29.41,
       "name": "notTopGyet",
-      "ts": 1795970545,
+      "ts": 1796049878,
       "boost": false
     },
     "brettlin": {
@@ -1463,7 +1463,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "brettlin",
-      "ts": 1795970545,
+      "ts": 1796049878,
       "boost": false
     },
     "glowing.fern7609": {
@@ -1736,9 +1736,72 @@
       "name": "Razorlines",
       "ts": 1796023540,
       "boost": false
+    },
+    "dddbbb": {
+      "n": 69,
+      "w": 25,
+      "l": 44,
+      "pnl": -6163.69,
+      "name": "dddbbb",
+      "ts": 1796049878,
+      "boost": false
+    },
+    "chosen.bovid": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -10.0,
+      "name": "chosen.bovid",
+      "ts": 1796049878,
+      "boost": false
+    },
+    "namdarsky": {
+      "n": 34,
+      "w": 14,
+      "l": 20,
+      "pnl": 451.4,
+      "name": "namdarsky",
+      "ts": 1796049878,
+      "boost": true
+    },
+    "miky2002": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "miky2002",
+      "ts": 1796049878,
+      "boost": false
+    },
+    "profitmaxxr": {
+      "n": 30,
+      "w": 6,
+      "l": 24,
+      "pnl": -1419.3,
+      "name": "ProfitMaxxr",
+      "ts": 1796049878,
+      "boost": false
+    },
+    "crizzim": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Crizzim",
+      "ts": 1796049878,
+      "boost": false
+    },
+    "kearney": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Kearney",
+      "ts": 1796049878,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796023540,
+  "updatedTs": 1796049878,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

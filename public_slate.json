@@ -1,8 +1,17 @@
 {
   "source": "kalshi",
-  "ts": 1796024228,
-  "updatedAt": "Sun Nov 29 \u00b7 11:37 PM PT",
+  "ts": 1796050595,
+  "updatedAt": "Mon Nov 30 \u00b7 6:56 AM PT",
   "picks": [
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT",
+      "yesNo": "Yes",
+      "side": "Niklas Guttau",
+      "game": "Guttau vs Okonkwo",
+      "startTs": 1796042400,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
       "yesNo": "No",

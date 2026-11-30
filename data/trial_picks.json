@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sun Nov 29 \u00b7 11:25 PM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 6:44 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10289,6 +10289,27 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 8:45 PM PT",
       "recordedTs": 1796013952,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "ProfitMaxxr|KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT|Yes",
+      "nickname": "ProfitMaxxr",
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT",
+      "eventTicker": "KXATPCHALLENGERMATCH-26NOV30GUTOKO",
+      "game": "Guttau vs Okonkwo",
+      "backing": "Niklas Guttau",
+      "yesNo": "Yes",
+      "entry": 0.83,
+      "price": 0.88,
+      "cost": 4168.26,
+      "contracts": 5022.0,
+      "startTs": 1796042400,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Mon Nov 30 \u00b7 6:44 AM PT",
+      "recordedTs": 1796049878,
       "status": "open",
       "result": null,
       "settledAt": null
