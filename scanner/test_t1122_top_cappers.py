@@ -30,6 +30,15 @@ class TestShortPrice(unittest.TestCase):
         self.assertTrue(ks.pick_payout_ok({}))
         self.assertTrue(ks.pick_payout_ok(None))
 
+    def test_100c_lock_is_hidden(self):
+        # price == 1.0 used to bypass the 1.10x floor because the helper
+        # required 0 < price < 1 and treated 100¢ as a missing price.
+        self.assertEqual(ks._pick_payout_value({"price": 1.0}), 1.0)
+        self.assertEqual(ks._pick_payout_value({"view": {"price": 1.0}}), 1.0)
+        self.assertFalse(ks.pick_payout_ok({"price": 1.0}))
+        self.assertFalse(ks.pick_payout_ok({"view": {"price": 1.0}}))
+        self.assertFalse(ks.is_short_price({"price": 1.0}))
+
 
 class TestDropReasons(unittest.TestCase):
     def test_classifies_sub1000_and_short_odds(self):

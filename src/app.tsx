@@ -604,7 +604,8 @@ function pickPayoutValue(p: { payout?: number | null; view?: { price?: number | 
   if (!p) return null;
   if (p.payout != null && p.payout > 0) return p.payout;
   const px = (p.view && p.view.price != null) ? p.view.price : (p.price != null ? p.price : null);
-  if (px == null || !(px > 0 && px < 1)) return null;
+  // price >= 1 is a 100¢ lock (1.00x); do not treat it as a missing price.
+  if (px == null || !(px > 0)) return null;
   return 1 / px;
 }
 function pickPayoutOk(p: { payout?: number | null; view?: { price?: number | null }; price?: number | null } | null | undefined): boolean {

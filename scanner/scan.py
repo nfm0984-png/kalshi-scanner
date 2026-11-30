@@ -1519,13 +1519,13 @@ def _pick_payout_value(p):
     px = view.get("price")
     if px is None:
         px = p.get("price")
-    if not isinstance(px, (int, float)) or not (0 < px < 1):
+    if not isinstance(px, (int, float)) or not (px > 0):
         return None
     return 1.0 / px
 
 
 def pick_payout_ok(p):
-    """Keep 1.10x+ (83-91¢ is Short Price). Hide heavier favorites under 1.10x. Missing price: keep."""
+    """Keep 1.10x+ (83-91¢ is Short Price). Hide heavier favorites under 1.10x, including 100¢ (1.00x) locks. Missing price: keep."""
     if not p:
         return True
     pay = _pick_payout_value(p)
