@@ -500,7 +500,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "VAAAAAAA.11",
-      "ts": 1795935582,
+      "ts": 1796079864,
       "boost": false
     },
     "ffun": {
@@ -747,7 +747,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "ChasingUnits",
-      "ts": 1795988555,
+      "ts": 1796079864,
       "boost": false
     },
     "don.tony": {
@@ -904,7 +904,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "basquetipster",
-      "ts": 1795988555,
+      "ts": 1796079864,
       "boost": false
     },
     "chopchophtx": {
@@ -1215,12 +1215,12 @@
       "boost": false
     },
     "lockinatorr": {
-      "n": 11,
-      "w": 3,
+      "n": 13,
+      "w": 5,
       "l": 8,
-      "pnl": -28.56,
+      "pnl": -16.37,
       "name": "lockinatorr",
-      "ts": 1795988555,
+      "ts": 1796079864,
       "boost": false
     },
     "dazzling.seahorse1688": {
@@ -1292,7 +1292,7 @@
       "l": 7,
       "pnl": 22.2,
       "name": "cheery.panda7511",
-      "ts": 1795988555,
+      "ts": 1796079864,
       "boost": false
     },
     "brick.noon": {
@@ -1545,7 +1545,7 @@
       "l": 0,
       "pnl": 347.99,
       "name": "Snowyweeb",
-      "ts": 1795985173,
+      "ts": 1796079864,
       "boost": false
     },
     "omitch": {
@@ -1554,7 +1554,7 @@
       "l": 6,
       "pnl": 888.28,
       "name": "omitch",
-      "ts": 1795985173,
+      "ts": 1796079864,
       "boost": false
     },
     "many.bobcat3299": {
@@ -1563,7 +1563,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "many.bobcat3299",
-      "ts": 1795985173,
+      "ts": 1796079864,
       "boost": false
     },
     "bigdave7": {
@@ -1572,7 +1572,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bigdave7",
-      "ts": 1795985173,
+      "ts": 1796079864,
       "boost": false
     },
     "charlyg35": {
@@ -2199,9 +2199,36 @@
       "name": "Naystradamus",
       "ts": 1796075558,
       "boost": false
+    },
+    "dishankonmargin": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -1.0,
+      "name": "DishankOnMargin",
+      "ts": 1796079864,
+      "boost": false
+    },
+    "oromag": {
+      "n": 14,
+      "w": 11,
+      "l": 3,
+      "pnl": 24.01,
+      "name": "oromag",
+      "ts": 1796079864,
+      "boost": false
+    },
+    "blakesbadbets": {
+      "n": 23,
+      "w": 11,
+      "l": 12,
+      "pnl": 23.72,
+      "name": "BlakesBadBets",
+      "ts": 1796079864,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796075558,
+  "updatedTs": 1796079864,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1796076491,
-  "updatedAt": "Mon Nov 30 \u00b7 2:08 PM PT",
+  "ts": 1796080817,
+  "updatedAt": "Mon Nov 30 \u00b7 3:20 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -28,6 +28,15 @@
       "game": "Iowa vs Purdue",
       "startTs": 1796169600,
       "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE",
+      "yesNo": "Yes",
+      "side": "Retires / No Team",
+      "game": "Enrique Hern\u00e1ndez Next Team",
+      "startTs": 1796310000,
+      "bt": "Other",
       "n": 1
     },
     {

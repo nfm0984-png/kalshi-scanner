@@ -3881,7 +3881,20 @@
       "game": "BOS vs DAL (Nov 30)",
       "label": "Dallas",
       "league": "NBA"
+    },
+    "ippeiarbs|KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes": {
+      "capper": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE",
+      "side": "Yes",
+      "price": 0.78,
+      "startTs": 1796310000,
+      "firstTs": 1796079864,
+      "combo": false,
+      "status": "open",
+      "game": "Enrique Hern\u00e1ndez Next Team",
+      "label": "Retires / No Team",
+      "league": "MLB"
     }
   },
-  "updatedTs": 1796075558
+  "updatedTs": 1796079864
 }
