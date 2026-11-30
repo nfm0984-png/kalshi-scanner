@@ -155,12 +155,12 @@
       "boost": true
     },
     "opposite.dolphin8700": {
-      "n": 118,
+      "n": 121,
       "w": 27,
-      "l": 91,
-      "pnl": -2684.92,
+      "l": 94,
+      "pnl": -2801.62,
       "name": "opposite.dolphin8700",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "nshrd": {
@@ -178,7 +178,7 @@
       "l": 12,
       "pnl": 7009.56,
       "name": "YoungGriff",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "successful.koi2475": {
@@ -187,7 +187,7 @@
       "l": 5,
       "pnl": -17227.31,
       "name": "successful.koi2475",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "king.45": {
@@ -196,7 +196,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "king.45",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "davmjxn": {
@@ -205,7 +205,7 @@
       "l": 1,
       "pnl": -9.96,
       "name": "Davmjxn",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "fen.dachi": {
@@ -214,7 +214,7 @@
       "l": 16,
       "pnl": 3140.24,
       "name": "fen.dachi",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "iknowballmorethanu": {
@@ -848,7 +848,7 @@
       "l": 0,
       "pnl": 19.2,
       "name": "dant",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "powerful.terrier4093": {
@@ -1202,7 +1202,7 @@
       "l": 4,
       "pnl": -39.98,
       "name": "child.cop",
-      "ts": 1795977876,
+      "ts": 1796067508,
       "boost": false
     },
     "howlongsoon": {
@@ -1338,7 +1338,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "truewonder",
-      "ts": 1795931258,
+      "ts": 1796067508,
       "boost": false
     },
     "maximus2162": {
@@ -1468,12 +1468,12 @@
       "boost": false
     },
     "glowing.fern7609": {
-      "n": 6,
+      "n": 8,
       "w": 3,
-      "l": 3,
-      "pnl": -2031.83,
+      "l": 5,
+      "pnl": -2541.86,
       "name": "glowing.fern7609",
-      "ts": 1795974075,
+      "ts": 1796067508,
       "boost": false
     },
     "jimj": {
@@ -2143,9 +2143,28 @@
       "name": "straightforward.owl1649",
       "ts": 1796063167,
       "boost": false
+    },
+    "new.jackal9072": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "new.jackal9072",
+      "ts": 1796067508,
+      "boost": false
+    },
+    "town.dad": {
+      "n": 8,
+      "w": 4,
+      "l": 4,
+      "pnl": -153.49,
+      "name": "town.dad",
+      "ts": 1796067508,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796063167,
+  "updatedTs": 1796067508,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
