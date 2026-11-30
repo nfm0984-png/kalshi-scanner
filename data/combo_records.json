@@ -1917,9 +1917,124 @@
       "name": "ThetaCollector",
       "ts": 1796053459,
       "boost": false
+    },
+    "iman07": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "iman07",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "pcs58": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -20.86,
+      "name": "PCS58",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "crack.stand": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "crack.stand",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "bubugambler": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "bubugambler",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "wooz": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "wooz",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "tooeasy27": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "TooEasy27",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "tarnation": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "tarnation",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "sandia74": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Sandia74",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "thesillydon": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "thesillydon",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "theclosingline": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "TheClosingLine",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "econbets": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "EconBets",
+      "ts": 1796054299,
+      "boost": false
+    },
+    "new.chest": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "new.chest",
+      "ts": 1796054299,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796053459,
+  "updatedTs": 1796054299,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
