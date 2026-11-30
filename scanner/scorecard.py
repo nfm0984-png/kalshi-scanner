@@ -292,9 +292,11 @@ def pick_label(row, trial):
     return pretty or (row.get("ticker") or "Pick")
 
 
-def build(now=None):
+def build(now=None, day=None):
     now = now or datetime.now(PT)
-    day = yesterday_date(now)
+    day = day or yesterday_date(now)
+    if isinstance(day, str):
+        day = datetime.fromisoformat(day).date()
     led = json.load(open(REC)) if os.path.exists(REC) else {"picks": {}}
     trial = load_trial()
     picks = []
@@ -343,14 +345,14 @@ def build(now=None):
     }
 
 
-def write(path=OUT, now=None):
+def write(path=OUT, now=None, day=None):
     existing = {}
     if os.path.exists(path):
         try:
             existing = json.load(open(path))
         except Exception:
             existing = {}
-    data = build(now)
+    data = build(now, day=day)
     data["history"] = merge_history(existing, data)
     with open(path, "w") as f:
         json.dump(data, f, indent=2)
@@ -358,6 +360,85 @@ def write(path=OUT, now=None):
     return data
 
 
+def dates_in(existing):
+    out = set()
+    if existing and existing.get("date"):
+        out.add(existing["date"])
+    for h in (existing or {}).get("history") or []:
+        if h.get("date"):
+            out.add(h["date"])
+    return out
+
+
+def load_existing(path=OUT):
+    if not os.path.exists(path):
+        return {}
+    try:
+        return json.load(open(path))
+    except Exception:
+        return {}
+
+
+def job_is_due(now=None, event=None, path=OUT):
+    """Run on manual dispatch, in the 5 AM-11:59 AM PT morning window, or if yesterday's card is missing."""
+    now = now or datetime.now(PT)
+    now = now.astimezone(PT)
+    event = event or os.environ.get("GITHUB_EVENT_NAME") or ""
+    if event == "workflow_dispatch":
+        return True
+    if 5 <= now.hour <= 11:
+        return True
+    yesterday = (now.date() - timedelta(days=1)).isoformat()
+    return yesterday not in dates_in(load_existing(path))
+
+
+def write_backfill(path=OUT, now=None, start=None, through=None):
+    """Rebuild each day from start through `through` (inclusive) and merge into history.
+
+    The latest day becomes the front card. Idempotent: re-running refreshes pending results.
+    """
+    now = now or datetime.now(PT)
+    now = now.astimezone(PT)
+    if through is None:
+        through = yesterday_date(now)
+        # Evening / manual backfill may also close today's card (pending rows allowed).
+        # Morning scheduled runs still stop at yesterday.
+        if now.hour >= 20 or (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and now.hour >= 12):
+            through = now.date()
+    if isinstance(through, str):
+        through = datetime.fromisoformat(through).date()
+    if start is None:
+        existing = dates_in(load_existing(path))
+        if existing:
+            start = datetime.fromisoformat(min(existing)).date()
+        else:
+            start = through - timedelta(days=6)
+    if isinstance(start, str):
+        start = datetime.fromisoformat(start).date()
+    if start > through:
+        start = through
+    data = None
+    day = start
+    while day <= through:
+        data = write(path, now=now, day=day)
+        print("scorecard backfill", data["label"], "%d-%d" % (data["w"], data["l"]), "pending", data["pending"], "pnl", data["pnl"], "n", len(data["picks"]))
+        day = day + timedelta(days=1)
+    return data
+
+
 if __name__ == "__main__":
-    d = write()
-    print("scorecard", d["label"], "%d-%d" % (d["w"], d["l"]), "pending", d["pending"], "pnl", d["pnl"], "n", len(d["picks"]), "hiddenSplits", d.get("hiddenSplits") or 0, "history", len(d.get("history") or []))
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--backfill", action="store_true", help="Rebuild missing/recent days and merge history")
+    ap.add_argument("--through", default=None, help="ISO date to backfill through (default: yesterday PT)")
+    ap.add_argument("--start", default=None, help="ISO date to start backfill (default: earliest existing card)")
+    ap.add_argument("--if-due", action="store_true", help="Exit 0 without writing when the daily job is not due")
+    args = ap.parse_args()
+    if args.if_due and not job_is_due():
+        print("scorecard: not due, skip")
+    elif args.backfill or args.through or args.start:
+        d = write_backfill(start=args.start, through=args.through)
+        print("scorecard", d["label"], "%d-%d" % (d["w"], d["l"]), "pending", d["pending"], "pnl", d["pnl"], "n", len(d["picks"]), "hiddenSplits", d.get("hiddenSplits") or 0, "history", len(d.get("history") or []))
+    else:
+        d = write()
+        print("scorecard", d["label"], "%d-%d" % (d["w"], d["l"]), "pending", d["pending"], "pnl", d["pnl"], "n", len(d["picks"]), "hiddenSplits", d.get("hiddenSplits") or 0, "history", len(d.get("history") or []))

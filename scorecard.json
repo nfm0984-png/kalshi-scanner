@@ -1,181 +1,289 @@
 {
-  "date": "2026-11-26",
-  "label": "Thu Nov 26, 2026 PT",
-  "updatedAt": "Fri Nov 27 \u00b7 6:35 AM PT",
-  "w": 4,
-  "l": 3,
-  "pending": 0,
-  "pnl": 0.46,
+  "date": "2026-11-29",
+  "label": "Sun Nov 29, 2026 PT",
+  "updatedAt": "Sun Nov 29 \u00b7 11:56 PM PT",
+  "w": 9,
+  "l": 2,
+  "pending": 2,
+  "pnl": -0.07,
   "pnlNote": "Flat $1 at the first shown price \u00b7 unique contracts only",
   "hiddenSplits": 0,
   "breakdown": [
     {
-      "w": 4,
-      "l": 3,
-      "pending": 0,
-      "pnl": 0.46,
-      "n": 7,
+      "w": 9,
+      "l": 2,
+      "pending": 2,
+      "pnl": -0.07,
+      "n": 13,
       "label": "Single capper"
     },
     {
-      "w": 3,
+      "w": 8,
       "l": 2,
-      "pending": 0,
-      "pnl": -0.46,
-      "n": 5,
+      "pending": 2,
+      "pnl": -0.6,
+      "n": 12,
       "label": "Singles"
     },
     {
       "w": 1,
-      "l": 1,
+      "l": 0,
       "pending": 0,
-      "pnl": 0.92,
-      "n": 2,
+      "pnl": 0.53,
+      "n": 1,
       "label": "Combos"
     },
     {
-      "w": 1,
-      "l": 2,
-      "pending": 0,
-      "pnl": -0.08,
-      "n": 3,
+      "w": 0,
+      "l": 1,
+      "pending": 1,
+      "pnl": -1.0,
+      "n": 2,
       "label": "Underdogs (\u22652.0x)"
     },
     {
-      "w": 3,
+      "w": 9,
       "l": 1,
-      "pending": 0,
-      "pnl": 0.54,
-      "n": 4,
+      "pending": 1,
+      "pnl": 0.93,
+      "n": 11,
       "label": "Favorites (<2.0x)"
     }
   ],
   "picks": [
     {
-      "capper": "Ryqeux",
-      "ticker": "KXMVECROSSCATEGORY-S2026E7X5H33MBIGKX7LU-XZYQRN5JD",
+      "capper": "ascoges",
+      "ticker": "KXJ2LEAGUEGAME-26NOV29VEGMON-VEG",
+      "side": "YES",
+      "combo": false,
+      "price": 0.9727,
+      "payout": 1.03,
+      "startTs": 1795939200,
+      "label": "Vegalta",
+      "result": "W",
+      "pnl": 0.03,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "ascoges"
+      ],
+      "capperNote": "ascoges"
+    },
+    {
+      "capper": "glowing.fern7609",
+      "ticker": "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML",
       "side": "YES",
       "combo": true,
-      "price": 0.342,
-      "payout": 2.92,
-      "startTs": 1795690800,
-      "label": "yes Daniel Rincon,yes Anna-Lena Friedsam,yes Suzan Lamens",
+      "price": 0.654,
+      "payout": 1.53,
+      "startTs": 1795975200,
+      "label": "no Atlanta wins by over 3.5 points,yes Cincinnati wins by over 1.5 points",
       "result": "W",
-      "pnl": 1.92,
+      "pnl": 0.53,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "Ryqeux"
+        "glowing.fern7609"
       ],
-      "capperNote": "Ryqeux"
+      "capperNote": "glowing.fern7609"
     },
     {
-      "capper": "falcon999",
-      "ticker": "KXNFLGAME-26NOV26CHIDET-CHI",
+      "capper": "sharp.curve",
+      "ticker": "KXNFLGAME-26NOV29TENJAC-TEN",
       "side": "YES",
       "combo": false,
-      "price": 0.51,
-      "payout": 1.96,
-      "startTs": 1795716000,
-      "label": "Chicago",
-      "result": "W",
-      "pnl": 0.96,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "falcon999"
-      ],
-      "capperNote": "falcon999"
-    },
-    {
-      "capper": "powerful.terrier4093",
-      "ticker": "KXMVECROSSCATEGORY-S202674VMVOW3KB2FZLDE-MB6BBVWXY",
-      "side": "YES",
-      "combo": true,
-      "price": 0.491,
-      "payout": 2.04,
-      "startTs": 1795716000,
-      "label": "yes Dallas,yes Detroit over 20.5 points,yes Dallas over 24.5 points",
+      "price": 0.13,
+      "payout": 7.69,
+      "startTs": 1795975200,
+      "label": "Tennessee",
       "result": "L",
       "pnl": -1.0,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "powerful.terrier4093"
+        "sharp.curve"
       ],
-      "capperNote": "powerful.terrier4093"
+      "capperNote": "sharp.curve"
     },
     {
-      "capper": "FFun",
-      "ticker": "KXATPCHALLENGERMATCH-26NOV26NEFWIL-NEF",
+      "capper": "ascoges",
+      "ticker": "KXSUPERLIGGAME-26NOV29FENERZ-FEN",
       "side": "YES",
       "combo": false,
-      "price": 0.7339,
-      "payout": 1.36,
-      "startTs": 1795727400,
-      "label": "Axel Nefve",
+      "price": 0.989,
+      "payout": 1.01,
+      "startTs": 1795978800,
+      "label": "Fenerbahce",
       "result": "W",
-      "pnl": 0.36,
+      "pnl": 0.01,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "FFun"
+        "ascoges"
       ],
-      "capperNote": "FFun"
+      "capperNote": "ascoges"
     },
     {
-      "capper": "spot.ship",
-      "ticker": "KXNFLTD-26NOV26KCBUF-BUFJALLEN17-1",
+      "capper": "ascoges",
+      "ticker": "KXCZEFLGAME-26NOV29FCZSPA-SPA",
       "side": "YES",
       "combo": false,
-      "price": 0.52,
-      "payout": 1.92,
-      "startTs": 1795742400,
-      "label": "Josh Allen: 1+",
+      "price": 0.9822,
+      "payout": 1.02,
+      "startTs": 1795982400,
+      "label": "Sparta Prague",
+      "result": "W",
+      "pnl": 0.02,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "ascoges"
+      ],
+      "capperNote": "ascoges"
+    },
+    {
+      "capper": "ascoges",
+      "ticker": "KXHNLGAME-26NOV29HAJRUD-HAJ",
+      "side": "YES",
+      "combo": false,
+      "price": 0.9642,
+      "payout": 1.04,
+      "startTs": 1795982400,
+      "label": "Hajduk",
+      "result": "W",
+      "pnl": 0.04,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "ascoges"
+      ],
+      "capperNote": "ascoges"
+    },
+    {
+      "capper": "ascoges",
+      "ticker": "KXELITESERIENGAME-26NOV29VIKVIF-VIK",
+      "side": "YES",
+      "combo": false,
+      "price": 0.99,
+      "payout": 1.01,
+      "startTs": 1795986900,
+      "label": "Viking",
+      "result": "W",
+      "pnl": 0.01,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "ascoges"
+      ],
+      "capperNote": "ascoges"
+    },
+    {
+      "capper": "jo.ca",
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
+      "side": "YES",
+      "combo": false,
+      "price": 0.54,
+      "payout": 1.85,
+      "startTs": 1795987500,
+      "label": "Washington wins by over 6.5 points",
+      "result": "W",
+      "pnl": 0.85,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "jo.ca"
+      ],
+      "capperNote": "jo.ca"
+    },
+    {
+      "capper": "Snowyweeb",
+      "ticker": "KXNHLGAME-26NOV29VANBOS-BOS",
+      "side": "YES",
+      "combo": false,
+      "price": 0.75,
+      "payout": 1.33,
+      "startTs": 1795989600,
+      "label": "Boston",
+      "result": "W",
+      "pnl": 0.33,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "Snowyweeb"
+      ],
+      "capperNote": "Snowyweeb"
+    },
+    {
+      "capper": "djcheecake",
+      "ticker": "KXNBAGAME-26NOV29DENTOR-DEN",
+      "side": "YES",
+      "combo": false,
+      "price": 0.57,
+      "payout": 1.75,
+      "startTs": 1795993200,
+      "label": "Denver",
       "result": "L",
       "pnl": -1.0,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "spot.ship"
+        "djcheecake"
       ],
-      "capperNote": "spot.ship"
+      "capperNote": "djcheecake"
     },
     {
-      "capper": "FFun",
-      "ticker": "KXITFWMATCH-26NOV26ROUALV-ROU",
+      "capper": "ascoges",
+      "ticker": "KXCHLLDPGAME-26NOV29UCHUA-UC",
       "side": "YES",
       "combo": false,
-      "price": 0.82,
-      "payout": 1.22,
-      "startTs": 1795748400,
-      "label": "Ruth Roura Llaverias",
+      "price": 0.9,
+      "payout": 1.11,
+      "startTs": 1795996800,
+      "label": "Universidad Catolica",
       "result": "W",
-      "pnl": 0.22,
+      "pnl": 0.11,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "FFun"
+        "ascoges"
       ],
-      "capperNote": "FFun"
+      "capperNote": "ascoges"
     },
     {
-      "capper": "falcon999",
-      "ticker": "KXNCAAMBGAME-26NOV26BAYGONZ-BAY",
+      "capper": "ascoges",
+      "ticker": "KXLIGAMXADVANCE-26NOV29CRALEO-CRA",
       "side": "YES",
       "combo": false,
-      "price": 0.4,
-      "payout": 2.5,
-      "startTs": 1795753800,
-      "label": "Baylor",
-      "result": "L",
-      "pnl": -1.0,
+      "price": 0.9824,
+      "payout": 1.02,
+      "startTs": 1796018400,
+      "label": "Cruz Azul advances",
+      "result": "pending",
+      "pnl": null,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "falcon999"
+        "ascoges"
       ],
-      "capperNote": "falcon999"
+      "capperNote": "ascoges"
+    },
+    {
+      "capper": "reluctant.fox5394",
+      "ticker": "KXLIGAMXGAME-26NOV29CRALEO-LEO",
+      "side": "YES",
+      "combo": false,
+      "price": 0.09,
+      "payout": 11.11,
+      "startTs": 1796018400,
+      "label": "Reg Time: Leon",
+      "result": "pending",
+      "pnl": null,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "reluctant.fox5394"
+      ],
+      "capperNote": "reluctant.fox5394"
     }
   ],
   "history": [
@@ -191,10 +299,10 @@
     {
       "date": "2026-11-25",
       "label": "Wed Nov 25, 2026 PT",
-      "w": 18,
+      "w": 19,
       "l": 25,
-      "pending": 1,
-      "pnl": -14.3,
+      "pending": 0,
+      "pnl": -13.74,
       "n": 44
     },
     {
@@ -205,6 +313,33 @@
       "pending": 0,
       "pnl": 0.46,
       "n": 7
+    },
+    {
+      "date": "2026-11-27",
+      "label": "Fri Nov 27, 2026 PT",
+      "w": 3,
+      "l": 6,
+      "pending": 0,
+      "pnl": -3.13,
+      "n": 9
+    },
+    {
+      "date": "2026-11-28",
+      "label": "Sat Nov 28, 2026 PT",
+      "w": 6,
+      "l": 5,
+      "pending": 0,
+      "pnl": -3.47,
+      "n": 11
+    },
+    {
+      "date": "2026-11-29",
+      "label": "Sun Nov 29, 2026 PT",
+      "w": 9,
+      "l": 2,
+      "pending": 2,
+      "pnl": -0.07,
+      "n": 13
     }
   ]
 }

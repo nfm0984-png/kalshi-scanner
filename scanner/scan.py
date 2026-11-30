@@ -1545,7 +1545,22 @@ def tag_short_price(p):
     return p
 
 
-def classify_hidden_pick(c, p, now, stats=None):
+def stale6c(p):
+    """True when the pick's (already computed) slip is more than 6¢ worse than entry."""
+    try:
+        slip = p.get("slip")
+        return slip is not None and float(slip) > 6
+    except (TypeError, ValueError):
+        return False
+
+
+def apply_consistent_slip(p):
+    """Set p['slip'] from the shared consistent_slip rule and return it."""
+    p["slip"] = consistent_slip(p)
+    return p
+
+
+def classify_hidden_pick(c, p, now, stats=None, check_slip=True):
     """Return a dropReasons key or None if the pick should show."""
     if not is_near_term_pick(p, now):
         tk = (p.get("ticker") or "") + " " + (p.get("bt") or "") + " " + (p.get("league") or "")
@@ -1557,12 +1572,8 @@ def classify_hidden_pick(c, p, now, stats=None):
         return "futuresOrHorizon"
     if not stake_ok(p):
         return "sub1000"
-    slip = p.get("slip")
-    try:
-        if slip is not None and float(slip) > 6:
-            return "stale6c"
-    except (TypeError, ValueError):
-        pass
+    if check_slip and stale6c(p):
+        return "stale6c"
     if not capper_shown_ok(c, now, p, stats):
         return "qualityOrForm"
     if not pick_payout_ok(p):
@@ -2620,7 +2631,14 @@ def picks_for_slate(c, now=None):
     fol = list(c.get("followingPicks") or [])
     use = fol if fol else list(c.get("picks") or [])
     ts = now if now is not None else time.time()
-    return [p for p in use if is_near_term_pick(p, ts) and stake_ok(p) and capper_shown_ok(c, ts, p) and pick_payout_ok(p)]
+    out = []
+    for p in use:
+        pp = dict(p)
+        apply_consistent_slip(pp)
+        if classify_hidden_pick(c, pp, ts):
+            continue
+        out.append(pp)
+    return out
 
 
 def followed_slate_cappers(cappers, pinned, now=None):
@@ -2711,7 +2729,7 @@ def group_games(cappers, now, log=print):
     for c in cappers:
         rec = c.get("graded")
         for p in c.get("picks") or []:
-            why = classify_hidden_pick(c, p, now, qstats)
+            why = classify_hidden_pick(c, p, now, qstats, check_slip=False)
             if why:
                 bump_drop(getattr(group_games, "_cov", None), why)
                 continue
@@ -2802,7 +2820,10 @@ def group_games(cappers, now, log=print):
                 continue
             p["backers"].sort(key=lambda b: -(b.get("cost") or 0))
             p["total"] = round(sum(b.get("cost") or 0 for b in p["backers"]), 2)
-            p["slip"] = consistent_slip(p)
+            apply_consistent_slip(p)
+            if stale6c(p):
+                bump_drop(getattr(group_games, "_cov", None), "stale6c")
+                continue
             kept.append(p)
         if not kept:
             continue
@@ -3060,12 +3081,18 @@ def carry_forward_following(new_picks, prev, now, http, mcache, ecache, log=prin
     def allowed(p):
         if pinset is not None and nick_key(p.get("nickname")).lower() not in pinset:
             return False
-        if not stake_ok(p):
-            return False
+        pp = dict(p)
+        apply_consistent_slip(pp)
         cap = prev_caps.get(nick_key(p.get("nickname")).lower())
-        if cap is not None and not capper_shown_ok(cap, now, p):
-            return False
-        return is_near_term_pick(p, now)
+        why = classify_hidden_pick(cap, pp, now) if cap is not None else (
+            "sub1000" if not stake_ok(pp) else ("futuresOrHorizon" if not is_near_term_pick(pp, now) else ("stale6c" if stale6c(pp) else None))
+        )
+        if cap is None:
+            # Still-followed books not in prev capper map: keep the prior near-term + stake + 6¢ checks.
+            if why:
+                return False
+            return True
+        return why is None
     seen = {fid(p) for p in (new_picks or []) if allowed(p)}
     out = [p for p in (new_picks or []) if allowed(p)]
     carried = 0

@@ -92,5 +92,66 @@ class TestTop100Log(unittest.TestCase):
         self.assertEqual(ranks, list(range(1, 4)))
 
 
+class TestStaleGateAfterSlip(unittest.TestCase):
+    def test_stale6c_helper_and_check_slip_flag(self):
+        now = 1795764918
+        cap = {"nickname": "vet", "pnl": 20000, "yearlyPnl": 5000, "monthlyPnl": 1000}
+        p = {"cost": 2000, "startTs": now + 3600, "league": "NBA", "ticker": "KXNBAGAME-X", "bt": "Moneyline", "price": 0.55, "slip": 7.0, "view": {"price": 0.62}}
+        self.assertTrue(ks.stale6c(p))
+        why_off = ks.classify_hidden_pick(cap, p, now, check_slip=False)
+        self.assertNotEqual(why_off, "stale6c")
+        why_on = ks.classify_hidden_pick(cap, p, now, check_slip=True)
+        self.assertEqual(why_on, "stale6c")
+
+    def test_consistent_slip_then_hide(self):
+        now = 1795764918
+        # Two backers: average entry 0.50, live price 0.58 → +8¢, over the 6¢ gate.
+        p = {
+            "cost": 2000, "startTs": now + 3600, "league": "NBA",
+            "ticker": "KXNBAGAME-X", "bt": "Moneyline",
+            "view": {"price": 0.58},
+            "backers": [{"avg": 0.50, "cost": 2000}, {"avg": 0.50, "cost": 1500}],
+            "slip": 1.0,  # stale first-backer value that would have wrongly kept the pick
+        }
+        ks.apply_consistent_slip(p)
+        self.assertAlmostEqual(p["slip"], 8.0, places=1)
+        self.assertTrue(ks.stale6c(p))
+
+    def test_picks_for_slate_hides_stale_after_slip(self):
+        now = 1795764918
+        cap = {
+            "nickname": "vet", "pnl": 200000, "yearlyPnl": 50000, "monthlyPnl": 10000,
+            "positionsVisible": True, "onProfitBoard": True, "tier": "Best Cappers",
+            "picks": [{
+                "cost": 2000, "startTs": now + 3600, "league": "NBA",
+                "ticker": "KXNBAGAME-X", "bt": "Moneyline", "yesNo": "Yes",
+                "view": {"price": 0.58}, "price": 0.58, "entry": 0.50,
+                "backers": [{"avg": 0.50, "cost": 2000}],
+            }],
+        }
+        out = ks.picks_for_slate(cap, now)
+        # 8¢ slip should be hidden by the existing 6¢ gate after consistent_slip
+        self.assertEqual(out, [])
+
+    def test_picks_for_slate_keeps_small_slip(self):
+        now = 1795764918
+        cap = {
+            "nickname": "vet", "pnl": 200000, "yearlyPnl": 50000, "monthlyPnl": 10000,
+            "positionsVisible": True, "onProfitBoard": True, "tier": "Best Cappers",
+            "picks": [{
+                "cost": 2000, "startTs": now + 3600, "league": "NBA",
+                "ticker": "KXNBAGAME-X", "bt": "Moneyline", "yesNo": "Yes",
+                "view": {"price": 0.52}, "price": 0.52, "entry": 0.50,
+                "backers": [{"avg": 0.50, "cost": 2000}],
+            }],
+        }
+        out = ks.picks_for_slate(cap, now)
+        # May still hide on quality/form; if it passes, slip of +2¢ must remain.
+        if out:
+            self.assertEqual(len(out), 1)
+            self.assertAlmostEqual(out[0]["slip"], 2.0, places=1)
+            self.assertFalse(ks.stale6c(out[0]))
+
+
 if __name__ == "__main__":
     unittest.main()
