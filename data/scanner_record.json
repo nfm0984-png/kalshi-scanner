@@ -3787,7 +3787,59 @@
       "label": "Universidad Catolica",
       "league": "Sports",
       "gradedTs": 1796006281
+    },
+    "ascoges|KXLIGAMXADVANCE-26NOV29CRALEO-CRA|Yes": {
+      "capper": "ascoges",
+      "ticker": "KXLIGAMXADVANCE-26NOV29CRALEO-CRA",
+      "side": "Yes",
+      "price": 0.9824,
+      "startTs": 1796018400,
+      "firstTs": 1796013952,
+      "combo": false,
+      "status": "open",
+      "game": "Cruz Azul vs Leon",
+      "label": "Cruz Azul advances",
+      "league": "Soccer"
+    },
+    "reluctant.fox5394|KXLIGAMXGAME-26NOV29CRALEO-LEO|Yes": {
+      "capper": "reluctant.fox5394",
+      "ticker": "KXLIGAMXGAME-26NOV29CRALEO-LEO",
+      "side": "Yes",
+      "price": 0.09,
+      "startTs": 1796018400,
+      "firstTs": 1796013952,
+      "combo": false,
+      "status": "open",
+      "game": "Cruz Azul vs Leon: Regulation Time Moneyline",
+      "label": "Reg Time: Leon",
+      "league": "Soccer"
+    },
+    "worthwhile.platypus1457|KXNFLGAME-26NOV30CARTB-TB|No": {
+      "capper": "worthwhile.platypus1457",
+      "ticker": "KXNFLGAME-26NOV30CARTB-TB",
+      "side": "No",
+      "price": 0.36,
+      "startTs": 1796087700,
+      "firstTs": 1796013952,
+      "combo": false,
+      "status": "open",
+      "game": "Carolina vs Tampa Bay",
+      "label": "Tampa Bay",
+      "league": "NFL"
+    },
+    "DougieDiggs|KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes": {
+      "capper": "DougieDiggs",
+      "ticker": "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ",
+      "side": "Yes",
+      "price": 0.737,
+      "startTs": 1796490000,
+      "firstTs": 1796013952,
+      "combo": true,
+      "status": "open",
+      "game": "Indiana vs UCLA",
+      "label": "no UCLA wins by over 3.5 points,no Texas wins by over 3.5 points,no Wake Forest wins by over 17.5 points",
+      "league": "NCAAF"
     }
   },
-  "updatedTs": 1796011405
+  "updatedTs": 1796013952
 }

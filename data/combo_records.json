@@ -509,7 +509,7 @@
       "l": 4,
       "pnl": 117.28,
       "name": "FFun",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "stiinzy": {
@@ -756,7 +756,7 @@
       "l": 3,
       "pnl": 60.64,
       "name": "don.tony",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "fit.shirt": {
@@ -765,7 +765,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "fit.shirt",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "arbitrary.lovebird6719": {
@@ -1133,12 +1133,12 @@
       "boost": false
     },
     "kyle.ligthart": {
-      "n": 6,
+      "n": 5,
       "w": 1,
-      "l": 5,
-      "pnl": -4.37,
+      "l": 4,
+      "pnl": -0.37,
       "name": "Kyle.Ligthart",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "international.starling4828": {
@@ -1147,7 +1147,7 @@
       "l": 3,
       "pnl": -1.62,
       "name": "international.starling4828",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "bed.catch": {
@@ -1232,12 +1232,12 @@
       "boost": false
     },
     "arsenalcaddie": {
-      "n": 5,
-      "w": 0,
+      "n": 6,
+      "w": 1,
       "l": 5,
-      "pnl": -5055.89,
+      "pnl": -4545.34,
       "name": "ArsenalCaddie",
-      "ts": 1795925406,
+      "ts": 1796013952,
       "boost": false
     },
     "imperial.deer3359": {
@@ -1382,7 +1382,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "calm.lizard1107",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "mauricioheredia": {
@@ -1391,7 +1391,7 @@
       "l": 0,
       "pnl": 1.29,
       "name": "MauricioHeredia",
-      "ts": 1795963454,
+      "ts": 1796013952,
       "boost": false
     },
     "xenogeneic.toucan0825": {
@@ -1672,9 +1672,45 @@
       "name": "beckford",
       "ts": 1796011405,
       "boost": false
+    },
+    "dougiediggs": {
+      "n": 27,
+      "w": 11,
+      "l": 16,
+      "pnl": -998.13,
+      "name": "DougieDiggs",
+      "ts": 1796013952,
+      "boost": false
+    },
+    "worthwhile.platypus1457": {
+      "n": 24,
+      "w": 6,
+      "l": 18,
+      "pnl": -4747.09,
+      "name": "worthwhile.platypus1457",
+      "ts": 1796013952,
+      "boost": false
+    },
+    "jxvi": {
+      "n": 192,
+      "w": 75,
+      "l": 117,
+      "pnl": -0.71,
+      "name": "jxvi",
+      "ts": 1796013952,
+      "boost": false
+    },
+    "degentrustfund": {
+      "n": 44,
+      "w": 25,
+      "l": 19,
+      "pnl": 1182.81,
+      "name": "DegenTrustFund",
+      "ts": 1796013952,
+      "boost": true
     }
   },
   "minN": 30,
-  "updatedTs": 1796011405,
+  "updatedTs": 1796013952,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
