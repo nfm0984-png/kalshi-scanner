@@ -1799,9 +1799,127 @@
       "name": "Kearney",
       "ts": 1796049878,
       "boost": false
+    },
+    "shaptown88": {
+      "n": 13,
+      "w": 2,
+      "l": 11,
+      "pnl": -19.98,
+      "name": "Shaptown88",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "embarrassed.tyrannosaurus": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "embarrassed.tyrannosaurus",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "cashout2419": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Cashout2419",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "kvm27": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "kvm27",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "bipbop": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "BipBop",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "pg00": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "pg00",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "qbert": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "qbert",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "principal.pointer046": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "principal.pointer046",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "shinoda": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Shinoda",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "usdc.enthusiast.atlb": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "USDC.enthusiast.ATLB",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "dylanpredicts": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "dylanpredicts",
+      "ts": 1796053459,
+      "boost": false
+    },
+    "thetacollector": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "ThetaCollector",
+      "ts": 1796053459,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796049878,
+  "updatedTs": 1796053459,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
