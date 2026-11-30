@@ -88,7 +88,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "pogoburger",
-      "ts": 1795963454,
+      "ts": 1796011405,
       "boost": false
     },
     "door.whale": {
@@ -471,7 +471,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "BWmarkets",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "rev.z": {
@@ -658,12 +658,12 @@
       "boost": false
     },
     "bird.pointer": {
-      "n": 7,
-      "w": 3,
+      "n": 8,
+      "w": 4,
       "l": 4,
-      "pnl": 21.08,
+      "pnl": 38.78,
       "name": "bird.pointer",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "empiremaker70": {
@@ -681,7 +681,7 @@
       "l": 15,
       "pnl": 112.8,
       "name": "Confubae",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "onepunchpanda": {
@@ -691,7 +691,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Onepunchpanda",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "ryqeux": {
@@ -737,7 +737,7 @@
       "l": 0,
       "pnl": 1.01,
       "name": "djm975",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "chasingunits": {
@@ -817,9 +817,9 @@
       "n": 121,
       "w": 68,
       "l": 53,
-      "pnl": -1552.55,
+      "pnl": -1549.86,
       "name": "getabrainclown",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "wet.ape": {
@@ -921,7 +921,7 @@
       "l": 2,
       "pnl": -0.17,
       "name": "biscuitshooker",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "caughtintheusa": {
@@ -1030,7 +1030,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "captainamerica.",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "jspana99": {
@@ -1359,12 +1359,12 @@
       "boost": false
     },
     "tcsp.dad": {
-      "n": 10,
-      "w": 2,
+      "n": 11,
+      "w": 3,
       "l": 8,
-      "pnl": -231.73,
+      "pnl": -231.14,
       "name": "tcsp.dad",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "yard.work": {
@@ -1373,7 +1373,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "yard.work",
-      "ts": 1795940924,
+      "ts": 1796011405,
       "boost": false
     },
     "calm.lizard1107": {
@@ -1663,9 +1663,18 @@
       "name": "prospective.beetle3089",
       "ts": 1796006281,
       "boost": false
+    },
+    "beckford": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "beckford",
+      "ts": 1796011405,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796006281,
+  "updatedTs": 1796011405,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
