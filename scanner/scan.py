@@ -186,7 +186,7 @@ PINNED_TAGS = {PINNED_TAG, "My 40", "Top 10", "Following"}  # accept older badge
 def is_pin_tag(v):
     return (v or "") in PINNED_TAGS
 
-TARGET_FOLLOW = 200  # persistent top 200 of *good* cappers; manuals stay pinned
+TARGET_FOLLOW = 300  # persistent top 300 of *good* cappers; manuals stay pinned (was 200; widened Nov 30 2026)
 # Best Cappers is a persistent top-200 database of official-leaderboard cappers whose public
 # positions or posts are viewable, official all-time profit is positive, and the
 # closed record is a real winning sample (n>=10, W>L; if n>=100 the win rate
@@ -199,6 +199,12 @@ MIN_FOLLOW_WILSON = 0.40  # small-sample (n<100) 95% Wilson lower bound
 MIN_FOLLOW_LARGE_N = 100
 MIN_FOLLOW_LARGE_WR = 0.525  # n>=100 must clear 52.5% (drops coin-flip whales)
 MIN_FOLLOW_FORM_N = 5
+# Proven-earner lane (Nov 30 2026): official profit-leaderboard names with a big official
+# profit but a thin reconstructed record (n<10) may join Best Cappers when the small record
+# is still winning (W>L, at most 1 loss). Veterans (n>=10) still rank above them via
+# rotation_score. Bet-level gates ($1k min, MM, jackpot, stale, payout floor) are unchanged.
+MIN_THIN_EARNER_PNL = 5000.0
+MAX_THIN_EARNER_LOSSES = 1
 MIN_FOLLOW_PNL = 0.01  # any official profit > 0
 FOLLOW_WORKERS = 12  # parallel inspect in follow-check so ~200 names finish in about 5–8 min
 SCAN_WORKERS = 6  # parallel inspect on the full scan so 200 pins + 200 rotates fit the job timeout
@@ -1643,7 +1649,9 @@ def follow_fail_reason(cap):
     # Use settled W+L as the sample, not a possibly padded grade n.
     n = (w + l) if (w + l) > 0 else n_raw
     if n < MIN_FOLLOW_SAMPLE:
-        return "thin record %d-%d (need n>=%d)" % (w, l, MIN_FOLLOW_SAMPLE)
+        if not is_thin_proven_earner(cap, pnl, w, l, n):
+            return "thin record %d-%d (need n>=%d)" % (w, l, MIN_FOLLOW_SAMPLE)
+        return None
     if w <= l:
         return "losing or even record %d-%d" % (w, l)
     wr = float(w) / float(n)
@@ -1662,6 +1670,15 @@ def follow_fail_reason(cap):
     if fw is not None and fl is not None and (fw_i + fl_i) >= MIN_FOLLOW_FORM_N and fw_i < fl_i:
         return "recent form collapsing %d-%d" % (fw_i, fl_i)
     return None
+
+
+def is_thin_proven_earner(cap, pnl, w, l, n):
+    """Thin-record exception: official profit-board earner, big official profit, still winning."""
+    try:
+        big = pnl is not None and float(pnl) >= MIN_THIN_EARNER_PNL
+    except (TypeError, ValueError):
+        big = False
+    return bool(n >= 1 and w > l and l <= MAX_THIN_EARNER_LOSSES and big and on_profit_leaderboard(cap))
 
 
 def is_trackable(cap):
