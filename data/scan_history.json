@@ -1,6 +1,28 @@
 {
-  "updatedAt": "Sun Nov 29 \u00b7 8:45 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 9:45 PM PT",
   "scans": [
+    {
+      "ts": 1796017535,
+      "at": "Sun Nov 29 \u00b7 9:45 PM PT",
+      "names": 448,
+      "newFollows": [
+        "unknown.address",
+        "boobvoo"
+      ],
+      "followed": 148,
+      "target": 200,
+      "openPicks": 3,
+      "ids": [
+        "KXNFLGAME-26NOV30CARTB-TB|No",
+        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "ippeiarbs|KXCOACHOUTMLB-26DEC01-MQUA|No",
+        "ippeiarbs|KXCOACHOUTMLB-26DEC01-TVIT|No",
+        "ippeiarbs|KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
+        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
+        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
+      ]
+    },
     {
       "ts": 1796013952,
       "at": "Sun Nov 29 \u00b7 8:45 PM PT",
@@ -988,24 +1010,6 @@
       "ids": [
         "KXNFLGAME-26NOV27DENPIT-DEN|Yes",
         "KXNFLSPREAD-26NOV27DENPIT-DEN4|Yes",
-        "KXNBAGAME-26NOV27LALSAS-LAL|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795792218,
-      "at": "Fri Nov 27 \u00b7 7:10 AM PT",
-      "names": 176,
-      "newFollows": [
-        "sej4974"
-      ],
-      "followed": 97,
-      "target": 100,
-      "openPicks": 4,
-      "ids": [
-        "KXATPCHALLENGERMATCH-26NOV27MARJUS-JUS|Yes",
-        "KXNFLGAME-26NOV27DENPIT-DEN|Yes",
         "KXNBAGAME-26NOV27LALSAS-LAL|Yes",
         "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"

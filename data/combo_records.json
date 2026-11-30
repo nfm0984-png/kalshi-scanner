@@ -97,7 +97,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "door.whale",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": false
     },
     "reluctant.fox5394": {
@@ -106,7 +106,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "reluctant.fox5394",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": false
     },
     "yunktrader": {
@@ -124,7 +124,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "iluminado",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": false
     },
     "regine": {
@@ -481,7 +481,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Rev.Z",
-      "ts": 1795963454,
+      "ts": 1796017535,
       "boost": false
     },
     "contango": {
@@ -564,7 +564,7 @@
       "l": 4,
       "pnl": -1.18,
       "name": "absolute.turtle7508",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": false
     },
     "frankcash": {
@@ -1039,7 +1039,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "jspana99",
-      "ts": 1795963454,
+      "ts": 1796017535,
       "boost": false
     },
     "sej4974": {
@@ -1160,12 +1160,12 @@
       "boost": false
     },
     "ascoges": {
-      "n": 828,
-      "w": 653,
-      "l": 175,
-      "pnl": 2489.89,
+      "n": 804,
+      "w": 643,
+      "l": 161,
+      "pnl": 4202.84,
       "name": "ascoges",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": true
     },
     "ippeiarbs": {
@@ -1409,16 +1409,16 @@
       "l": 14,
       "pnl": 9852.97,
       "name": "DTWD",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": false
     },
     "collective.goat1258": {
-      "n": 152,
-      "w": 79,
-      "l": 73,
-      "pnl": 1156.58,
+      "n": 159,
+      "w": 83,
+      "l": 76,
+      "pnl": 1249.44,
       "name": "collective.goat1258",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": true
     },
     "phillnmyself229": {
@@ -1427,7 +1427,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "phillnmyself229",
-      "ts": 1795966828,
+      "ts": 1796017535,
       "boost": false
     },
     "trojanhorsey": {
@@ -1708,9 +1708,27 @@
       "name": "DegenTrustFund",
       "ts": 1796013952,
       "boost": true
+    },
+    "unknown.address": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "unknown.address",
+      "ts": 1796017535,
+      "boost": false
+    },
+    "boobvoo": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "boobvoo",
+      "ts": 1796017535,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796013952,
+  "updatedTs": 1796017535,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

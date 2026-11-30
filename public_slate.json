@@ -1,26 +1,8 @@
 {
   "source": "kalshi",
-  "ts": 1796014734,
-  "updatedAt": "Sun Nov 29 \u00b7 8:58 PM PT",
+  "ts": 1796018165,
+  "updatedAt": "Sun Nov 29 \u00b7 9:56 PM PT",
   "picks": [
-    {
-      "ticker": "KXLIGAMXADVANCE-26NOV29CRALEO-CRA",
-      "yesNo": "Yes",
-      "side": "Cruz Azul advances",
-      "game": "Cruz Azul vs Leon",
-      "startTs": 1796018400,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV29CRALEO-LEO",
-      "yesNo": "Yes",
-      "side": "Reg Time: Leon",
-      "game": "Cruz Azul vs Leon: Regulation Time Moneyline",
-      "startTs": 1796018400,
-      "bt": "Moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
       "yesNo": "No",
@@ -28,42 +10,6 @@
       "game": "Carolina vs Tampa Bay",
       "startTs": 1796087700,
       "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOACHOUTMLB-26DEC01-TVIT",
-      "yesNo": "No",
-      "side": "Tony Vitello",
-      "game": "Pro Baseball: Managers Out",
-      "startTs": 1796137200,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOACHOUTMLB-26DEC01-MQUA",
-      "yesNo": "No",
-      "side": "Matt Quatraro",
-      "game": "Pro Baseball: Managers Out",
-      "startTs": 1796137200,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG",
-      "yesNo": "Yes",
-      "side": "Stays with New York G or Retires",
-      "game": "Kayvon Thibodeaux's Next Team",
-      "startTs": 1796137200,
-      "bt": "Other",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLNEXTTEAM-26BTHOMAS7-JAC",
-      "yesNo": "Yes",
-      "side": "Jacksonville",
-      "game": "Brian Thomas Jr. Next Team",
-      "startTs": 1796137200,
-      "bt": "Other",
       "n": 1
     },
     {
@@ -79,7 +25,7 @@
       "ticker": "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ",
       "yesNo": "Yes",
       "side": "no UCLA wins by over 3.5 points,no Texas wins by over 3.5 points,no Wake Forest wins by over 17.5 points \u00b7 3-leg combo",
-      "game": "Indiana vs UCLA",
+      "game": "MVE",
       "startTs": 1796490000,
       "bt": "Combo",
       "n": 1
