@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Sun Nov 29 \u00b7 3:41 PM PT",
+  "updatedAt": "Sun Nov 29 \u00b7 5:02 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -7706,9 +7706,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Nov 24 \u00b7 8:43 PM PT",
       "recordedTs": 1795581788,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 5:02 PM PT"
     },
     {
       "id": "regine|KXNCAAMBGAME-26NOV24VCUCSU-VCU|Yes",
@@ -10037,9 +10037,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 1:42 PM PT",
       "recordedTs": 1795988555,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 5:02 PM PT"
     },
     {
       "id": "DTWD|KXNCAAMBSPREAD-26NOV29QUCHOU-HOU31|No",
@@ -10079,9 +10079,9 @@
       "bt": "Totals",
       "recordedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
       "recordedTs": 1795992172,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "no",
+      "settledAt": "Sun Nov 29 \u00b7 5:02 PM PT"
     },
     {
       "id": "ascoges|KXCHLLDPGAME-26NOV29UCHUA-UC|Yes",
@@ -10142,9 +10142,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
       "recordedTs": 1795992172,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 5:02 PM PT"
     },
     {
       "id": "truewonder|KXNFLGAME-26NOV29SEASF-SF|Yes",
@@ -10163,6 +10163,48 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 2:42 PM PT",
       "recordedTs": 1795992172,
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Sun Nov 29 \u00b7 5:02 PM PT"
+    },
+    {
+      "id": "regine|KXNBAGAME-26NOV29DENTOR-DEN|Yes",
+      "nickname": "regine",
+      "ticker": "KXNBAGAME-26NOV29DENTOR-DEN",
+      "eventTicker": "KXNBAGAME-26NOV29DENTOR",
+      "game": "Denver vs Toronto",
+      "backing": "Denver",
+      "yesNo": "Yes",
+      "entry": 0.6027,
+      "price": 0.66,
+      "cost": 5285.17,
+      "contracts": 8769.0,
+      "startTs": 1795993200,
+      "league": "NBA",
+      "bt": "Moneyline",
+      "recordedAt": "Sun Nov 29 \u00b7 5:02 PM PT",
+      "recordedTs": 1796000538,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "regine|KXNBAGAME-26NOV29ORLDET-DET|Yes",
+      "nickname": "regine",
+      "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
+      "eventTicker": "KXNBAGAME-26NOV29ORLDET",
+      "game": "Orlando vs Detroit",
+      "backing": "Detroit",
+      "yesNo": "Yes",
+      "entry": 0.4956,
+      "price": 0.12,
+      "cost": 3161.41,
+      "contracts": 6379.0,
+      "startTs": 1795993200,
+      "league": "NBA",
+      "bt": "Moneyline",
+      "recordedAt": "Sun Nov 29 \u00b7 5:02 PM PT",
+      "recordedTs": 1796000538,
       "status": "open",
       "result": null,
       "settledAt": null

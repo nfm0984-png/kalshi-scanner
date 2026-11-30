@@ -3186,10 +3186,11 @@
       "startTs": 1795987500,
       "firstTs": 1795670726,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Washington vs Arizona: Spread",
       "label": "Washington wins by over 6.5 points",
-      "league": "NFL"
+      "league": "NFL",
+      "gradedTs": 1796000538
     },
     "Ryqeux|KXMVECROSSCATEGORY-S2026E7X5H33MBIGKX7LU-XZYQRN5JD|Yes": {
       "capper": "Ryqeux",
@@ -3726,10 +3727,11 @@
       "startTs": 1795986900,
       "firstTs": 1795981813,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Viking vs Valerenga",
       "label": "Viking",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1796000538
     },
     "ippeiarbs|KXMLBNEXTTEAM-26JCHISHOLM13-TOR|Yes": {
       "capper": "ippeiarbs",
@@ -3752,10 +3754,11 @@
       "startTs": 1795989600,
       "firstTs": 1795988555,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Vancouver vs Boston",
       "label": "Boston",
-      "league": "NHL"
+      "league": "NHL",
+      "gradedTs": 1796000538
     },
     "djcheecake|KXNBAGAME-26NOV29DENTOR-DEN|Yes": {
       "capper": "djcheecake",
@@ -3784,5 +3787,5 @@
       "league": "Sports"
     }
   },
-  "updatedTs": 1795995663
+  "updatedTs": 1796000538
 }
