@@ -46,16 +46,16 @@ const liveSecsFor = (league?: string | null): number => Math.round(3600 * (LIVE_
 const BT_ORDER = ["Combo", "Moneyline", "Spread", "Totals", "Both teams to score", "Player props", "Other"];
 
 interface WL { w: number; l: number; n?: number }
-interface ComboLeg { ticker: string; eventTicker?: string; yesNo: string; backing?: string; game?: string; marketTitle?: string; contractTitle?: string; matchup?: string; startTs?: number; closeTs?: number; league?: string; url?: string }
-interface KalshiView { backing?: string; marketTitle?: string; outcome?: string; yesNo: "Yes" | "No" | null; price: number | null; ticker: string | null; comboUrl?: string | null }
+interface ComboLeg { ticker: string; eventTicker?: string; yesNo: string; backing?: string; game?: string; marketTitle?: string; contractTitle?: string; matchup?: string; startTs?: number; closeTs?: number; league?: string; url?: string; entry?: number | null; price?: number | null; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; result?: string | null }
+interface KalshiView { backing?: string; marketTitle?: string; outcome?: string; yesNo: "Yes" | "No" | null; price: number | null; ticker: string | null; comboUrl?: string | null; yesBid?: number | null; noBid?: number | null; yesAsk?: number | null; noAsk?: number | null }
 interface SportRec { n: number; w: number; l: number; roi?: number | null; profit?: number }
 interface SizeInfo { tag: "high" | "normal" | "fun" | "thin"; mult: number | null; usual: number | null; n: number; pct: number | null; via: "similar" | "all" | null; label: string }
 interface Backer { name: string; cost: number; avg?: number | null; line: string; rec?: WL | null; sportRec?: WL | null; bestAt?: string | null; pnl?: number | null; pinned?: boolean; lastTs?: number | null; lastSeen?: string; lastSeenTs?: number | null; tier?: string; addedTs?: number | null; addedLastTs?: number | null; size?: SizeInfo }
-interface Pick { key: string; ticker: string; eventTicker?: string; mid: string; bt: string; big: string; sub: string; view: KalshiView; backers: Backer[]; total: number; tags: string[]; slip?: number | null; startTs: number; state: string; status?: string; result?: string | null; closeTs?: number; yesAsk?: number | null; noAsk?: number | null; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; sizeTag?: "big" | "fun" | null; dg?: DGInfo }
+interface Pick { key: string; ticker: string; eventTicker?: string; mid: string; bt: string; big: string; sub: string; view: KalshiView; backers: Backer[]; total: number; tags: string[]; slip?: number | null; startTs: number; state: string; status?: string; result?: string | null; closeTs?: number; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; entry?: number | null; cashout?: CashoutInfo; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; sizeTag?: "big" | "fun" | null; dg?: DGInfo }
 interface Game { id: string; game: string; league: string; startTs: number; start: string; live: boolean; state: string; picks: Pick[]; closeTs?: number }
 interface Capper { nickname: string; profileUrl?: string; tier: string; pinned?: boolean; tag?: string; ranks?: Record<string, number>; profitRanks?: Record<string, any>; onProfitBoard?: boolean; pnl?: number | null; pnlSource?: string | null; weeklyPnl?: number | null; monthlyPnl?: number | null; yearlyPnl?: number | null; tape7d?: number | null; tape30d?: number | null; volumeUsd?: number | null; ageDays?: number | null; graded?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string; formW?: number; formL?: number } | null; gradedAll?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string } | null; sports?: Record<string, SportRec>; bestAt?: string | null; recordLine: string; pickCount: number; followCount?: number; rejectNote?: string; positionsVisible?: boolean; postsVisible?: boolean; pickSource?: string; openPositions?: number; lastTs?: number | null }
 interface SideCmp { verdict: "this" | "other" | null; thisBest: WL; oppBest: WL; thisName: string; oppName: string }
-interface FollowPick { ticker: string; eventTicker?: string; game: string; backing?: string; label?: string; yesNo: "Yes" | "No" | string; entry?: number | null; price?: number | null; yesAsk?: number | null; noAsk?: number | null; cost?: number | null; contracts?: number | null; startTs: number; closeTs?: number; state?: string; status?: string; result?: string | null; league?: string; bt?: string; nickname: string; recordLine?: string; tier?: string; marketTitle?: string; contractTitle?: string; lastTs?: number | null; slip?: number | null; lastSeen?: string; lastSeenTs?: number | null; addedTs?: number | null; addedLastTs?: number | null; source?: string; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; size?: SizeInfo }
+interface FollowPick { ticker: string; eventTicker?: string; game: string; backing?: string; label?: string; yesNo: "Yes" | "No" | string; entry?: number | null; price?: number | null; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; cashout?: CashoutInfo; cost?: number | null; contracts?: number | null; startTs: number; closeTs?: number; state?: string; status?: string; result?: string | null; league?: string; bt?: string; nickname: string; recordLine?: string; tier?: string; marketTitle?: string; contractTitle?: string; lastTs?: number | null; slip?: number | null; lastSeen?: string; lastSeenTs?: number | null; addedTs?: number | null; addedLastTs?: number | null; source?: string; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; size?: SizeInfo }
 interface FollowCapper { nickname: string; w: number; l: number; p?: number; n: number; hitPct: number | null; open: number; hidden?: boolean; pnl?: number | null; roi?: number | null; pickSource?: string; positionsVisible?: boolean; postsVisible?: boolean; openPositions?: number; closedW?: number; closedL?: number; closedN?: number; formW?: number; formL?: number; recordLine?: string; profileUrl?: string; rank?: number; manual?: boolean }
 interface CapperDbRow { rank: number; nickname: string; w?: number; l?: number; n?: number; pnl?: number | null; recordLine?: string; manual?: boolean }
 interface CapperDatabase { target?: number; size?: number; updatedAt?: string; note?: string; cappers?: CapperDbRow[] }
@@ -1068,6 +1068,47 @@ function sportFamilyOf(league?: string | null): string {
   if (u === "EPL" || u === "UCL" || u === "UEL" || u === "MLS" || u === "LAL" || u === "SOCCER") return "Soccer";
   return league || "";
 }
+function isSoccerLeague(league?: string | null, ticker?: string | null): boolean {
+  if (sportFamilyOf(league) === "Soccer") return true;
+  const u = (league || "").toUpperCase();
+  if (/EPL|UCL|UEL|MLS|SERIE|LALIGA|\bLIGA\b|BUNDES|LIGUE|SOCCER|NWSL|WSL|AFCCL|EFL|EREDI|LIGAMX|SAUDI|WORLD.?CUP|\bEURO\b|COPA|CHAMPIONS|PREMIER/.test(u)) return true;
+  const tk = (ticker || "").toUpperCase();
+  return /^KX(EPL|UCL|UEL|MLS|LALIGA|SERIEA|BUNDESLIGA|LIGUE1|AFCCL|NWSL|WSL|EFL|EREDIVISIE)/.test(tk);
+}
+function soccerGames(games: Game[]): Game[] {
+  return games.map((g: Game) => ({ ...g, picks: (g.picks || []).filter((p: Pick) => isSoccerLeague(g.league, p.ticker) || isSoccerLeague(p.view && p.view.outcome, p.ticker)) })).filter((g: Game) => g.picks.length);
+}
+interface CashoutInfo { signal: "Hold" | "Sell now"; reason: string; entry?: number | null; bid?: number | null; bidSrc?: string | null; slipC?: number | null; multiple?: number | null; combo?: boolean; lastBid?: number | null; lastPeak?: number | null; lastDropC?: number | null }
+function cashoutOf(p: Pick): CashoutInfo {
+  if (p.cashout && p.cashout.signal) return p.cashout;
+  const yn = ((p.view && p.view.yesNo) || "").toLowerCase();
+  const bid = yn === "yes" ? (p.yesBid ?? (p.view && p.view.yesBid)) : yn === "no" ? (p.noBid ?? (p.view && p.view.noBid)) : null;
+  const ask = yn === "yes" ? p.yesAsk : yn === "no" ? p.noAsk : (p.view && p.view.price);
+  const mark = bid != null ? bid : ask;
+  const src = bid != null ? "bid" : (ask != null ? "ask" : null);
+  const avgs = (p.backers || []).map((b: Backer) => b.avg).filter((x): x is number => x != null && x > 0);
+  const entry = p.entry != null ? p.entry : (avgs.length ? avgs.reduce((a, b) => a + b, 0) / avgs.length : null);
+  const slipC = mark != null && entry != null ? Math.round((mark - entry) * 1000) / 10 : null;
+  const isCombo = !!(p.isCombo || (p.legs && p.legs.length >= 2));
+  const hold = (reason: string): CashoutInfo => ({ signal: "Hold", reason, entry, bid: mark ?? null, bidSrc: src, slipC, combo: isCombo });
+  if (!isCombo) {
+    if (mark != null && entry != null) return hold("Hold. Live " + (src || "price") + " is " + Math.round((mark as number) * 100) + "¢ vs entry " + Math.round(entry * 100) + "¢ (" + (slipC && slipC > 0 ? "+" : "") + slipC + "¢).");
+    return hold("Hold. The lock-profit rule is for two-leg combos after one leg has won.");
+  }
+  return p.cashout || hold("Hold. Ride it unless one leg has won, the combo is worth 1.5×, and the last leg has dropped 8¢ to 60¢ or less.");
+}
+function CashoutHint(props: { p: Pick }) {
+  const c = cashoutOf(props.p);
+  const sell = c.signal === "Sell now";
+  return (
+    <div data-cashout-help="1" data-signal={c.signal} style={{ marginTop: 8, padding: "8px 10px", borderRadius: 12, background: sell ? "#FEF3C7" : "#F8FAFC", border: "1.5px solid " + (sell ? "#D97706" : "#E2E8F0") }}>
+      <div style={{ fontSize: 13, fontWeight: 850, color: sell ? "#92400E" : "#334155" }}>{(sell ? "Sell now · lock profit" : "Hold") + (c.bid != null && c.entry != null ? " · " + (c.bidSrc || "price") + " " + Math.round(c.bid * 100) + "¢ vs entry " + Math.round(c.entry * 100) + "¢" : "") + (c.multiple != null ? " · " + c.multiple.toFixed(2) + "x cost" : "")}</div>
+      <div style={{ fontSize: 12, lineHeight: "16px", fontWeight: 650, color: "#64748B", marginTop: 2 }}>{c.reason + " Guidance only — this site never places or changes a real bet."}</div>
+    </div>
+  );
+}
+
+
 function capperOverall(c?: Capper | null): { w: number; l: number; n: number; pnl: number } {
   const g = c && c.graded;
   const w = (g && g.w) || 0, l = (g && g.l) || 0;
@@ -1444,6 +1485,7 @@ function UCard(props: { p: Pick; game: Game; now: number; stake: string; moreRow
         ) : null}
           </>
         )}
+        <CashoutHint p={p} />
         <DGChecklist dg={p.dg} />
       </div>
     </div>
@@ -2184,6 +2226,55 @@ function ComingUpTab(props: { games: Game[]; now: number; query?: string; filter
     </div>
   );
 }
+
+function SoccerTab(props: { games: Game[]; now: number; query?: string; filter?: string }) {
+  const q = (props.query || "").trim().toLowerCase();
+  const split = hideSplitsOnGames(soccerGames(props.games));
+  const ranks = pickRankMap(split.games);
+  const games = split.games.filter((g: Game) => gameMatchesQuery(g, q)).filter((g: Game) => props.filter === "live" ? g.live : props.filter === "upcoming" ? !g.live : true);
+  const n = games.reduce((a: number, g: Game) => a + g.picks.length, 0);
+  const dgFirst = (a: Game, b: Game) => Number(gameIsDG(b)) - Number(gameIsDG(a));
+  const live = games.filter((g: Game) => g.live).sort((a, b) => dgFirst(a, b) || (a.startTs || 0) - (b.startTs || 0) || (a.id < b.id ? -1 : 1));
+  const up = games.filter((g: Game) => !g.live).sort((a, b) => dgFirst(a, b) || (a.startTs || 1e12) - (b.startTs || 1e12) || (a.id < b.id ? -1 : 1));
+  const rankOf = (g: Game) => {
+    const main = bestPickFirst(g.picks || [], g)[0];
+    return main && ranks[main.key] ? ranks[main.key] : undefined;
+  };
+  return (
+    <Section heading={"Soccer · " + n} caption="Already-found soccer picks, same ranks and records. Display only — this tab does not add or re-rank anything.">
+      {n === 0 ? <EmptyState title="No soccer picks on the current slate" body="No $1,000+ soccer book is on Coming Up or Ranked right now. This tab only filters what the scanner already published." /> : null}
+      {live.length ? <div style={{ fontSize: 18, fontWeight: 900, margin: "4px 2px 2px", color: NAVY }}>{"Already started (" + live.length + ")"}</div> : null}
+      {live.map((g: Game) => <GameBlock key={g.id} g={g} now={props.now} stake="$2–4" showStart rankNo={rankOf(g)} />)}
+      {up.length ? <div style={{ fontSize: 18, fontWeight: 900, margin: "10px 2px 2px", color: NAVY }}>{"Upcoming (" + up.length + ")"}</div> : null}
+      {up.map((g: Game) => <GameBlock key={g.id} g={g} now={props.now} stake="$2–4" showStart rankNo={rankOf(g)} />)}
+    </Section>
+  );
+}
+function cashoutRows(games: Game[], now: number): { p: Pick; game: Game }[] {
+  const out: { p: Pick; game: Game }[] = [];
+  games.forEach((g: Game) => (g.picks || []).forEach((p: Pick) => {
+    const live = !!(g.live || (p.startTs && p.startTs <= now) || p.state === "live");
+    const open = !p.result || p.result === "pending" || p.result === "open";
+    if ((live || isComboPick(p) || open) && !pickIsFinished(p, now, g.league, g.closeTs, g.startTs)) out.push({ p, game: g });
+  }));
+  return out.sort((a, b) => Number(cashoutOf(b.p).signal === "Sell now") - Number(cashoutOf(a.p).signal === "Sell now") || (a.game.startTs || 0) - (b.game.startTs || 0));
+}
+function CashoutTab(props: { games: Game[]; now: number }) {
+  const rows = cashoutRows(props.games, props.now);
+  const sellN = rows.filter((r) => cashoutOf(r.p).signal === "Sell now").length;
+  return (
+    <Section heading={"Cash-out helper · " + rows.length} caption={"Live and open books · bid vs entry · Sell now only when the paper-race lock-profit rule hits (one leg won, combo ≥1.5× cost, last leg down 8¢ to ≤60¢). Otherwise Hold. Display only — never a real order. This does not read a Kalshi account."}>
+      {rows.length === 0 ? <EmptyState title="No live or open books to judge" body="When a combo is live, this tab shows the current Kalshi bid versus entry and whether the lock-profit rule says to sell or ride." /> : null}
+      {sellN ? <div style={{ fontSize: 13, fontWeight: 800, color: "#92400E", margin: "0 2px 8px" }}>{sellN + " combo(s) meet the lock-profit rule right now."}</div> : null}
+      {rows.map((r) => (
+        <div key={r.p.key} style={{ marginBottom: 12 }}>
+          <GameBlock g={{ ...r.game, picks: [r.p] }} now={props.now} stake="$2–4" showStart />
+        </div>
+      ))}
+    </Section>
+  );
+}
+
 function BestCappersRoster() {
   const caps = ((DATA.following || {}).cappers || []) as FollowCapper[];
   if (!caps.length) return null;
@@ -2563,10 +2654,10 @@ function StatusRow(props: { label: string; status: string; tone: "ok" | "public"
 }
 
 export default function App() {
-  const [tab, setTab] = useState<"coming" | "following" | "ranked" | "double" | "cappers" | "scorecard">(() => {
+  const [tab, setTab] = useState<"coming" | "following" | "ranked" | "double" | "cappers" | "scorecard" | "soccer" | "cashout">(() => {
     try {
       const t = new URLSearchParams(window.location.search).get("tab");
-      if (t === "coming" || t === "following" || t === "ranked" || t === "double" || t === "cappers" || t === "scorecard") return t;
+      if (t === "coming" || t === "following" || t === "ranked" || t === "double" || t === "cappers" || t === "scorecard" || t === "soccer" || t === "cashout") return t;
     } catch (e) {}
     return "ranked";
   });
@@ -2730,17 +2821,19 @@ export default function App() {
   const followedN = followCaps.length;
   const db = (DATA.source && DATA.source.db) || {};
   const dbActive = db.active != null ? db.active : (DATA.cappers || []).length;
-  const changeTab = (t: "coming" | "following" | "ranked" | "double" | "cappers" | "scorecard") => { setTab(t); setFilter("all"); };
+  const changeTab = (t: "coming" | "following" | "ranked" | "double" | "cappers" | "scorecard" | "soccer" | "cashout") => { setTab(t); setFilter("all"); };
   const rankedN = useMemo(() => rankedPicks(todayGames(games, now)).length, [games, now, tick]);
-  const tabMeta: { value: "coming" | "following" | "ranked" | "double" | "cappers" | "scorecard"; label: string; count?: number; icon: ReactNode; title: string; caption: string }[] = [
+  const tabMeta: { value: "coming" | "following" | "ranked" | "double" | "cappers" | "scorecard" | "soccer" | "cashout"; label: string; count?: number; icon: ReactNode; title: string; caption: string }[] = [
     { value: "ranked", label: "Ranked Picks", count: rankedN, icon: <IconTrophy />, title: "Ranked Picks", caption: "$1,000+ singles and combos · best to worst · today in PT, after 7pm + tomorrow" },
     { value: "double", label: "Double", count: bestDoubleCount(now) || undefined, icon: <IconTrophy />, title: "Best Double", caption: "Two strongest bets on two different games · both legs must win" },
     { value: "coming", label: "Coming Up", count: comingN, icon: <IconList />, title: "Coming Up", caption: "$1,000+ singles and combos, soonest first · live first" },
+    { value: "soccer", label: "Soccer", count: soccerGames(games).reduce((a: number, g: Game) => a + g.picks.length, 0) || undefined, icon: <IconList />, title: "Soccer", caption: "Already-found soccer picks, same ranks and records · display only" },
+    { value: "cashout", label: "Cash-out", count: cashoutRows(games, now).length || undefined, icon: <IconChart />, title: "Cash-out helper", caption: "Bid vs entry · lock-profit Sell now or Hold · display only, never a real order" },
     { value: "cappers", label: "Cappers", count: (((DATA as any).topCappers && (DATA as any).topCappers.cappers) ? (DATA as any).topCappers.cappers.length : followedN), icon: <IconUsers />, title: "Cappers", caption: "Top 100 Sports Cappers Log · Best Cappers first · official profit and closed record" },
     { value: "scorecard", label: "Scorecard", icon: <IconChart />, title: "Scorecard", caption: "Yesterday’s scanner picks · W–L and flat $1" },
   ];
   const active = tabMeta.find((t) => t.value === tab) || tabMeta[0];
-  const pills = tab === "coming" || tab === "ranked"
+  const pills = tab === "coming" || tab === "ranked" || tab === "soccer"
     ? [{ id: "all", label: "All" }, { id: "live", label: "Live" }, { id: "upcoming", label: "Upcoming" }]
     : tab === "following"
     ? [{ id: "all", label: "All" }, { id: "graded", label: "Graded" }, { id: "open", label: "Open picks" }]
@@ -2881,6 +2974,8 @@ export default function App() {
             {tab === "double" ? <DoubleTab now={now} /> : null}
             {tab === "cappers" ? <CappersTab now={now} query={query} filter={filter} /> : null}
             {tab === "scorecard" ? <ScorecardTab /> : null}
+            {tab === "soccer" ? <SoccerTab games={games} now={now} query={query} filter={filter} /> : null}
+            {tab === "cashout" ? <CashoutTab games={games} now={now} /> : null}
             <p style={{ margin: "16px 0 0", fontSize: 13, fontWeight: 650, color: "#64748B" }}>Public Kalshi leaderboards, profiles, and the sports trade tape. Records are never invented.</p>
             <details data-how-it-works="1" style={{ marginTop: 16, padding: "8px 0", fontSize: 13, color: "#475569" }}>
               <summary style={{ cursor: "pointer", fontWeight: 800, color: BLUE, listStyle: "none" }}>How it works</summary>

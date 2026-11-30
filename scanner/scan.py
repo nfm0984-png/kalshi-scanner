@@ -1145,8 +1145,7 @@ def collect_picks(http, holdings, trades, inv_map, now, mcache, ecache, min_bet=
                 "label": backing,
                 "entry": round(entry, 4) if entry is not None else None,
                 "price": round(px, 4) if px is not None else None,
-                "yesAsk": info.get("yes_ask"),
-                "noAsk": info.get("no_ask"),
+                "yesAsk": info.get("yes_ask"), "noAsk": info.get("no_ask"), "yesBid": info.get("yes_bid"), "noBid": info.get("no_bid"),
                 "cost": round(cost, 2),
                 "contracts": round(abs(signed), 2),
                 "lastTs": last_ts,
@@ -1697,7 +1696,7 @@ def is_near_term_pick(p, now, horizon_secs=FOLLOW_HORIZON_SECS):
         "result": p.get("result") or "",
         "start_ts": start,
         "close_ts": close,
-        "yes_ask": p.get("yesAsk") if p.get("yesAsk") is not None else view.get("yesAsk"),
+        "yes_ask": p.get("yesAsk") if p.get("yesAsk") is not None else view.get("yesAsk"), "yes_bid": p.get("yesBid") if p.get("yesBid") is not None else view.get("yesBid"), "no_bid": p.get("noBid") if p.get("noBid") is not None else view.get("noBid"),
         "no_ask": p.get("noAsk") if p.get("noAsk") is not None else view.get("noAsk"),
         "price": p.get("price") if p.get("price") is not None else view.get("price"),
         "ticker": p.get("ticker") or view.get("ticker"),
@@ -2041,8 +2040,7 @@ def picks_from_posts(http, posts, now, mcache, ecache, min_bet=MIN_BET):
             "label": backing,
             "entry": round(entry, 4) if entry is not None else None,
             "price": round(ask, 4) if ask is not None else (round(entry, 4) if entry is not None else None),
-            "yesAsk": info.get("yes_ask"),
-            "noAsk": info.get("no_ask"),
+            "yesAsk": info.get("yes_ask"), "noAsk": info.get("no_ask"), "yesBid": info.get("yes_bid"), "noBid": info.get("no_bid"),
             "cost": round(cost or 0, 2),
             "contracts": round(contracts, 2) if contracts is not None else None,
             "lastTs": lib.post_created_ts(p) or None,
@@ -2760,7 +2758,7 @@ def group_games(cappers, now, log=print):
                 "backers": [], "total": 0, "tags": [], "slip": p.get("slip"),
                 "startTs": p["startTs"], "state": p["state"], "status": p.get("status"),
                 "result": p.get("result"), "closeTs": p.get("closeTs") or 0,
-                "yesAsk": p.get("yesAsk"), "noAsk": p.get("noAsk"),
+                "yesAsk": p.get("yesAsk"), "noAsk": p.get("noAsk"), "yesBid": p.get("yesBid"), "noBid": p.get("noBid"),
             })
             # games[] cards used to drop combo legs, which made the site show
             # "Combo · 0 legs" even when following.picks had the full ticket.
@@ -3123,6 +3121,12 @@ def carry_forward_following(new_picks, prev, now, http, mcache, ecache, log=prin
             if pp.get("yesNo") == "Yes" and info.get("yes_ask") is not None:
                 pp["price"] = info["yes_ask"]
                 pp["yesAsk"] = info["yes_ask"]
+            if info.get("yes_bid") is not None:
+                pp["yesBid"] = info.get("yes_bid")
+            if info.get("no_bid") is not None:
+                pp["noBid"] = info.get("no_bid")
+            if info.get("no_ask") is not None:
+                pp["noAsk"] = info.get("no_ask")
             if pp.get("yesNo") == "No" and info.get("no_ask") is not None:
                 pp["price"] = info["no_ask"]
                 pp["noAsk"] = info["no_ask"]
@@ -4008,6 +4012,20 @@ def main():
             print("bestDouble failed:", _e, flush=True)
     except Exception as _e:
         print("bet size labels failed:", _e)
+    try:
+        import cashout_help as _co
+        bag = []
+        for g in data.get("games") or []:
+            bag.extend(g.get("picks") or [])
+        bag.extend(((data.get("following") or {}).get("picks") or []))
+        peaks = _co.update_peaks(bag, now=data.get("ts"), peaks=data.get("cashoutPeaks") or None)
+        data["cashoutPeaks"] = peaks
+        for p in bag:
+            _co.attach(p, peaks=peaks)
+        n_sell = sum(1 for p in bag if (p.get("cashout") or {}).get("signal") == "Sell now")
+        print("cashout helper (display only): %d picks, %d sell-now" % (len(bag), n_sell), flush=True)
+    except Exception as _e:
+        print("cashout helper failed:", _e, flush=True)
     out = os.path.join(ROOT, "data.json")
     json.dump(data, open(out, "w"), indent=2)
     open(out, "a").write(chr(10))
