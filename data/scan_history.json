@@ -1,6 +1,29 @@
 {
-  "updatedAt": "Tue Dec 1 \u00b7 1:29 PM PT",
+  "updatedAt": "Tue Dec 1 \u00b7 3:15 PM PT",
   "scans": [
+    {
+      "ts": 1796166937,
+      "at": "Tue Dec 1 \u00b7 3:15 PM PT",
+      "names": 486,
+      "newFollows": [
+        "JT9999",
+        "reana",
+        "determined.peak7636"
+      ],
+      "followed": 190,
+      "target": 300,
+      "openPicks": 8,
+      "ids": [
+        "KXNBASPREAD-26DEC01MEMPHI-PHI7|Yes",
+        "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes",
+        "KXNBAGAME-26DEC01TORHOU-HOU|Yes",
+        "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796160574,
       "at": "Tue Dec 1 \u00b7 1:29 PM PT",
@@ -1033,24 +1056,6 @@
       "at": "Sat Nov 28 \u00b7 11:05 AM PT",
       "names": 180,
       "newFollows": [],
-      "followed": 100,
-      "target": 100,
-      "openPicks": 4,
-      "ids": [
-        "KXNCAAFGAME-26NOV28LOUUK-UK|Yes",
-        "KXNCAAFGAME-26NOV28USCUCLA-UCLA|Yes",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795888504,
-      "at": "Sat Nov 28 \u00b7 9:55 AM PT",
-      "names": 179,
-      "newFollows": [
-        "Profitprofet"
-      ],
       "followed": 100,
       "target": 100,
       "openPicks": 4,

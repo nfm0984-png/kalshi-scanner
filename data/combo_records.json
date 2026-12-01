@@ -1,14 +1,13 @@
 {
   "cappers": {
     "falcon999": {
-      "hidden": true,
-      "n": 0,
-      "w": 0,
-      "l": 0,
-      "pnl": 0.0,
+      "n": 394,
+      "w": 76,
+      "l": 318,
+      "pnl": 572.25,
       "name": "falcon999",
-      "ts": 1796023540,
-      "boost": false
+      "ts": 1796166937,
+      "boost": true
     },
     "uuqoo": {
       "n": 0,
@@ -133,7 +132,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "regine",
-      "ts": 1796023540,
+      "ts": 1796166937,
       "boost": false
     },
     "allhunnsno20sr10s": {
@@ -801,7 +800,7 @@
       "l": 7,
       "pnl": -6960.05,
       "name": "jeffpaulIA",
-      "ts": 1796023540,
+      "ts": 1796166937,
       "boost": false
     },
     "spot.ship": {
@@ -926,12 +925,12 @@
       "boost": false
     },
     "caughtintheusa": {
-      "n": 108,
+      "n": 110,
       "w": 56,
-      "l": 52,
-      "pnl": -276.97,
+      "l": 54,
+      "pnl": -333.53,
       "name": "caughtintheusa",
-      "ts": 1796023540,
+      "ts": 1796166937,
       "boost": false
     },
     "gradysue": {
@@ -1437,7 +1436,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "trojanhorsey",
-      "ts": 1796023540,
+      "ts": 1796166937,
       "boost": false
     },
     "mischievouspolarbear": {
@@ -1446,7 +1445,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "MischievousPolarBear",
-      "ts": 1796023540,
+      "ts": 1796166937,
       "boost": false
     },
     "nottopgyet": {
@@ -1735,7 +1734,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Razorlines",
-      "ts": 1796023540,
+      "ts": 1796166937,
       "boost": false
     },
     "dddbbb": {
@@ -1744,7 +1743,7 @@
       "l": 44,
       "pnl": -6163.69,
       "name": "dddbbb",
-      "ts": 1796049878,
+      "ts": 1796166937,
       "boost": false
     },
     "chosen.bovid": {
@@ -1753,7 +1752,7 @@
       "l": 1,
       "pnl": -10.0,
       "name": "chosen.bovid",
-      "ts": 1796049878,
+      "ts": 1796166937,
       "boost": false
     },
     "namdarsky": {
@@ -2392,9 +2391,36 @@
       "name": "007477",
       "ts": 1796160574,
       "boost": false
+    },
+    "jt9999": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "JT9999",
+      "ts": 1796166937,
+      "boost": false
+    },
+    "reana": {
+      "n": 8,
+      "w": 3,
+      "l": 5,
+      "pnl": 21.7,
+      "name": "reana",
+      "ts": 1796166937,
+      "boost": false
+    },
+    "determined.peak7636": {
+      "n": 5,
+      "w": 1,
+      "l": 4,
+      "pnl": -22.55,
+      "name": "determined.peak7636",
+      "ts": 1796166937,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796160574,
+  "updatedTs": 1796166937,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
