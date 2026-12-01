@@ -1,227 +1,75 @@
 {
-  "date": "2026-11-29",
-  "label": "Sun Nov 29, 2026 PT",
-  "updatedAt": "Mon Nov 30 \u00b7 6:48 AM PT",
-  "w": 9,
-  "l": 2,
-  "pending": 2,
-  "pnl": -0.07,
+  "date": "2026-11-30",
+  "label": "Mon Nov 30, 2026 PT",
+  "updatedAt": "Tue Dec 1 \u00b7 7:46 AM PT",
+  "w": 2,
+  "l": 1,
+  "pending": 0,
+  "pnl": 0.97,
   "pnlNote": "Flat $1 at the first shown price \u00b7 unique contracts only",
   "hiddenSplits": 0,
   "breakdown": [
     {
-      "w": 9,
-      "l": 2,
-      "pending": 2,
-      "pnl": -0.07,
-      "n": 13,
+      "w": 2,
+      "l": 1,
+      "pending": 0,
+      "pnl": 0.97,
+      "n": 3,
       "label": "Single capper"
     },
     {
-      "w": 8,
-      "l": 2,
-      "pending": 2,
-      "pnl": -0.6,
-      "n": 12,
+      "w": 2,
+      "l": 1,
+      "pending": 0,
+      "pnl": 0.97,
+      "n": 3,
       "label": "Singles"
+    },
+    {
+      "w": 1,
+      "l": 1,
+      "pending": 0,
+      "pnl": 0.78,
+      "n": 2,
+      "label": "Underdogs (\u22652.0x)"
     },
     {
       "w": 1,
       "l": 0,
       "pending": 0,
-      "pnl": 0.53,
+      "pnl": 0.19,
       "n": 1,
-      "label": "Combos"
-    },
-    {
-      "w": 0,
-      "l": 1,
-      "pending": 1,
-      "pnl": -1.0,
-      "n": 2,
-      "label": "Underdogs (\u22652.0x)"
-    },
-    {
-      "w": 9,
-      "l": 1,
-      "pending": 1,
-      "pnl": 0.93,
-      "n": 11,
       "label": "Favorites (<2.0x)"
     }
   ],
   "picks": [
     {
-      "capper": "ascoges",
-      "ticker": "KXJ2LEAGUEGAME-26NOV29VEGMON-VEG",
+      "capper": "dependent.snail8369",
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30TENHER-HER",
       "side": "YES",
       "combo": false,
-      "price": 0.9727,
-      "payout": 1.03,
-      "startTs": 1795939200,
-      "label": "Vegalta",
+      "price": 0.84,
+      "payout": 1.19,
+      "startTs": 1796065800,
+      "label": "Sergio Luis Hernandez Ramirez",
       "result": "W",
-      "pnl": 0.03,
+      "pnl": 0.19,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "ascoges"
+        "dependent.snail8369"
       ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "glowing.fern7609",
-      "ticker": "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML",
-      "side": "YES",
-      "combo": true,
-      "price": 0.654,
-      "payout": 1.53,
-      "startTs": 1795975200,
-      "label": "no Atlanta wins by over 3.5 points,yes Cincinnati wins by over 1.5 points",
-      "result": "W",
-      "pnl": 0.53,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "glowing.fern7609"
-      ],
-      "capperNote": "glowing.fern7609"
-    },
-    {
-      "capper": "sharp.curve",
-      "ticker": "KXNFLGAME-26NOV29TENJAC-TEN",
-      "side": "YES",
-      "combo": false,
-      "price": 0.13,
-      "payout": 7.69,
-      "startTs": 1795975200,
-      "label": "Tennessee",
-      "result": "L",
-      "pnl": -1.0,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "sharp.curve"
-      ],
-      "capperNote": "sharp.curve"
-    },
-    {
-      "capper": "ascoges",
-      "ticker": "KXSUPERLIGGAME-26NOV29FENERZ-FEN",
-      "side": "YES",
-      "combo": false,
-      "price": 0.989,
-      "payout": 1.01,
-      "startTs": 1795978800,
-      "label": "Fenerbahce",
-      "result": "W",
-      "pnl": 0.01,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ascoges"
-      ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "ascoges",
-      "ticker": "KXCZEFLGAME-26NOV29FCZSPA-SPA",
-      "side": "YES",
-      "combo": false,
-      "price": 0.9822,
-      "payout": 1.02,
-      "startTs": 1795982400,
-      "label": "Sparta Prague",
-      "result": "W",
-      "pnl": 0.02,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ascoges"
-      ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "ascoges",
-      "ticker": "KXHNLGAME-26NOV29HAJRUD-HAJ",
-      "side": "YES",
-      "combo": false,
-      "price": 0.9642,
-      "payout": 1.04,
-      "startTs": 1795982400,
-      "label": "Hajduk",
-      "result": "W",
-      "pnl": 0.04,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ascoges"
-      ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "ascoges",
-      "ticker": "KXELITESERIENGAME-26NOV29VIKVIF-VIK",
-      "side": "YES",
-      "combo": false,
-      "price": 0.99,
-      "payout": 1.01,
-      "startTs": 1795986900,
-      "label": "Viking",
-      "result": "W",
-      "pnl": 0.01,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ascoges"
-      ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "jo.ca",
-      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
-      "side": "YES",
-      "combo": false,
-      "price": 0.54,
-      "payout": 1.85,
-      "startTs": 1795987500,
-      "label": "Washington wins by over 6.5 points",
-      "result": "W",
-      "pnl": 0.85,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "jo.ca"
-      ],
-      "capperNote": "jo.ca"
-    },
-    {
-      "capper": "Snowyweeb",
-      "ticker": "KXNHLGAME-26NOV29VANBOS-BOS",
-      "side": "YES",
-      "combo": false,
-      "price": 0.75,
-      "payout": 1.33,
-      "startTs": 1795989600,
-      "label": "Boston",
-      "result": "W",
-      "pnl": 0.33,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "Snowyweeb"
-      ],
-      "capperNote": "Snowyweeb"
+      "capperNote": "dependent.snail8369"
     },
     {
       "capper": "djcheecake",
-      "ticker": "KXNBAGAME-26NOV29DENTOR-DEN",
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
       "side": "YES",
       "combo": false,
-      "price": 0.57,
-      "payout": 1.75,
-      "startTs": 1795993200,
-      "label": "Denver",
+      "price": 0.44,
+      "payout": 2.27,
+      "startTs": 1796086800,
+      "label": "Dallas",
       "result": "L",
       "pnl": -1.0,
       "yesNo": "YES",
@@ -232,58 +80,22 @@
       "capperNote": "djcheecake"
     },
     {
-      "capper": "ascoges",
-      "ticker": "KXCHLLDPGAME-26NOV29UCHUA-UC",
-      "side": "YES",
+      "capper": "worthwhile.platypus1457",
+      "ticker": "KXNFLGAME-26NOV30CARTB-TB",
+      "side": "NO",
       "combo": false,
-      "price": 0.9,
-      "payout": 1.11,
-      "startTs": 1795996800,
-      "label": "Universidad Catolica",
+      "price": 0.36,
+      "payout": 2.78,
+      "startTs": 1796087700,
+      "label": "Tampa Bay",
       "result": "W",
-      "pnl": 0.11,
-      "yesNo": "YES",
+      "pnl": 1.78,
+      "yesNo": "NO",
       "agree": 1,
       "cappers": [
-        "ascoges"
+        "worthwhile.platypus1457"
       ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "ascoges",
-      "ticker": "KXLIGAMXADVANCE-26NOV29CRALEO-CRA",
-      "side": "YES",
-      "combo": false,
-      "price": 0.9824,
-      "payout": 1.02,
-      "startTs": 1796018400,
-      "label": "Cruz Azul advances",
-      "result": "pending",
-      "pnl": null,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ascoges"
-      ],
-      "capperNote": "ascoges"
-    },
-    {
-      "capper": "reluctant.fox5394",
-      "ticker": "KXLIGAMXGAME-26NOV29CRALEO-LEO",
-      "side": "YES",
-      "combo": false,
-      "price": 0.09,
-      "payout": 11.11,
-      "startTs": 1796018400,
-      "label": "Reg Time: Leon",
-      "result": "pending",
-      "pnl": null,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "reluctant.fox5394"
-      ],
-      "capperNote": "reluctant.fox5394"
+      "capperNote": "worthwhile.platypus1457"
     }
   ],
   "history": [
@@ -335,11 +147,20 @@
     {
       "date": "2026-11-29",
       "label": "Sun Nov 29, 2026 PT",
-      "w": 9,
-      "l": 2,
-      "pending": 2,
-      "pnl": -0.07,
+      "w": 10,
+      "l": 3,
+      "pending": 0,
+      "pnl": -1.05,
       "n": 13
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Mon Nov 30, 2026 PT",
+      "w": 2,
+      "l": 1,
+      "pending": 0,
+      "pnl": 0.97,
+      "n": 3
     }
   ]
 }
