@@ -1,14 +1,23 @@
 {
   "source": "kalshi",
-  "ts": 1796085443,
-  "updatedAt": "Mon Nov 30 \u00b7 4:37 PM PT",
+  "ts": 1796093567,
+  "updatedAt": "Mon Nov 30 \u00b7 6:52 PM PT",
   "picks": [
     {
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
       "yesNo": "Yes",
-      "side": "Dallas",
-      "game": "BOS vs DAL (Nov 30)",
-      "startTs": 1796086800,
+      "side": "Los Angeles L",
+      "game": "Los Angeles L vs Houston",
+      "startTs": 1796085000,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV30CARTB-TB",
+      "yesNo": "Yes",
+      "side": "Tampa Bay",
+      "game": "Carolina vs Tampa Bay",
+      "startTs": 1796087700,
       "bt": "Moneyline",
       "n": 1
     },
