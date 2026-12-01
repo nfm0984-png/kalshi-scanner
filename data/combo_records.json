@@ -97,7 +97,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "door.whale",
-      "ts": 1796017535,
+      "ts": 1796152626,
       "boost": false
     },
     "reluctant.fox5394": {
@@ -106,7 +106,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "reluctant.fox5394",
-      "ts": 1796017535,
+      "ts": 1796152626,
       "boost": false
     },
     "yunktrader": {
@@ -124,7 +124,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "iluminado",
-      "ts": 1796017535,
+      "ts": 1796152626,
       "boost": false
     },
     "regine": {
@@ -564,7 +564,7 @@
       "l": 4,
       "pnl": -1.18,
       "name": "absolute.turtle7508",
-      "ts": 1796017535,
+      "ts": 1796152626,
       "boost": false
     },
     "frankcash": {
@@ -756,7 +756,7 @@
       "l": 3,
       "pnl": 60.64,
       "name": "don.tony",
-      "ts": 1796013952,
+      "ts": 1796152626,
       "boost": false
     },
     "fit.shirt": {
@@ -1148,7 +1148,7 @@
       "l": 3,
       "pnl": -1.62,
       "name": "international.starling4828",
-      "ts": 1796013952,
+      "ts": 1796152626,
       "boost": false
     },
     "bed.catch": {
@@ -1161,12 +1161,12 @@
       "boost": false
     },
     "ascoges": {
-      "n": 804,
-      "w": 643,
-      "l": 161,
-      "pnl": 4202.84,
+      "n": 781,
+      "w": 640,
+      "l": 141,
+      "pnl": 5050.83,
       "name": "ascoges",
-      "ts": 1796017535,
+      "ts": 1796152626,
       "boost": true
     },
     "ippeiarbs": {
@@ -1238,7 +1238,7 @@
       "l": 5,
       "pnl": -4545.34,
       "name": "ArsenalCaddie",
-      "ts": 1796013952,
+      "ts": 1796152626,
       "boost": false
     },
     "imperial.deer3359": {
@@ -1716,7 +1716,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "unknown.address",
-      "ts": 1796017535,
+      "ts": 1796152626,
       "boost": false
     },
     "boobvoo": {
@@ -2346,9 +2346,36 @@
       "name": "andyhe113",
       "ts": 1796145432,
       "boost": false
+    },
+    "sgmb49": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "sgmb49",
+      "ts": 1796152626,
+      "boost": false
+    },
+    "isaac.j": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Isaac.J",
+      "ts": 1796152626,
+      "boost": false
+    },
+    "jaydogg95": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "jaydogg95",
+      "ts": 1796152626,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796145432,
+  "updatedTs": 1796152626,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

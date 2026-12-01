@@ -3159,10 +3159,11 @@
       "startTs": 1796137200,
       "firstTs": 1795665947,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Aaron Rodgers Next Team",
       "label": "Pittsburgh",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1796152626
     },
     "jeffpaulIA|KXMVECROSSCATEGORY-S2026ZUE265OUV2S6QLHV-734SIHOSX|Yes": {
       "capper": "jeffpaulIA",
@@ -3452,10 +3453,11 @@
       "startTs": 1796137200,
       "firstTs": 1795842826,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Kayvon Thibodeaux's Next Team",
       "label": "Stays with New York G or Retires",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1796152626
     },
     "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes": {
       "capper": "ippeiarbs",
@@ -3465,10 +3467,11 @@
       "startTs": 1796137200,
       "firstTs": 1795842826,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Brian Thomas Jr. Next Team",
       "label": "Jacksonville",
-      "league": "NFL"
+      "league": "NFL",
+      "gradedTs": 1796152626
     },
     "DTWD|KXNCAAFTOTAL-26NOV28MICHOSU-38|No": {
       "capper": "DTWD",
@@ -3603,10 +3606,11 @@
       "startTs": 1796137200,
       "firstTs": 1795921236,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Pro Baseball: Managers Out",
       "label": "Tony Vitello",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1796152626
     },
     "ippeiarbs|KXCOACHOUTMLB-26DEC01-MQUA|No": {
       "capper": "ippeiarbs",
@@ -3616,10 +3620,11 @@
       "startTs": 1796137200,
       "firstTs": 1795921236,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Pro Baseball: Managers Out",
       "label": "Matt Quatraro",
-      "league": "Sports"
+      "league": "Sports",
+      "gradedTs": 1796152626
     },
     "ascoges|KXMLSGAME-26NOV28PORDAL-TIE|Yes": {
       "capper": "ascoges",
@@ -3977,5 +3982,5 @@
       "league": "NFL"
     }
   },
-  "updatedTs": 1796145432
+  "updatedTs": 1796152626
 }
