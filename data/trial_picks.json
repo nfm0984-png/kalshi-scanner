@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Mon Nov 30 \u00b7 6:35 PM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 8:56 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -8420,9 +8420,9 @@
       "bt": "Other",
       "recordedAt": "Wed Nov 25 \u00b7 8:05 PM PT",
       "recordedTs": 1795665947,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "no",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
     },
     {
       "id": "jeffpaulIA|KXMVECROSSCATEGORY-S2026ZUE265OUV2S6QLHV-734SIHOSX|Yes",
@@ -9302,9 +9302,9 @@
       "bt": "Other",
       "recordedAt": "Fri Nov 27 \u00b7 9:13 PM PT",
       "recordedTs": 1795842826,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
     },
     {
       "id": "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
@@ -9323,9 +9323,9 @@
       "bt": "Other",
       "recordedAt": "Fri Nov 27 \u00b7 9:13 PM PT",
       "recordedTs": 1795842826,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
     },
     {
       "id": "sej4974|KXATPCHALLENGERMATCH-26NOV27IMAUCH-IMA|Yes",
@@ -10289,9 +10289,9 @@
       "bt": "Moneyline",
       "recordedAt": "Sun Nov 29 \u00b7 8:45 PM PT",
       "recordedTs": 1796013952,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "no",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
     },
     {
       "id": "ProfitMaxxr|KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT|Yes",
@@ -10373,9 +10373,9 @@
       "bt": "Moneyline",
       "recordedAt": "Mon Nov 30 \u00b7 1:52 PM PT",
       "recordedTs": 1796075558,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
     },
     {
       "id": "ippeiarbs|KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes",
@@ -10415,9 +10415,9 @@
       "bt": "Moneyline",
       "recordedAt": "Mon Nov 30 \u00b7 6:35 PM PT",
       "recordedTs": 1796092525,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
     },
     {
       "id": "truewonder|KXNFLGAME-26NOV30CARTB-TB|Yes",
@@ -10436,6 +10436,48 @@
       "bt": "Moneyline",
       "recordedAt": "Mon Nov 30 \u00b7 6:35 PM PT",
       "recordedTs": 1796092525,
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Mon Nov 30 \u00b7 8:56 PM PT"
+    },
+    {
+      "id": "basquetipster|KXITFMATCH-26DEC01BORHAS-HAS|No",
+      "nickname": "basquetipster",
+      "ticker": "KXITFMATCH-26DEC01BORHAS-HAS",
+      "eventTicker": "KXITFMATCH-26DEC01BORHAS",
+      "game": "Borrelli vs Hasson",
+      "backing": "Jordan Hasson",
+      "yesNo": "No",
+      "entry": 0.65,
+      "price": 0.39,
+      "cost": 1325.35,
+      "contracts": 2039.0,
+      "startTs": 1796151600,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Mon Nov 30 \u00b7 8:56 PM PT",
+      "recordedTs": 1796101019,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "djcheecake|KXNBAGAME-26NOV30NOPSAC-NOP|Yes",
+      "nickname": "djcheecake",
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
+      "eventTicker": "KXNBAGAME-26NOV30NOPSAC",
+      "game": "New Orleans vs Sacramento",
+      "backing": "New Orleans",
+      "yesNo": "Yes",
+      "entry": 0.65,
+      "price": 0.66,
+      "cost": 7808.45,
+      "contracts": 12013.0,
+      "startTs": 1796094000,
+      "league": "NBA",
+      "bt": "Moneyline",
+      "recordedAt": "Mon Nov 30 \u00b7 8:56 PM PT",
+      "recordedTs": 1796101019,
       "status": "open",
       "result": null,
       "settledAt": null

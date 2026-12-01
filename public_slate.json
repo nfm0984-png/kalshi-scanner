@@ -1,32 +1,23 @@
 {
   "source": "kalshi",
-  "ts": 1796093567,
-  "updatedAt": "Mon Nov 30 \u00b7 6:52 PM PT",
+  "ts": 1796101883,
+  "updatedAt": "Mon Nov 30 \u00b7 9:11 PM PT",
   "picks": [
     {
-      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
       "yesNo": "Yes",
-      "side": "Los Angeles L",
-      "game": "Los Angeles L vs Houston",
-      "startTs": 1796085000,
+      "side": "New Orleans",
+      "game": "New Orleans vs Sacramento",
+      "startTs": 1796094000,
       "bt": "Moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV30CARTB-TB",
-      "yesNo": "Yes",
-      "side": "Tampa Bay",
-      "game": "Carolina vs Tampa Bay",
-      "startTs": 1796087700,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV30CARTB-TB",
+      "ticker": "KXITFMATCH-26DEC01BORHAS-HAS",
       "yesNo": "No",
-      "side": "Tampa Bay",
-      "game": "Carolina vs Tampa Bay",
-      "startTs": 1796087700,
+      "side": "Jordan Hasson",
+      "game": "Borrelli vs Hasson",
+      "startTs": 1796151600,
       "bt": "Moneyline",
       "n": 1
     },

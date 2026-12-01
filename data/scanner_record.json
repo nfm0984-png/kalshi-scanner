@@ -3824,10 +3824,11 @@
       "startTs": 1796087700,
       "firstTs": 1796013952,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Carolina vs Tampa Bay",
       "label": "Tampa Bay",
-      "league": "NFL"
+      "league": "NFL",
+      "gradedTs": 1796101019
     },
     "DougieDiggs|KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes": {
       "capper": "DougieDiggs",
@@ -3877,10 +3878,11 @@
       "startTs": 1796086800,
       "firstTs": 1796075558,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "BOS vs DAL (Nov 30)",
       "label": "Dallas",
-      "league": "NBA"
+      "league": "NBA",
+      "gradedTs": 1796101019
     },
     "ippeiarbs|KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes": {
       "capper": "ippeiarbs",
@@ -3894,7 +3896,20 @@
       "game": "Enrique Hern\u00e1ndez Next Team",
       "label": "Retires / No Team",
       "league": "MLB"
+    },
+    "basquetipster|KXITFMATCH-26DEC01BORHAS-HAS|No": {
+      "capper": "basquetipster",
+      "ticker": "KXITFMATCH-26DEC01BORHAS-HAS",
+      "side": "No",
+      "price": 0.39,
+      "startTs": 1796151600,
+      "firstTs": 1796101019,
+      "combo": false,
+      "status": "open",
+      "game": "Borrelli vs Hasson",
+      "label": "Jordan Hasson",
+      "league": "Tennis"
     }
   },
-  "updatedTs": 1796092525
+  "updatedTs": 1796101019
 }
