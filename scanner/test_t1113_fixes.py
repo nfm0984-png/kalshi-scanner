@@ -8,7 +8,7 @@ import split_policy as sp
 
 class SplitPolicyTests(unittest.TestCase):
     """Elite model (Dec 1): splits by capper quality, not headcount/dollars."""
-    ELITE = {"w": 120, "l": 80, "pnl": 25000}
+    ELITE = {"w": 120, "l": 80, "pnl": 25000, "profit": 20000}
     def test_headcount_no_longer_wins(self):
         cold_pile = [{"w": 9, "l": 11, "pnl": 5000}, {"w": 8, "l": 12, "pnl": 9000}, {"w": 40, "l": 45, "pnl": 1000}]
         qa = sp.side_quality([self.ELITE]); qb = sp.side_quality(cold_pile)

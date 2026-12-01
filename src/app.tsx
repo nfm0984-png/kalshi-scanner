@@ -1035,9 +1035,11 @@ const ELITE_MIN_N = 50;
 const ELITE_MIN_WR = 0.55;
 const COLD_MIN_N = 10;
 const SPLIT_Q_MARGIN = 3;
-function fullRecord(c?: Capper | null): { w: number; l: number; n: number } {
+// Profit floor (Noel, Dec 1 8:17 AM): arbitrage-style books (huge win rate, tiny or negative profit) can't lead.
+const ELITE_MIN_PROFIT_PER_BET = 10;
+function fullRecord(c?: Capper | null): { w: number; l: number; n: number; profit: number | null } {
   const a = c && c.gradedAll, g = c && c.graded;
-  const pick = (x: any) => x ? { w: x.w || 0, l: x.l || 0, n: (x.w || 0) + (x.l || 0) } : { w: 0, l: 0, n: 0 };
+  const pick = (x: any) => x ? { w: x.w || 0, l: x.l || 0, n: (x.w || 0) + (x.l || 0), profit: x.profit != null ? x.profit : null } : { w: 0, l: 0, n: 0, profit: null };
   const ra = pick(a), rg = pick(g);
   return ra.n >= rg.n ? ra : rg;
 }
@@ -1049,7 +1051,7 @@ function isColdKalshi(c?: Capper | null): boolean {
 function isEliteKalshi(c?: Capper | null): boolean {
   if (!c) return false;
   const r = fullRecord(c);
-  return r.n >= ELITE_MIN_N && r.w / r.n >= ELITE_MIN_WR && c.pnl != null && c.pnl > 0;
+  return r.n >= ELITE_MIN_N && r.w / r.n >= ELITE_MIN_WR && c.pnl != null && c.pnl > 0 && r.profit != null && r.profit / r.n >= ELITE_MIN_PROFIT_PER_BET;
 }
 function eliteQ(c?: Capper | null): number {
   if (!isEliteKalshi(c)) return 0;

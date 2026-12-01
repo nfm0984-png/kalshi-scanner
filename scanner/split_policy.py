@@ -12,6 +12,7 @@ ELITE_MIN_N = 50
 ELITE_MIN_WR = 0.55
 COLD_MIN_N = 10
 SPLIT_Q_MARGIN = 3.0
+MIN_PROFIT_PER_BET = 10.0  # Noel Dec 1 8:17 AM: graded profit per graded bet; blocks arbitrage books
 
 
 def _wilson(w, n, z=1.96):
@@ -26,14 +27,16 @@ def is_cold(w, l):
     return n >= COLD_MIN_N and float(w) / n < 0.5
 
 
-def is_elite(w, l, pnl):
+def is_elite(w, l, pnl, profit=None):
+    """profit = graded-sample profit; None means unknown (fails the floor)."""
     n = (w or 0) + (l or 0)
-    return n >= ELITE_MIN_N and float(w) / n >= ELITE_MIN_WR and pnl is not None and pnl > 0
+    return (n >= ELITE_MIN_N and float(w) / n >= ELITE_MIN_WR and pnl is not None and pnl > 0
+            and profit is not None and float(profit) / n >= MIN_PROFIT_PER_BET)
 
 
-def quality(w, l, pnl, form_w=0, form_l=0):
+def quality(w, l, pnl, form_w=0, form_l=0, profit=None):
     """0 for non-elite; otherwise Wilson lower bound (pts) plus a small recent-form term."""
-    if not is_elite(w, l, pnl):
+    if not is_elite(w, l, pnl, profit):
         return 0.0
     q = _wilson(w, w + l) * 100
     if (form_w or 0) + (form_l or 0) >= 10:
@@ -47,7 +50,7 @@ def side_quality(cappers):
     for c in cappers or []:
         if is_cold(c.get("w") or 0, c.get("l") or 0):
             continue
-        best = max(best, quality(c.get("w") or 0, c.get("l") or 0, c.get("pnl"), c.get("formW") or 0, c.get("formL") or 0))
+        best = max(best, quality(c.get("w") or 0, c.get("l") or 0, c.get("pnl"), c.get("formW") or 0, c.get("formL") or 0, c.get("profit")))
     return best
 
 

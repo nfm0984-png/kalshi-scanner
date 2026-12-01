@@ -9,11 +9,19 @@ import split_policy as sp
 
 class EliteRules(unittest.TestCase):
     def test_elite_needs_50_graded_55pct_positive_pnl(self):
-        self.assertTrue(sp.is_elite(30, 20, 1))
-        self.assertFalse(sp.is_elite(27, 22, 1))      # n 49
-        self.assertFalse(sp.is_elite(54, 46, 1))      # 54%
-        self.assertFalse(sp.is_elite(60, 40, -1))     # losing P&L
-        self.assertFalse(sp.is_elite(371, 29, None))  # no P&L known
+        self.assertTrue(sp.is_elite(30, 20, 1, 5000))
+        self.assertFalse(sp.is_elite(27, 22, 1, 5000))      # n 49
+        self.assertFalse(sp.is_elite(54, 46, 1, 5000))      # 54%
+        self.assertFalse(sp.is_elite(60, 40, -1, 5000))     # losing P&L
+        self.assertFalse(sp.is_elite(371, 29, None, 5000))  # no P&L known
+
+    def test_profit_floor_blocks_arbitrage(self):
+        # ippeiarbs: 371-29, +$113k official, but graded profit -$1,652 over 400 bets
+        self.assertFalse(sp.is_elite(371, 29, 113534, -1651.86))
+        self.assertFalse(sp.is_elite(371, 29, 113534, 3000))      # $7.50/bet < $10
+        self.assertFalse(sp.is_elite(371, 29, 113534, None))      # unknown profit
+        self.assertTrue(sp.is_elite(229, 170, 60902, 77131.8))    # worthwhile.platypus1457
+        self.assertTrue(sp.is_elite(31, 25, 16309, 12221.16))     # jeffpaulIA
 
     def test_under_50_is_cold_and_never_counts(self):
         self.assertTrue(sp.is_cold(47, 105))
@@ -30,6 +38,7 @@ class EliteRules(unittest.TestCase):
         self.assertIn("return applyEliteModel(filterMinStakeGames(", src)
         self.assertIn("ELITE_MIN_N = 50", src)
         self.assertIn("ELITE_MIN_WR = 0.55", src)
+        self.assertIn("r.profit / r.n >= ELITE_MIN_PROFIT_PER_BET", src)
         self.assertRegex(src, r"ownQ > 0 && ownQ >= oppQ \+ SPLIT_Q_MARGIN")
         self.assertIn("!isColdKalshi(", src)
         # Safety gates still present
