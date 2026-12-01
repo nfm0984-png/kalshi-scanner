@@ -1,17 +1,8 @@
 {
   "source": "kalshi",
-  "ts": 1796110104,
-  "updatedAt": "Mon Nov 30 \u00b7 11:28 PM PT",
+  "ts": 1796138219,
+  "updatedAt": "Tue Dec 1 \u00b7 7:16 AM PT",
   "picks": [
-    {
-      "ticker": "KXITFMATCH-26DEC01SODREN-SOD",
-      "yesNo": "Yes",
-      "side": "Saheb Sodhi",
-      "game": "Sodhi vs Renard",
-      "startTs": 1796122800,
-      "bt": "Moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXITFMATCH-26DEC01BORHAS-HAS",
       "yesNo": "No",
@@ -49,12 +40,39 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-JVST",
+      "yesNo": "Yes",
+      "side": "Jacksonville St.",
+      "game": "JVST vs LIB (Dec 4)",
+      "startTs": 1796425200,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ",
       "yesNo": "Yes",
       "side": "no UCLA wins by over 3.5 points,no Texas wins by over 3.5 points,no Wake Forest wins by over 17.5 points \u00b7 3-leg combo",
       "game": "MVE",
       "startTs": 1796490000,
       "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05INDUCLA-UCLA",
+      "yesNo": "Yes",
+      "side": "UCLA",
+      "game": "IND vs UCLA (Dec 5)",
+      "startTs": 1796518800,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
+      "yesNo": "Yes",
+      "side": "New York G",
+      "game": "SF vs NYG (Dec 6)",
+      "startTs": 1796580000,
+      "bt": "Moneyline",
       "n": 1
     }
   ]

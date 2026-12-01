@@ -61,7 +61,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "WorkerTrader",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": false
     },
     "profitprofet": {
@@ -74,12 +74,12 @@
       "boost": true
     },
     "dependent.snail8369": {
-      "n": 125,
-      "w": 68,
+      "n": 124,
+      "w": 67,
       "l": 57,
-      "pnl": 5425.95,
+      "pnl": 4647.81,
       "name": "dependent.snail8369",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": true
     },
     "pogoburger": {
@@ -490,7 +490,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Contango",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": false
     },
     "vaaaaaaa.11": {
@@ -1121,7 +1121,7 @@
       "l": 8,
       "pnl": -966.48,
       "name": "l3g1a",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": false
     },
     "ezmoney713": {
@@ -1342,12 +1342,12 @@
       "boost": false
     },
     "maximus2162": {
-      "n": 85,
-      "w": 47,
+      "n": 87,
+      "w": 49,
       "l": 38,
-      "pnl": 369.59,
+      "pnl": 561.78,
       "name": "maximus2162",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": true
     },
     "jmoc32": {
@@ -1356,7 +1356,7 @@
       "l": 2,
       "pnl": 16.68,
       "name": "jmoc32",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": false
     },
     "tcsp.dad": {
@@ -1657,12 +1657,12 @@
       "boost": false
     },
     "prospective.beetle3089": {
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "l": 0,
-      "pnl": 232.37,
+      "pnl": 835.03,
       "name": "prospective.beetle3089",
-      "ts": 1796006281,
+      "ts": 1796137385,
       "boost": false
     },
     "beckford": {
@@ -2292,9 +2292,54 @@
       "name": "airev",
       "ts": 1796109348,
       "boost": false
+    },
+    "lumchara": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "lumchara",
+      "ts": 1796137385,
+      "boost": false
+    },
+    "roundfaced": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -399.81,
+      "name": "roundfaced",
+      "ts": 1796137385,
+      "boost": false
+    },
+    "mctbones": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "mctbones",
+      "ts": 1796137385,
+      "boost": false
+    },
+    "beard.sink": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "beard.sink",
+      "ts": 1796137385,
+      "boost": false
+    },
+    "slendie": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "slendie",
+      "ts": 1796137385,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796109348,
+  "updatedTs": 1796137385,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

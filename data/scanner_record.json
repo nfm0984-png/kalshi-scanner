@@ -3918,10 +3918,11 @@
       "startTs": 1796122800,
       "firstTs": 1796109348,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Sodhi vs Renard",
       "label": "Saheb Sodhi",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796137385
     },
     "worthwhile.platypus1457|KXNBASPREAD-26DEC01MEMPHI-PHI7|Yes": {
       "capper": "worthwhile.platypus1457",
@@ -3935,7 +3936,46 @@
       "game": "Memphis vs Philadelphia: Spread",
       "label": "Philadelphia wins by over 6.5 points",
       "league": "NBA"
+    },
+    "new.jackal9072|KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes": {
+      "capper": "new.jackal9072",
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-JVST",
+      "side": "Yes",
+      "price": 0.19,
+      "startTs": 1796425200,
+      "firstTs": 1796137385,
+      "combo": false,
+      "status": "open",
+      "game": "JVST vs LIB (Dec 4)",
+      "label": "Jacksonville St.",
+      "league": "NCAAF"
+    },
+    "new.jackal9072|KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes": {
+      "capper": "new.jackal9072",
+      "ticker": "KXNCAAFGAME-26DEC05INDUCLA-UCLA",
+      "side": "Yes",
+      "price": 0.17,
+      "startTs": 1796518800,
+      "firstTs": 1796137385,
+      "combo": false,
+      "status": "open",
+      "game": "IND vs UCLA (Dec 5)",
+      "label": "UCLA",
+      "league": "NCAAF"
+    },
+    "new.jackal9072|KXNFLGAME-26DEC06SFNYG-NYG|Yes": {
+      "capper": "new.jackal9072",
+      "ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
+      "side": "Yes",
+      "price": 0.3,
+      "startTs": 1796580000,
+      "firstTs": 1796137385,
+      "combo": false,
+      "status": "open",
+      "game": "SF vs NYG (Dec 6)",
+      "label": "New York G",
+      "league": "NFL"
     }
   },
-  "updatedTs": 1796109348
+  "updatedTs": 1796137385
 }
