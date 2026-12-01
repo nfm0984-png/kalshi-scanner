@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Tue Dec 1 \u00b7 11:17 AM PT",
+  "updatedAt": "Tue Dec 1 \u00b7 1:29 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10562,6 +10562,27 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Dec 1 \u00b7 7:03 AM PT",
       "recordedTs": 1796137385,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "PrettyFlacko42|KXNBAGAME-26DEC01TORHOU-HOU|Yes",
+      "nickname": "PrettyFlacko42",
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "eventTicker": "KXNBAGAME-26DEC01TORHOU",
+      "game": "Toronto vs Houston",
+      "backing": "Houston",
+      "yesNo": "Yes",
+      "entry": 0.68,
+      "price": 0.68,
+      "cost": 1466.76,
+      "contracts": 2157.0,
+      "startTs": 1796175000,
+      "league": "NBA",
+      "bt": "Moneyline",
+      "recordedAt": "Tue Dec 1 \u00b7 1:29 PM PT",
+      "recordedTs": 1796160574,
       "status": "open",
       "result": null,
       "settledAt": null

@@ -21,8 +21,8 @@
   },
   "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes": {
     "peak": 0.47,
-    "last": 0.44,
-    "ts": 1796152626
+    "last": 0.43,
+    "ts": 1796160574
   },
   "KXNBAGAME-26NOV30BOSDAL-DAL|Yes": {
     "peak": 0.43,
@@ -32,7 +32,7 @@
   "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes": {
     "peak": 0.78,
     "last": 0.78,
-    "ts": 1796152626
+    "ts": 1796160574
   },
   "KXNBAGAME-26NOV30LALHOU-LAL|Yes": {
     "peak": 0.1,
@@ -52,7 +52,7 @@
   "KXITFMATCH-26DEC01BORHAS-HAS|No": {
     "peak": 0.39,
     "last": 0.36,
-    "ts": 1796152626
+    "ts": 1796160574
   },
   "KXITFMATCH-26DEC01SODREN-SOD|Yes": {
     "peak": 0.53,
@@ -62,21 +62,26 @@
   "KXNBASPREAD-26DEC01MEMPHI-PHI7|Yes": {
     "peak": 0.45,
     "last": 0.45,
-    "ts": 1796152626
+    "ts": 1796160574
   },
   "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes": {
     "peak": 0.18,
     "last": 0.18,
-    "ts": 1796152626
+    "ts": 1796160574
   },
   "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes": {
     "peak": 0.16,
     "last": 0.16,
-    "ts": 1796152626
+    "ts": 1796160574
   },
   "KXNFLGAME-26DEC06SFNYG-NYG|Yes": {
     "peak": 0.29,
-    "last": 0.27,
-    "ts": 1796152626
+    "last": 0.28,
+    "ts": 1796160574
+  },
+  "KXNBAGAME-26DEC01TORHOU-HOU|Yes": {
+    "peak": 0.67,
+    "last": 0.67,
+    "ts": 1796160574
   }
 }

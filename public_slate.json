@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1796153491,
-  "updatedAt": "Tue Dec 1 \u00b7 11:31 AM PT",
+  "ts": 1796161767,
+  "updatedAt": "Tue Dec 1 \u00b7 1:49 PM PT",
   "picks": [
     {
       "ticker": "KXITFMATCH-26DEC01BORHAS-HAS",
@@ -27,6 +27,15 @@
       "side": "Iowa",
       "game": "Iowa vs Purdue",
       "startTs": 1796169600,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Houston",
+      "game": "Toronto vs Houston",
+      "startTs": 1796175000,
       "bt": "Moneyline",
       "n": 1
     },

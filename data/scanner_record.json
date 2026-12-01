@@ -3980,7 +3980,20 @@
       "game": "SF vs NYG (Dec 6)",
       "label": "New York G",
       "league": "NFL"
+    },
+    "PrettyFlacko42|KXNBAGAME-26DEC01TORHOU-HOU|Yes": {
+      "capper": "PrettyFlacko42",
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "side": "Yes",
+      "price": 0.68,
+      "startTs": 1796175000,
+      "firstTs": 1796160574,
+      "combo": false,
+      "status": "open",
+      "game": "Toronto vs Houston",
+      "label": "Houston",
+      "league": "NBA"
     }
   },
-  "updatedTs": 1796152626
+  "updatedTs": 1796160574
 }
