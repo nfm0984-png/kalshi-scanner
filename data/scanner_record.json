@@ -3909,7 +3909,33 @@
       "game": "Borrelli vs Hasson",
       "label": "Jordan Hasson",
       "league": "Tennis"
+    },
+    "lot.set|KXITFMATCH-26DEC01SODREN-SOD|Yes": {
+      "capper": "lot.set",
+      "ticker": "KXITFMATCH-26DEC01SODREN-SOD",
+      "side": "Yes",
+      "price": 0.54,
+      "startTs": 1796122800,
+      "firstTs": 1796109348,
+      "combo": false,
+      "status": "open",
+      "game": "Sodhi vs Renard",
+      "label": "Saheb Sodhi",
+      "league": "Tennis"
+    },
+    "worthwhile.platypus1457|KXNBASPREAD-26DEC01MEMPHI-PHI7|Yes": {
+      "capper": "worthwhile.platypus1457",
+      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI7",
+      "side": "Yes",
+      "price": 0.46,
+      "startTs": 1796169600,
+      "firstTs": 1796109348,
+      "combo": false,
+      "status": "open",
+      "game": "Memphis vs Philadelphia: Spread",
+      "label": "Philadelphia wins by over 6.5 points",
+      "league": "NBA"
     }
   },
-  "updatedTs": 1796101019
+  "updatedTs": 1796109348
 }

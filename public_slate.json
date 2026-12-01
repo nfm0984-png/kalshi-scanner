@@ -1,14 +1,14 @@
 {
   "source": "kalshi",
-  "ts": 1796101883,
-  "updatedAt": "Mon Nov 30 \u00b7 9:11 PM PT",
+  "ts": 1796110104,
+  "updatedAt": "Mon Nov 30 \u00b7 11:28 PM PT",
   "picks": [
     {
-      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
+      "ticker": "KXITFMATCH-26DEC01SODREN-SOD",
       "yesNo": "Yes",
-      "side": "New Orleans",
-      "game": "New Orleans vs Sacramento",
-      "startTs": 1796094000,
+      "side": "Saheb Sodhi",
+      "game": "Sodhi vs Renard",
+      "startTs": 1796122800,
       "bt": "Moneyline",
       "n": 1
     },
@@ -19,6 +19,15 @@
       "game": "Borrelli vs Hasson",
       "startTs": 1796151600,
       "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI7",
+      "yesNo": "Yes",
+      "side": "Philadelphia wins by over 6.5 points",
+      "game": "Memphis vs Philadelphia: Spread",
+      "startTs": 1796169600,
+      "bt": "Spread",
       "n": 1
     },
     {

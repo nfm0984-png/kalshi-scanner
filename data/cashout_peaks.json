@@ -21,8 +21,8 @@
   },
   "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes": {
     "peak": 0.47,
-    "last": 0.47,
-    "ts": 1796101019
+    "last": 0.46,
+    "ts": 1796109348
   },
   "KXNBAGAME-26NOV30BOSDAL-DAL|Yes": {
     "peak": 0.43,
@@ -32,7 +32,7 @@
   "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes": {
     "peak": 0.72,
     "last": 0.72,
-    "ts": 1796101019
+    "ts": 1796109348
   },
   "KXNBAGAME-26NOV30LALHOU-LAL|Yes": {
     "peak": 0.1,
@@ -50,8 +50,18 @@
     "ts": 1796101019
   },
   "KXITFMATCH-26DEC01BORHAS-HAS|No": {
-    "peak": 0.38,
-    "last": 0.38,
-    "ts": 1796101019
+    "peak": 0.39,
+    "last": 0.39,
+    "ts": 1796109348
+  },
+  "KXITFMATCH-26DEC01SODREN-SOD|Yes": {
+    "peak": 0.53,
+    "last": 0.53,
+    "ts": 1796109348
+  },
+  "KXNBASPREAD-26DEC01MEMPHI-PHI7|Yes": {
+    "peak": 0.45,
+    "last": 0.45,
+    "ts": 1796109348
   }
 }

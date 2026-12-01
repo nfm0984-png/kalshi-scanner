@@ -425,7 +425,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "milesdavis",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "bullishkirby": {
@@ -434,7 +434,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bullishkirby",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "bananastand21": {
@@ -443,7 +443,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bananastand21",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "norrisfan": {
@@ -452,7 +452,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "norrisfan",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "kevin702": {
@@ -461,7 +461,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "kevin702",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "bwmarkets": {
@@ -839,7 +839,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "flying.hare7791",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "dant": {
@@ -877,7 +877,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "TheRealJag",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "blond.class": {
@@ -1003,7 +1003,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "due.clay",
-      "ts": 1796000538,
+      "ts": 1796109348,
       "boost": false
     },
     "brope6": {
@@ -2255,9 +2255,46 @@
       "name": "organic.gopher6889",
       "ts": 1796101019,
       "boost": false
+    },
+    "prettyflacko42": {
+      "n": 296,
+      "w": 104,
+      "l": 192,
+      "pnl": 8186.39,
+      "name": "PrettyFlacko42",
+      "ts": 1796109348,
+      "boost": true
+    },
+    "nassmoneyyy": {
+      "n": 15,
+      "w": 9,
+      "l": 6,
+      "pnl": 19610.2,
+      "name": "nassmoneyyy",
+      "ts": 1796109348,
+      "boost": false
+    },
+    "coopasdabest": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Coopasdabest",
+      "ts": 1796109348,
+      "boost": false
+    },
+    "airev": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "airev",
+      "ts": 1796109348,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796101019,
+  "updatedTs": 1796109348,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

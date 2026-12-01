@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Mon Nov 30 \u00b7 8:56 PM PT",
+  "updatedAt": "Mon Nov 30 \u00b7 11:15 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10478,6 +10478,27 @@
       "bt": "Moneyline",
       "recordedAt": "Mon Nov 30 \u00b7 8:56 PM PT",
       "recordedTs": 1796101019,
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Mon Nov 30 \u00b7 11:15 PM PT"
+    },
+    {
+      "id": "worthwhile.platypus1457|KXNBASPREAD-26DEC01MEMPHI-PHI7|Yes",
+      "nickname": "worthwhile.platypus1457",
+      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI7",
+      "eventTicker": "KXNBASPREAD-26DEC01MEMPHI",
+      "game": "Memphis vs Philadelphia: Spread",
+      "backing": "Philadelphia wins by over 6.5 points",
+      "yesNo": "Yes",
+      "entry": 0.4646,
+      "price": 0.46,
+      "cost": 4440.28,
+      "contracts": 9557.0,
+      "startTs": 1796169600,
+      "league": "NBA",
+      "bt": "Spread",
+      "recordedAt": "Mon Nov 30 \u00b7 11:15 PM PT",
+      "recordedTs": 1796109348,
       "status": "open",
       "result": null,
       "settledAt": null
