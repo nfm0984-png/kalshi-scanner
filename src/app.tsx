@@ -598,7 +598,7 @@ function capperSportOk(name: string | undefined, league?: string | null): boolea
   return (rec.w || 0) > (rec.l || 0);
 }
 function capperShownOk(name: string | undefined, now: number, lastMap?: Record<string, number>, league?: string | null): boolean {
-  return capperQualityOk(name, now, lastMap) && capperFormOk(name) && capperSportOk(name, league);
+  return capperQualityOk(name, now, lastMap) && capperFormOk(name) && capperSportOk(name, league) && !isColdKalshi(name ? capperOf(name) : undefined);
 }
 function pickPayoutValue(p: { payout?: number | null; view?: { price?: number | null }; price?: number | null; shortPrice?: boolean } | null | undefined): number | null {
   if (!p) return null;
@@ -1028,10 +1028,56 @@ function mergeFollowPicks(games: Game[], now: number): Game[] {
   });
   return order.map((id: string) => byId[id]).filter((g: Game) => (g.picks || []).length && !gameOver(g, now));
 }
+// Elite capper model (Noel, Dec 1 2026): only proven Kalshi cappers lead a pick.
+// Elite = 50+ graded, 55%+ wins, positive all-time P&L. Under-50% cappers are hidden.
+// Splits are resolved by capper quality, not headcount or dollars.
+const ELITE_MIN_N = 50;
+const ELITE_MIN_WR = 0.55;
+const COLD_MIN_N = 10;
+const SPLIT_Q_MARGIN = 3;
+function fullRecord(c?: Capper | null): { w: number; l: number; n: number } {
+  const a = c && c.gradedAll, g = c && c.graded;
+  const pick = (x: any) => x ? { w: x.w || 0, l: x.l || 0, n: (x.w || 0) + (x.l || 0) } : { w: 0, l: 0, n: 0 };
+  const ra = pick(a), rg = pick(g);
+  return ra.n >= rg.n ? ra : rg;
+}
+function isColdKalshi(c?: Capper | null): boolean {
+  if (!c) return false;
+  const r = fullRecord(c);
+  return r.n >= COLD_MIN_N && r.w / r.n < 0.5;
+}
+function isEliteKalshi(c?: Capper | null): boolean {
+  if (!c) return false;
+  const r = fullRecord(c);
+  return r.n >= ELITE_MIN_N && r.w / r.n >= ELITE_MIN_WR && c.pnl != null && c.pnl > 0;
+}
+function eliteQ(c?: Capper | null): number {
+  if (!isEliteKalshi(c)) return 0;
+  const r = fullRecord(c);
+  const p = r.w / r.n, z = 1.96, n = r.n;
+  const wil = (p + z * z / (2 * n) - z * Math.sqrt((p * (1 - p) + z * z / (4 * n)) / n)) / (1 + z * z / n);
+  const g = c && c.graded;
+  const fw = (g && g.formW) || 0, fl = (g && g.formL) || 0;
+  const form = (fw + fl) >= 10 ? (fw / (fw + fl) - 0.5) * 10 : 0;
+  return Math.round((wil * 100 + form) * 100) / 100;
+}
+function sideQ(backers: Backer[] | null | undefined): number {
+  return (backers || []).reduce((m: number, b: Backer) => Math.max(m, eliteQ(capperOf(b.name))), 0);
+}
+function eliteBackersOf(p: Pick): Backer[] {
+  return (p.backers || []).filter((b: Backer) => isEliteKalshi(capperOf(b.name)));
+}
+function applyEliteModel(games: Game[]): Game[] {
+  return games.map((g: Game) => ({ ...g, picks: (g.picks || []).map((p: Pick) => {
+    const backers = (p.backers || []).filter((b: Backer) => !isColdKalshi(capperOf(b.name)))
+      .sort((a: Backer, b: Backer) => eliteQ(capperOf(b.name)) - eliteQ(capperOf(a.name)));
+    return { ...p, backers, total: backers.reduce((s: number, b: Backer) => s + (b.cost || 0), 0) || p.total };
+  }).filter((p: Pick) => (p.backers || []).length > 0 && eliteBackersOf(p).length > 0) })).filter((g: Game) => g.picks.length > 0);
+}
 function openGames(now: number): Game[] {
   const horizon = now + 30 * 24 * 3600;
   const base = (DATA.games || []).map((g: Game) => ({ ...g, picks: (g.picks || []).filter((p: Pick) => hasMy40Backer(p) && !!(p.startTs || g.startTs) && (p.startTs || g.startTs) <= horizon && !gamePickIsFinished(p, g, now)) })).filter((g: Game) => g.picks.length && !gameOver(g, now));
-  return filterMinStakeGames(mergeFollowPicks(base, now), now);
+  return applyEliteModel(filterMinStakeGames(mergeFollowPicks(base, now), now));
 }
 function uniqueSide(backers: Backer[]): { rec: WL; n: number } {
   const seen: Record<string, boolean> = {};
@@ -1811,17 +1857,21 @@ function splitInfo(p: Pick, game?: Game | null): { oppN: number; oppLabel: strin
   let oppN = 0;
   let oppUsd = 0;
   let oppLabel = "";
+  let oppQ = 0;
   opp.forEach((q: Pick) => {
-    const n = (q.backers || []).length;
+    const live = (q.backers || []).filter((b: Backer) => !isColdKalshi(capperOf(b.name)));
+    oppQ = Math.max(oppQ, sideQ(live));
+    const n = live.length;
     if (!n) return;
     oppN += n;
-    oppUsd += backersUsd(q.backers);
+    oppUsd += backersUsd(live);
     if (!oppLabel) oppLabel = q.big || (q.view && q.view.backing) || "other side";
   });
   const ownN = (p.backers || []).length;
   const ownUsd = backersUsd(p.backers);
   if (oppN < 1 || !ownN) return null;
-  const stance: "majority" | "hide" = isLopsidedMajority(ownN, ownUsd, oppN, oppUsd) ? "majority" : "hide";
+  const ownQ = sideQ(p.backers);
+  const stance: "majority" | "hide" = ownQ > 0 && ownQ >= oppQ + SPLIT_Q_MARGIN ? "majority" : "hide";
   return { oppN, oppLabel, ownN, ownUsd, oppUsd, stance };
 }
 function PickFlags(props: { p: Pick; startTs?: number | null; game?: Game }): React.ReactElement | null {
@@ -1838,7 +1888,7 @@ function PickFlags(props: { p: Pick; startTs?: number | null; game?: Game }): Re
   const agreeN = (p.backers || []).length;
   if (agreeN >= 2) out.push(<span key="ag" data-agree="1" title="Two or more cappers who pass the quality filter are on this pick. Label only; ranking unchanged." style={flagChip("#EEF2FF", "#3730A3", "#818CF8")}>{agreeN + " agree"}</span>);
   const split = splitInfo(p, props.game);
-  if (split && split.stance === "majority") out.push(<span key="sp" data-split="1" title={"Lopsided split: " + split.ownN + " quality cappers on this side vs " + split.oppN + " on " + split.oppLabel + ". Showing the heavy majority."} style={flagChip("#FFFBEB", "#B45309", "#F59E0B")}>{"Split · " + split.ownN + "–" + split.oppN}</span>);
+  if (split && split.stance === "majority") out.push(<span key="sp" data-split="1" title={"Split resolved by capper quality: this side has the stronger elite capper (50+ graded, 55%+, profitable) vs " + split.oppLabel + ". Headcount and dollars do not decide splits."} style={flagChip("#FFFBEB", "#B45309", "#F59E0B")}>{"Split · better capper"}</span>);
   const both = slateHitForPick(p);
   if (both) out.push(<span key="bo" data-both-scanners="1" title={"A top Polymarket whale is also on this same Kalshi contract" + (both.n ? " (" + both.n + " whale" + (both.n === 1 ? "" : "s") + ")" : "") + "."} style={flagChip("#ECFDF5", "#047857", "#34D399")}>{"Both scanners"}</span>);
   const sizeTag = cardSizeTag(p.backers, (p.ticker || p.key || "") + "|" + ((p.view && p.view.yesNo) || ""));

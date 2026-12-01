@@ -7,14 +7,19 @@ sys.path.insert(0, HERE)
 import split_policy as sp
 
 class SplitPolicyTests(unittest.TestCase):
-    def test_1v1_hidden(self):
-        self.assertEqual(sp.stance(1, 10000, 1, 9000), 'hide')
-    def test_3v1_majority_shown(self):
-        self.assertEqual(sp.stance(3, 29000, 1, 5000), 'majority')
-        self.assertEqual(sp.stance(1, 5000, 3, 29000), 'hide')
-    def test_2v1_needs_dollars(self):
-        self.assertEqual(sp.stance(2, 10000, 1, 10000), 'hide')
-        self.assertEqual(sp.stance(2, 25000, 1, 10000), 'majority')
+    """Elite model (Dec 1): splits by capper quality, not headcount/dollars."""
+    ELITE = {"w": 120, "l": 80, "pnl": 25000}
+    def test_headcount_no_longer_wins(self):
+        cold_pile = [{"w": 9, "l": 11, "pnl": 5000}, {"w": 8, "l": 12, "pnl": 9000}, {"w": 40, "l": 45, "pnl": 1000}]
+        qa = sp.side_quality([self.ELITE]); qb = sp.side_quality(cold_pile)
+        self.assertEqual(qb, 0.0)
+        self.assertEqual(sp.stance(qa, qb), 'majority')
+        self.assertEqual(sp.stance(qb, qa), 'hide')
+    def test_close_quality_is_coin_flip(self):
+        q = sp.side_quality([self.ELITE])
+        self.assertTrue(sp.is_coin_flip(q, q + 1))
+    def test_no_elite_hidden(self):
+        self.assertEqual(sp.stance(0, 0), 'hide')
 
 class ComingUpHorizonTests(unittest.TestCase):
     def test_open_games_not_clipped_to_today(self):

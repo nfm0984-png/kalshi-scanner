@@ -1649,9 +1649,8 @@ def follow_fail_reason(cap):
     # Use settled W+L as the sample, not a possibly padded grade n.
     n = (w + l) if (w + l) > 0 else n_raw
     if n < MIN_FOLLOW_SAMPLE:
-        if not is_thin_proven_earner(cap, pnl, w, l, n):
-            return "thin record %d-%d (need n>=%d)" % (w, l, MIN_FOLLOW_SAMPLE)
-        return None
+        # Elite model (Dec 1 2026): thin-record earner exception removed.
+        return "thin record %d-%d (need n>=%d)" % (w, l, MIN_FOLLOW_SAMPLE)
     if w <= l:
         return "losing or even record %d-%d" % (w, l)
     wr = float(w) / float(n)

@@ -1,44 +1,66 @@
-"""Split visibility for Ranked, Coming Up, and Golden Picks.
+"""Split visibility (elite capper model, Noel Dec 1 2026).
 
-Hide true coin-flip / even splits. Show the heavy majority side when the
-game is clearly lopsided, so a 3-vs-1 (or 2:1 caps with a clear dollar
-majority) is not blanked. Dollar and capper floors elsewhere stay untouched.
+Splits are resolved by capper QUALITY, not headcount or dollars. Each side's
+quality is its best elite capper (50+ graded, 55%+ wins, positive all-time
+P&L); cold cappers (<50% over 10+ graded) never count. A side is shown only
+when it has an elite capper and beats the other side's best by SPLIT_Q_MARGIN.
+Otherwise both sides are hidden as a coin flip. Mirrors src/app.tsx splitInfo.
 """
+import math
 
-# Majority must have at least 2x the backers of the minority, and 2.5x the dollars,
-# unless it is a clear 3+ vs 1 capper lean (always shown).
-CAP_RATIO = 2
-USD_RATIO = 2.5
-
-
-def is_lopsided_majority(own_n, own_usd, opp_n, opp_usd):
-    """True when `own` is the heavy side we should keep visible."""
-    try:
-        own_n = int(own_n or 0)
-        opp_n = int(opp_n or 0)
-        own_usd = float(own_usd or 0)
-        opp_usd = float(opp_usd or 0)
-    except (TypeError, ValueError):
-        return False
-    if own_n < 1 or opp_n < 1:
-        return False
-    if own_n >= 3 and opp_n == 1:
-        return True
-    return own_n >= CAP_RATIO * opp_n and own_usd >= USD_RATIO * opp_usd
+ELITE_MIN_N = 50
+ELITE_MIN_WR = 0.55
+COLD_MIN_N = 10
+SPLIT_Q_MARGIN = 3.0
 
 
-def is_coin_flip(a_n, a_usd, b_n, b_usd):
-    """True when neither side is a clear lopsided majority (hide both)."""
-    return not is_lopsided_majority(a_n, a_usd, b_n, b_usd) and not is_lopsided_majority(b_n, b_usd, a_n, a_usd)
+def _wilson(w, n, z=1.96):
+    if n <= 0:
+        return 0.0
+    p = float(w) / n
+    return (p + z * z / (2 * n) - z * math.sqrt((p * (1 - p) + z * z / (4 * n)) / n)) / (1 + z * z / n)
 
 
-def stance(own_n, own_usd, opp_n, opp_usd):
-    """'none' | 'majority' | 'hide' (coin-flip or minority)."""
-    if own_n < 1 or opp_n < 1:
-        return 'none'
-    if is_lopsided_majority(own_n, own_usd, opp_n, opp_usd):
+def is_cold(w, l):
+    n = (w or 0) + (l or 0)
+    return n >= COLD_MIN_N and float(w) / n < 0.5
+
+
+def is_elite(w, l, pnl):
+    n = (w or 0) + (l or 0)
+    return n >= ELITE_MIN_N and float(w) / n >= ELITE_MIN_WR and pnl is not None and pnl > 0
+
+
+def quality(w, l, pnl, form_w=0, form_l=0):
+    """0 for non-elite; otherwise Wilson lower bound (pts) plus a small recent-form term."""
+    if not is_elite(w, l, pnl):
+        return 0.0
+    q = _wilson(w, w + l) * 100
+    if (form_w or 0) + (form_l or 0) >= 10:
+        q += (float(form_w) / (form_w + form_l) - 0.5) * 10
+    return round(q, 2)
+
+
+def side_quality(cappers):
+    """cappers: iterable of dicts with w, l, pnl, formW, formL. Best elite quality on the side."""
+    best = 0.0
+    for c in cappers or []:
+        if is_cold(c.get("w") or 0, c.get("l") or 0):
+            continue
+        best = max(best, quality(c.get("w") or 0, c.get("l") or 0, c.get("pnl"), c.get("formW") or 0, c.get("formL") or 0))
+    return best
+
+
+def stance(own_q, opp_q):
+    """'majority' (show this side) | 'hide' (coin flip or weaker side)."""
+    own_q, opp_q = float(own_q or 0), float(opp_q or 0)
+    if own_q > 0 and own_q >= opp_q + SPLIT_Q_MARGIN:
         return 'majority'
     return 'hide'
+
+
+def is_coin_flip(a_q, b_q):
+    return stance(a_q, b_q) == 'hide' and stance(b_q, a_q) == 'hide'
 
 
 def badge(own_n, opp_n):
