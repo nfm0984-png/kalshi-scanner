@@ -88,7 +88,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "pogoburger",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "door.whale": {
@@ -388,7 +388,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lebronthanos",
-      "ts": 1796006281,
+      "ts": 1796140629,
       "boost": false
     },
     "d.palombo": {
@@ -546,7 +546,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "deadpoet086",
-      "ts": 1796006281,
+      "ts": 1796140629,
       "boost": false
     },
     "beaudane": {
@@ -555,7 +555,7 @@
       "l": 32,
       "pnl": 0.4,
       "name": "beaudane",
-      "ts": 1796006281,
+      "ts": 1796140629,
       "boost": true
     },
     "absolute.turtle7508": {
@@ -663,7 +663,7 @@
       "l": 4,
       "pnl": 38.78,
       "name": "bird.pointer",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "empiremaker70": {
@@ -737,7 +737,7 @@
       "l": 0,
       "pnl": 1.01,
       "name": "djm975",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "chasingunits": {
@@ -814,12 +814,12 @@
       "boost": false
     },
     "getabrainclown": {
-      "n": 121,
-      "w": 68,
+      "n": 122,
+      "w": 69,
       "l": 53,
-      "pnl": -1549.86,
+      "pnl": -1509.53,
       "name": "getabrainclown",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "wet.ape": {
@@ -922,7 +922,7 @@
       "l": 2,
       "pnl": -0.17,
       "name": "biscuitshooker",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "caughtintheusa": {
@@ -985,7 +985,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dry.elk1499",
-      "ts": 1796006281,
+      "ts": 1796140629,
       "boost": false
     },
     "eatingworms": {
@@ -994,7 +994,7 @@
       "l": 1,
       "pnl": 42.4,
       "name": "Eatingworms",
-      "ts": 1796006281,
+      "ts": 1796140629,
       "boost": false
     },
     "due.clay": {
@@ -1365,7 +1365,7 @@
       "l": 8,
       "pnl": -231.14,
       "name": "tcsp.dad",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "yard.work": {
@@ -1666,12 +1666,12 @@
       "boost": false
     },
     "beckford": {
-      "n": 0,
+      "n": 2,
       "w": 0,
-      "l": 0,
-      "pnl": 0.0,
+      "l": 2,
+      "pnl": -11.76,
       "name": "beckford",
-      "ts": 1796011405,
+      "ts": 1796140629,
       "boost": false
     },
     "dougiediggs": {
@@ -2340,6 +2340,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796137385,
+  "updatedTs": 1796140629,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
