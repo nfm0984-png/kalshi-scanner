@@ -1,6 +1,23 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 12:23 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 12:48 AM PT",
   "scans": [
+    {
+      "ts": 1796201329,
+      "at": "Wed Dec 2 \u00b7 12:48 AM PT",
+      "names": 573,
+      "newFollows": [
+        "matterfaq"
+      ],
+      "followed": 175,
+      "target": 300,
+      "openPicks": 4,
+      "ids": [
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796199785,
       "at": "Wed Dec 2 \u00b7 12:23 AM PT",
@@ -1062,24 +1079,6 @@
         "KXMVECROSSCATEGORY-S2026NN46TITFBW2EGTLL-NHBFKP3WK|Yes",
         "KXNCAAFGAME-26NOV28AUBALA-AUB|No",
         "KXNCAAFGAME-26NOV28AUBALA-ALA|Yes",
-        "KXNBAGAME-26NOV28PHIHOU-HOU|Yes",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795910060,
-      "at": "Sat Nov 28 \u00b7 3:54 PM PT",
-      "names": 180,
-      "newFollows": [],
-      "followed": 100,
-      "target": 100,
-      "openPicks": 5,
-      "ids": [
-        "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ|Yes",
-        "KXNCAAFGAME-26NOV28AUBALA-AUB|No",
         "KXNBAGAME-26NOV28PHIHOU-HOU|Yes",
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",

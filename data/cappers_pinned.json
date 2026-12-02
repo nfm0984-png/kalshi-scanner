@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Wed Dec 2 \u00b7 12:23 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 12:48 AM PT",
   "target": 300,
   "note": "Best Cappers is a rotating top 300 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -313,12 +313,6 @@
       "addedAt": "2026-11-26"
     },
     {
-      "nickname": "chosen.bovid",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-30"
-    },
-    {
       "nickname": "CMasters3",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -329,6 +323,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-29"
+    },
+    {
+      "nickname": "chosen.bovid",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "MaxriskCPA",
@@ -715,16 +715,16 @@
       "addedAt": "2026-12-01"
     },
     {
-      "nickname": "HaileyApodaca",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-30"
-    },
-    {
       "nickname": "emji.emji",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-12-01"
+    },
+    {
+      "nickname": "HaileyApodaca",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "SeanLikesRice",
@@ -803,6 +803,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-22"
+    },
+    {
+      "nickname": "matterfaq",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
     },
     {
       "nickname": "truewonder",
@@ -1155,9 +1161,9 @@
     "sgmb49",
     "unfair.mackerel0621",
     "HolmesWand",
-    "chosen.bovid",
     "CMasters3",
     "saulgoedman",
+    "chosen.bovid",
     "MaxriskCPA",
     "gap.sauce",
     "grooy",
@@ -1222,8 +1228,8 @@
     "mahimahi",
     "Bobbyoracle",
     "mctbones",
-    "HaileyApodaca",
     "emji.emji",
+    "HaileyApodaca",
     "SeanLikesRice",
     "davethebabe",
     "international.starling4828",
@@ -1237,6 +1243,7 @@
     "Rev.Z",
     "phillnmyself229",
     "whig",
+    "matterfaq",
     "truewonder",
     "mjnewt",
     "jeffpaulIA",
