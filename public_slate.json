@@ -1,23 +1,14 @@
 {
   "source": "kalshi",
-  "ts": 1796246567,
-  "updatedAt": "Wed Dec 2 \u00b7 1:22 PM PT",
+  "ts": 1796248495,
+  "updatedAt": "Wed Dec 2 \u00b7 1:54 PM PT",
   "picks": [
     {
-      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
-      "yesNo": "No",
-      "side": "Chelsea",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796250600,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
       "yesNo": "Yes",
-      "side": "Manchester City",
-      "game": "Manchester City vs Leeds United",
-      "startTs": 1796250600,
+      "side": "Elena Pridankina",
+      "game": "Pridankina vs Pigato",
+      "startTs": 1796249400,
       "bt": "Moneyline",
       "n": 1
     },
@@ -40,12 +31,30 @@
       "n": 1
     },
     {
+      "ticker": "KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV",
+      "yesNo": "Yes",
+      "side": "yes Arsenal,yes Newcastle,yes Barcelona \u00b7 3-leg combo",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796253300,
+      "bt": "Combo",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
       "yesNo": "No",
       "side": "Barcelona",
       "game": "Barcelona vs Atletico",
       "startTs": 1796254200,
       "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
+      "yesNo": "Yes",
+      "side": "no Michigan St. wins by over 8.5 points,yes USC wins by over 14.5 points,yes Over 160.5 points \u00b7 3-leg combo",
+      "game": "Minnesota vs Michigan St.",
+      "startTs": 1796254200,
+      "bt": "Combo",
       "n": 1
     },
     {

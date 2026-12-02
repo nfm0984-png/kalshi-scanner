@@ -4072,11 +4072,10 @@
       "startTs": 1796238600,
       "firstTs": 1796235984,
       "combo": false,
-      "status": "win",
+      "status": "open",
       "game": "Villanueva vs Janvier",
       "label": "Gonzalo Villanueva",
-      "league": "Tennis",
-      "gradedTs": 1796247756
+      "league": "Tennis"
     },
     "luckyjackmac|KXLALIGAGAME-26DEC02RSORMA-RMA|No": {
       "capper": "luckyjackmac",
@@ -4199,14 +4198,27 @@
       "capper": "Muffat00",
       "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
       "side": "Yes",
-      "price": 0.82,
+      "price": 0.83,
       "startTs": 1796249400,
-      "firstTs": 1796247756,
+      "firstTs": 1796247283,
       "combo": false,
       "status": "open",
       "game": "Pridankina vs Pigato",
       "label": "Elena Pridankina",
       "league": "Tennis"
+    },
+    "Crizzim|KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV|Yes": {
+      "capper": "Crizzim",
+      "ticker": "KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV",
+      "side": "Yes",
+      "price": 0.41,
+      "startTs": 1796253300,
+      "firstTs": 1796247283,
+      "combo": true,
+      "status": "open",
+      "game": "Brentford vs Arsenal",
+      "label": "yes Arsenal,yes Newcastle,yes Barcelona",
+      "league": "Soccer"
     },
     "DTWD|KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC|Yes": {
       "capper": "DTWD",
@@ -4214,7 +4226,7 @@
       "side": "Yes",
       "price": 0.126,
       "startTs": 1796254200,
-      "firstTs": 1796247756,
+      "firstTs": 1796247283,
       "combo": true,
       "status": "open",
       "game": "Minnesota vs Michigan St.",
@@ -4222,5 +4234,5 @@
       "league": "NCAAB"
     }
   },
-  "updatedTs": 1796248355
+  "updatedTs": 1796247283
 }
