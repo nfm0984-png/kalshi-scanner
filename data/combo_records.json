@@ -653,7 +653,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "grooy",
-      "ts": 1796201329,
+      "ts": 1796248355,
       "boost": false
     },
     "bird.pointer": {
@@ -2182,12 +2182,12 @@
       "boost": false
     },
     "anz.wins": {
-      "n": 91,
+      "n": 92,
       "w": 49,
-      "l": 42,
-      "pnl": 33.51,
+      "l": 43,
+      "pnl": 17.94,
       "name": "anz.wins",
-      "ts": 1796201329,
+      "ts": 1796248355,
       "boost": true
     },
     "naystradamus": {
@@ -2820,6 +2820,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796247756,
+  "updatedTs": 1796248355,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 1:42 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 1:52 PM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -76,7 +76,7 @@
       },
       "closedPnl30": 86387.14,
       "hedge": {
-        "events": 371,
+        "events": 369,
         "ladder": 25,
         "twoSided": 0,
         "flag": false
@@ -113,7 +113,7 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 6,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -211,7 +211,7 @@
         "w": 293,
         "l": 107,
         "roi": null,
-        "profit": 343379.56,
+        "profit": 352630.76,
         "sample": "positions"
       },
       "gradedAll": {
@@ -219,7 +219,7 @@
         "w": 293,
         "l": 107,
         "roi": null,
-        "profit": 343379.56,
+        "profit": 352630.76,
         "sample": "positions"
       },
       "sports": {
@@ -238,10 +238,10 @@
         "n": 20,
         "w": 18,
         "l": 2,
-        "pnl": 24111.41,
-        "dots": "WWWWWWWLWWWWLWWWWWWW"
+        "pnl": 30604.03,
+        "dots": "WWWWWLWWWWLWWWWWWWWW"
       },
-      "closedPnl30": 139042.79,
+      "closedPnl30": 149346.84,
       "hedge": {
         "events": 388,
         "ladder": 1,
@@ -251,10 +251,10 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 3,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796245465,
-      "pickCount": 1,
+      "pickCount": 0,
       "followCount": 1
     },
     {
@@ -53470,23 +53470,23 @@
       "ageDays": 234,
       "graded": {
         "n": 400,
-        "w": 286,
-        "l": 114,
+        "w": 287,
+        "l": 113,
         "roi": null,
-        "profit": 22927.45,
+        "profit": 22762.93,
         "sample": "positions"
       },
       "gradedAll": {
         "n": 400,
-        "w": 286,
-        "l": 114,
+        "w": 287,
+        "l": 113,
         "roi": null,
-        "profit": 22927.45,
+        "profit": 22762.93,
         "sample": "positions"
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "FRANKCASH \u00b7 286-114 \u00b7 +$19.8k all",
+      "recordLine": "FRANKCASH \u00b7 287-113 \u00b7 +$19.8k all",
       "addedAt": "2026-11-24",
       "form20": {
         "n": 6,
@@ -144927,7 +144927,7 @@
       },
       "closedPnl30": 13152.72,
       "hedge": {
-        "events": 363,
+        "events": 364,
         "ladder": 38,
         "twoSided": 0,
         "flag": false
@@ -144935,11 +144935,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 6,
+      "openPositions": 7,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
-      "followCount": 0
+      "followCount": 1
     },
     {
       "nickname": "Beeenis",
@@ -250387,19 +250387,19 @@
       "tape30d": null,
       "ageDays": 298,
       "graded": {
-        "n": 104,
-        "w": 71,
-        "l": 33,
+        "n": 107,
+        "w": 72,
+        "l": 35,
         "roi": null,
-        "profit": 3132.21,
+        "profit": 2853.99,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 104,
-        "w": 71,
-        "l": 33,
+        "n": 107,
+        "w": 72,
+        "l": 35,
         "roi": null,
-        "profit": 3132.21,
+        "profit": 2853.99,
         "sample": "positions"
       },
       "sports": {
@@ -250433,16 +250433,16 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Crizzim \u00b7 71-33 \u00b7 +$1.88k all",
+      "recordLine": "Crizzim \u00b7 72-35 \u00b7 +$1.88k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
-        "w": 12,
-        "l": 8,
-        "pnl": -1669.99,
-        "dots": "WWLWLLWLWWWLLLWWWWWL"
+        "w": 11,
+        "l": 9,
+        "pnl": -2096.63,
+        "dots": "LWWLLWLWLWWLLLWWWWWL"
       },
-      "closedPnl30": 4165.6,
+      "closedPnl30": 3887.38,
       "hedge": {
         "events": 107,
         "ladder": 0,
@@ -250452,7 +250452,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 6,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 1,
@@ -250644,7 +250644,7 @@
       },
       "closedPnl30": -653.63,
       "hedge": {
-        "events": 297,
+        "events": 296,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -250652,7 +250652,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -278629,11 +278629,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 2,
+      "openPositions": 3,
       "pickSource": "positions+posts",
       "lastChecked": 1796245465,
       "pickCount": 1,
-      "followCount": 1
+      "followCount": 2
     },
     {
       "nickname": "Xxkrizkrozxx",
@@ -297607,12 +297607,12 @@
       "addedAt": "2026-12-01",
       "form20": {
         "n": 20,
-        "w": 15,
-        "l": 5,
-        "pnl": -32290.72,
-        "dots": "LWWWWWWLWLWLLWWWWWWW"
+        "w": 16,
+        "l": 4,
+        "pnl": 8004.36,
+        "dots": "WWWWWWLWLWLLWWWWWWWW"
       },
-      "closedPnl30": 8109.3,
+      "closedPnl30": 8118.95,
       "hedge": {
         "events": 222,
         "ladder": 3,
@@ -297622,7 +297622,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 2,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -315908,7 +315908,7 @@
       },
       "closedPnl30": 3426.97,
       "hedge": {
-        "events": 379,
+        "events": 381,
         "ladder": 4,
         "twoSided": 20,
         "flag": false
@@ -315916,7 +315916,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 5,
+      "openPositions": 7,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -375321,7 +375321,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 4,
+      "openPositions": 5,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
