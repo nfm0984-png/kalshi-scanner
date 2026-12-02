@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 1:32 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 1:42 PM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -37,7 +37,7 @@
         "w": 343,
         "l": 57,
         "roi": null,
-        "profit": 124031.81,
+        "profit": 130405.13,
         "sample": "positions"
       },
       "gradedAll": {
@@ -45,7 +45,7 @@
         "w": 343,
         "l": 57,
         "roi": null,
-        "profit": 124031.81,
+        "profit": 130405.13,
         "sample": "positions"
       },
       "sports": {
@@ -71,12 +71,12 @@
         "n": 20,
         "w": 17,
         "l": 3,
-        "pnl": 8133.1,
-        "dots": "WWWWWWWWWLLLWWWWWWWW"
+        "pnl": 14236.28,
+        "dots": "WWWWWWWWLLLWWWWWWWWW"
       },
-      "closedPnl30": 79994.32,
+      "closedPnl30": 86387.14,
       "hedge": {
-        "events": 370,
+        "events": 371,
         "ladder": 25,
         "twoSided": 0,
         "flag": false
@@ -197,7 +197,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 454350.91,
+      "pnl": 454351.31,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -243,7 +243,7 @@
       },
       "closedPnl30": 139042.79,
       "hedge": {
-        "events": 385,
+        "events": 388,
         "ladder": 1,
         "twoSided": 2,
         "flag": false
@@ -251,11 +251,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 0,
+      "openPositions": 3,
       "pickSource": "positions",
       "lastChecked": 1796245465,
-      "pickCount": 0,
-      "followCount": 0
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "iluminado",
@@ -272,7 +272,7 @@
       },
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 150744.72,
+      "pnl": 150742.36,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -325,7 +325,7 @@
       },
       "closedPnl30": 85740.66,
       "hedge": {
-        "events": 390,
+        "events": 391,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -333,7 +333,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 0,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -1674,7 +1674,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 5895.61,
+      "pnl": 2617.89,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -1730,7 +1730,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Muffat00 \u00b7 51-21 \u00b7 +$5.90k all",
+      "recordLine": "Muffat00 \u00b7 51-21 \u00b7 +$2.62k all",
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
@@ -19398,7 +19398,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 11283.18,
+      "pnl": 11365.53,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -21139,7 +21139,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 44081.93,
+      "pnl": 44107.79,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -22426,7 +22426,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 257250.31,
+      "pnl": 257182.89,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -22453,7 +22453,7 @@
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "YoungGriff \u00b7 84-38 \u00b7 +$257.3k all",
+      "recordLine": "YoungGriff \u00b7 84-38 \u00b7 +$257.2k all",
       "addedAt": "2026-11-22",
       "form20": {
         "n": 3,
@@ -33676,7 +33676,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 37329.48,
+      "pnl": 37879.48,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -33732,7 +33732,7 @@
         }
       },
       "bestAt": "MLB",
-      "recordLine": "DTWD \u00b7 210-190 \u00b7 Best at MLB \u00b7 +$37.3k all",
+      "recordLine": "DTWD \u00b7 210-190 \u00b7 Best at MLB \u00b7 +$37.9k all",
       "addedAt": "2026-11-23",
       "form20": {
         "n": 20,
@@ -33743,7 +33743,7 @@
       },
       "closedPnl30": 19830.52,
       "hedge": {
-        "events": 333,
+        "events": 334,
         "ladder": 45,
         "twoSided": 0,
         "flag": false
@@ -33751,11 +33751,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 7,
+      "openPositions": 8,
       "pickSource": "positions",
       "lastChecked": 1796245465,
-      "pickCount": 3,
-      "followCount": 0
+      "pickCount": 4,
+      "followCount": 1
     },
     {
       "nickname": "eager.chinchilla",
@@ -44445,7 +44445,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2515.23,
+      "pnl": 2534.83,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -51912,7 +51912,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 11716.05,
+      "pnl": 11713.05,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -53473,7 +53473,7 @@
         "w": 286,
         "l": 114,
         "roi": null,
-        "profit": 22987.44,
+        "profit": 22927.45,
         "sample": "positions"
       },
       "gradedAll": {
@@ -53481,7 +53481,7 @@
         "w": 286,
         "l": 114,
         "roi": null,
-        "profit": 22987.44,
+        "profit": 22927.45,
         "sample": "positions"
       },
       "sports": {},
@@ -59280,7 +59280,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 824.48,
+      "pnl": 685.41,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -59350,7 +59350,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "basquetipster \u00b7 328-72 \u00b7 +$824 all",
+      "recordLine": "basquetipster \u00b7 328-72 \u00b7 +$685 all",
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
@@ -59361,7 +59361,7 @@
       },
       "closedPnl30": 2753.89,
       "hedge": {
-        "events": 374,
+        "events": 373,
         "ladder": 3,
         "twoSided": 1,
         "flag": false
@@ -59369,7 +59369,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 36,
+      "openPositions": 35,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -67174,7 +67174,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 1708.85,
+      "pnl": 1732.57,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -67223,7 +67223,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "classic.toucan \u00b7 68-30 \u00b7 +$1.71k all",
+      "recordLine": "classic.toucan \u00b7 68-30 \u00b7 +$1.73k all",
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
@@ -106172,7 +106172,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 15232.37,
+      "pnl": 15208.87,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -144867,7 +144867,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 14170.26,
+      "pnl": 14236.03,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -144927,15 +144927,15 @@
       },
       "closedPnl30": 13152.72,
       "hedge": {
-        "events": 365,
-        "ladder": 37,
+        "events": 363,
+        "ladder": 38,
         "twoSided": 0,
         "flag": false
       },
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 7,
+      "openPositions": 6,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -201478,7 +201478,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2619.83,
+      "pnl": 2619.85,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -219703,7 +219703,7 @@
       },
       "closedPnl30": 27550.49,
       "hedge": {
-        "events": 351,
+        "events": 353,
         "ladder": 6,
         "twoSided": 5,
         "flag": false
@@ -219711,7 +219711,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 2,
+      "openPositions": 4,
       "pickSource": "positions+posts",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -250377,7 +250377,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2055.12,
+      "pnl": 1876.41,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -250387,19 +250387,19 @@
       "tape30d": null,
       "ageDays": 298,
       "graded": {
-        "n": 103,
-        "w": 72,
-        "l": 31,
+        "n": 104,
+        "w": 71,
+        "l": 33,
         "roi": null,
-        "profit": 3576.41,
+        "profit": 3132.21,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 103,
-        "w": 72,
-        "l": 31,
+        "n": 104,
+        "w": 71,
+        "l": 33,
         "roi": null,
-        "profit": 3576.41,
+        "profit": 3132.21,
         "sample": "positions"
       },
       "sports": {
@@ -250433,18 +250433,18 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Crizzim \u00b7 72-31 \u00b7 +$2.06k all",
+      "recordLine": "Crizzim \u00b7 71-33 \u00b7 +$1.88k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
-        "w": 13,
-        "l": 7,
-        "pnl": -1221.13,
-        "dots": "WWWLWLWLWWWLLLWWWWWL"
+        "w": 12,
+        "l": 8,
+        "pnl": -1669.99,
+        "dots": "WWLWLLWLWWWLLLWWWWWL"
       },
-      "closedPnl30": 4609.8,
+      "closedPnl30": 4165.6,
       "hedge": {
-        "events": 105,
+        "events": 107,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -250452,11 +250452,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 5,
+      "openPositions": 6,
       "pickSource": "positions",
       "lastChecked": 1796245465,
-      "pickCount": 0,
-      "followCount": 0
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "sick.sheepdog6709",
@@ -250584,7 +250584,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 27721.61,
+      "pnl": 27813.4,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -250633,7 +250633,7 @@
         }
       },
       "bestAt": "Soccer",
-      "recordLine": "chosen.bovid \u00b7 208-133 \u00b7 Best at Soccer \u00b7 +$27.7k all",
+      "recordLine": "chosen.bovid \u00b7 208-133 \u00b7 Best at Soccer \u00b7 +$27.8k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 19,
@@ -250652,7 +250652,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 3,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 0,
@@ -255927,7 +255927,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 876.12,
+      "pnl": 877.58,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -255983,7 +255983,7 @@
         }
       },
       "bestAt": "NCAAB",
-      "recordLine": "crack.stand \u00b7 63-23 \u00b7 Best at NCAAB \u00b7 +$876 all",
+      "recordLine": "crack.stand \u00b7 63-23 \u00b7 Best at NCAAB \u00b7 +$878 all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -257628,7 +257628,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2013.15,
+      "pnl": 2024.15,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -257684,7 +257684,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Rich426 \u00b7 80-40 \u00b7 +$2.01k all",
+      "recordLine": "Rich426 \u00b7 80-40 \u00b7 +$2.02k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -258131,7 +258131,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 6868.28,
+      "pnl": 7288.1,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -258142,18 +258142,18 @@
       "ageDays": 29,
       "graded": {
         "n": 400,
-        "w": 258,
+        "w": 259,
         "l": 22,
         "roi": null,
-        "profit": 18408.72,
+        "profit": 18620.0,
         "sample": "positions"
       },
       "gradedAll": {
         "n": 400,
-        "w": 258,
+        "w": 259,
         "l": 22,
         "roi": null,
-        "profit": 18408.72,
+        "profit": 18620.0,
         "sample": "positions"
       },
       "sports": {
@@ -258215,16 +258215,16 @@
         }
       },
       "bestAt": null,
-      "recordLine": "CarlCarl \u00b7 258-22 \u00b7 +$6.87k all",
+      "recordLine": "CarlCarl \u00b7 259-22 \u00b7 +$7.29k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
         "w": 20,
         "l": 0,
-        "pnl": 6626.31,
+        "pnl": 6740.64,
         "dots": "WWWWWWWWWWWWWWWWWWWW"
       },
-      "closedPnl30": 17914.44,
+      "closedPnl30": 18130.0,
       "hedge": {
         "events": 371,
         "ladder": 7,
@@ -264854,7 +264854,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 58886.27,
+      "pnl": 58837.73,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -264885,7 +264885,7 @@
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "new.jackal9072 \u00b7 46-0 \u00b7 +226% \u00b7 +$58.9k all \u00b7 +226%",
+      "recordLine": "new.jackal9072 \u00b7 46-0 \u00b7 +226% \u00b7 +$58.8k all \u00b7 +226%",
       "addedAt": "2026-11-30",
       "followingPicks": [
         {
@@ -278575,7 +278575,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 11869.32,
+      "pnl": 10869.33,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -278610,7 +278610,7 @@
         }
       },
       "bestAt": "NBA",
-      "recordLine": "DishankOnMargin \u00b7 388-12 \u00b7 Best at NBA \u00b7 +$11.9k all",
+      "recordLine": "DishankOnMargin \u00b7 388-12 \u00b7 Best at NBA \u00b7 +$10.9k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -295531,7 +295531,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 15594.95,
+      "pnl": 15476.04,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -295608,7 +295608,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "PrettyFlacko42 \u00b7 236-164 \u00b7 +$15.6k all",
+      "recordLine": "PrettyFlacko42 \u00b7 236-164 \u00b7 +$15.5k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -297568,7 +297568,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 150624.31,
+      "pnl": 150631.71,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -297612,7 +297612,7 @@
         "pnl": -32290.72,
         "dots": "LWWWWWWLWLWLLWWWWWWW"
       },
-      "closedPnl30": 8280.02,
+      "closedPnl30": 8109.3,
       "hedge": {
         "events": 222,
         "ladder": 3,
@@ -315799,7 +315799,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 13230.36,
+      "pnl": 13240.8,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -357277,7 +357277,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 24073.63,
+      "pnl": 23407.11,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -357291,7 +357291,7 @@
         "w": 212,
         "l": 188,
         "roi": null,
-        "profit": -7540.16,
+        "profit": -7088.16,
         "sample": "positions"
       },
       "gradedAll": {
@@ -357299,7 +357299,7 @@
         "w": 212,
         "l": 188,
         "roi": null,
-        "profit": -7540.16,
+        "profit": -7088.16,
         "sample": "positions"
       },
       "sports": {
@@ -357312,18 +357312,18 @@
         }
       },
       "bestAt": "NCAAB",
-      "recordLine": "luckyjackmac \u00b7 212-188 \u00b7 Best at NCAAB \u00b7 +$24.1k all",
+      "recordLine": "luckyjackmac \u00b7 212-188 \u00b7 Best at NCAAB \u00b7 +$23.4k all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
-        "w": 10,
-        "l": 10,
-        "pnl": -2144.7,
-        "dots": "WLLLWWWWLLWLWWWWLLLL"
+        "w": 9,
+        "l": 11,
+        "pnl": -6320.96,
+        "dots": "LLLWWWWLLWLWWWWLLLLL"
       },
-      "closedPnl30": -6624.64,
+      "closedPnl30": -8160.9,
       "hedge": {
-        "events": 403,
+        "events": 402,
         "ladder": 0,
         "twoSided": 1,
         "flag": false
@@ -357472,7 +357472,7 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 5,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796245465,
       "pickCount": 3,
@@ -375260,7 +375260,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 1342.95,
+      "pnl": 1340.33,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -375313,7 +375313,7 @@
       },
       "closedPnl30": 5492.06,
       "hedge": {
-        "events": 383,
+        "events": 384,
         "ladder": 0,
         "twoSided": 7,
         "flag": false

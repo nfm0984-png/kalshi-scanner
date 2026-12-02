@@ -4072,10 +4072,11 @@
       "startTs": 1796238600,
       "firstTs": 1796235984,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Villanueva vs Janvier",
       "label": "Gonzalo Villanueva",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796247756
     },
     "luckyjackmac|KXLALIGAGAME-26DEC02RSORMA-RMA|No": {
       "capper": "luckyjackmac",
@@ -4193,7 +4194,33 @@
       "game": "Barcelona vs Atletico",
       "label": "Barcelona",
       "league": "Soccer"
+    },
+    "Muffat00|KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI|Yes": {
+      "capper": "Muffat00",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
+      "side": "Yes",
+      "price": 0.82,
+      "startTs": 1796249400,
+      "firstTs": 1796247756,
+      "combo": false,
+      "status": "open",
+      "game": "Pridankina vs Pigato",
+      "label": "Elena Pridankina",
+      "league": "Tennis"
+    },
+    "DTWD|KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC|Yes": {
+      "capper": "DTWD",
+      "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
+      "side": "Yes",
+      "price": 0.126,
+      "startTs": 1796254200,
+      "firstTs": 1796247756,
+      "combo": true,
+      "status": "open",
+      "game": "Minnesota vs Michigan St.",
+      "label": "no Michigan St. wins by over 8.5 points,yes USC wins by over 14.5 points,yes Over 160.5 points",
+      "league": "NCAAB"
     }
   },
-  "updatedTs": 1796247157
+  "updatedTs": 1796247756
 }
