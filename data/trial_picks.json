@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 1:04 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 1:32 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10835,9 +10835,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 11:33 AM PT",
       "recordedTs": 1796240008,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 1:32 PM PT"
     },
     {
       "id": "luckyjackmac|KXEPLGAME-26DEC02CFCCRY-CFC|No",
@@ -10856,9 +10856,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 11:59 AM PT",
       "recordedTs": 1796241572,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 1:32 PM PT"
     },
     {
       "id": "Muffat00|KXNCAAWBGAME-26DEC02UCDPAC-UCD|Yes",
