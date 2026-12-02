@@ -1,17 +1,8 @@
 {
   "source": "kalshi",
-  "ts": 1796196463,
-  "updatedAt": "Tue Dec 1 \u00b7 11:27 PM PT",
+  "ts": 1796201112,
+  "updatedAt": "Wed Dec 2 \u00b7 12:45 AM PT",
   "picks": [
-    {
-      "ticker": "KXITFWMATCH-26DEC02KAPLIN-LIN",
-      "yesNo": "Yes",
-      "side": "Fang An Lin",
-      "game": "Kapoor vs Lin",
-      "startTs": 1796212800,
-      "bt": "Moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-JVST",
       "yesNo": "Yes",
@@ -46,15 +37,6 @@
       "game": "SF vs NYG (Dec 6)",
       "startTs": 1796580000,
       "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAFRANCHISECOST-31DEC26LV-B8",
-      "yesNo": "No",
-      "side": "Above $8 billion",
-      "game": "Las Vegas Pro Basketball Expansion Franchise Price",
-      "startTs": 1798779599,
-      "bt": "Other",
       "n": 1
     }
   ]
