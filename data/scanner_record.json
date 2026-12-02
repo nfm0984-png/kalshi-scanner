@@ -4086,10 +4086,11 @@
       "startTs": 1796245200,
       "firstTs": 1796238190,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Real Sociedad vs Real Madrid",
       "label": "Real Madrid",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796254484
     },
     "trick|KXLALIGATOTAL-26DEC02RSORMA-3|No": {
       "capper": "trick",
@@ -4261,5 +4262,5 @@
       "league": "NHL"
     }
   },
-  "updatedTs": 1796252737
+  "updatedTs": 1796254484
 }
