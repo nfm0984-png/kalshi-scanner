@@ -1,6 +1,26 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 7:01 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:31 AM PT",
   "scans": [
+    {
+      "ts": 1796225475,
+      "at": "Wed Dec 2 \u00b7 7:31 AM PT",
+      "names": 584,
+      "newFollows": [
+        "Daniel3089",
+        "HawkeyeMug",
+        "spot.ship"
+      ],
+      "followed": 187,
+      "target": 300,
+      "openPicks": 5,
+      "ids": [
+        "KXWTACHALLENGERMATCH-26DEC02PONKOS-PON|Yes",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796223661,
       "at": "Wed Dec 2 \u00b7 7:01 AM PT",
@@ -1021,44 +1041,6 @@
       "openPicks": 6,
       "ids": [
         "KXJ2LEAGUEGAME-26NOV29VEGMON-VEG|Yes",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795931258,
-      "at": "Sat Nov 28 \u00b7 9:47 PM PT",
-      "names": 400,
-      "newFollows": [
-        "Scottaholic",
-        "SeanLikesRice",
-        "truewonder",
-        "Stiinzy",
-        "lebronthanos",
-        "dry.elk1499",
-        "drib",
-        "VAAAAAAA.11",
-        "Eatingworms",
-        "milesdavis",
-        "deadpoet086",
-        "beaudane",
-        "bullishkirby",
-        "bananastand21",
-        "due.clay",
-        "flying.hare7791",
-        "norrisfan",
-        "TheRealJag",
-        "kevin702"
-      ],
-      "followed": 119,
-      "target": 200,
-      "openPicks": 6,
-      "ids": [
-        "KXMLSGAME-26NOV28PORDAL-TIE|Yes",
         "KXCOACHOUTMLB-26DEC01-TVIT|No",
         "KXCOACHOUTMLB-26DEC01-MQUA|No",
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",

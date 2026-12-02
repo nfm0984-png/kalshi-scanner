@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 7:01 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:31 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10712,6 +10712,27 @@
       "status": "loss",
       "result": "no",
       "settledAt": "Wed Dec 2 \u00b7 12:23 AM PT"
+    },
+    {
+      "id": "worthwhile.platypus1457|KXWTACHALLENGERMATCH-26DEC02PONKOS-PON|Yes",
+      "nickname": "worthwhile.platypus1457",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PONKOS-PON",
+      "eventTicker": "KXWTACHALLENGERMATCH-26DEC02PONKOS",
+      "game": "Ponchet vs Kostovic",
+      "backing": "Jessika Ponchet",
+      "yesNo": "Yes",
+      "entry": 0.63,
+      "price": 0.16,
+      "cost": 3835.44,
+      "contracts": 6088.0,
+      "startTs": 1796227200,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 7:31 AM PT",
+      "recordedTs": 1796225475,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."
