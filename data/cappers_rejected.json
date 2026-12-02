@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 8:31 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 9:02 AM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -24241,6 +24241,27 @@
       "date": "2026-12-02",
       "ts": 1796229108,
       "detail": "hidden"
+    },
+    {
+      "nickname": "hyperOU",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796230926,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "kicker31",
+      "reason": "market-maker",
+      "date": "2026-12-02",
+      "ts": 1796230926,
+      "detail": "many fills in minutes, mostly maker fills; open=155 trades=8000"
+    },
+    {
+      "nickname": "vsc.dd",
+      "reason": "no sports activity",
+      "date": "2026-12-02",
+      "ts": 1796230926,
+      "detail": "open=1 trades=100"
     }
   ]
 }
