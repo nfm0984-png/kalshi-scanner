@@ -3991,10 +3991,11 @@
       "startTs": 1796175000,
       "firstTs": 1796160574,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Toronto vs Houston",
       "label": "Houston",
-      "league": "NBA"
+      "league": "NBA",
+      "gradedTs": 1796191370
     },
     "ippeiarbs|KXMLBNEXTTEAM-26TGRISHAM12-NONE|Yes": {
       "capper": "ippeiarbs",
@@ -4008,7 +4009,20 @@
       "game": "Trent Grisham Next Team",
       "label": "Retires / No Team",
       "league": "MLB"
+    },
+    "ippeiarbs|KXNBAFRANCHISECOST-31DEC26LV-B8|No": {
+      "capper": "ippeiarbs",
+      "ticker": "KXNBAFRANCHISECOST-31DEC26LV-B8",
+      "side": "No",
+      "price": 0.64,
+      "startTs": 1798779599,
+      "firstTs": 1796191370,
+      "combo": false,
+      "status": "open",
+      "game": "Las Vegas Pro Basketball Expansion Franchise Price",
+      "label": "Above $8 billion",
+      "league": "NBA"
     }
   },
-  "updatedTs": 1796183384
+  "updatedTs": 1796191370
 }

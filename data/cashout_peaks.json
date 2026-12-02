@@ -67,17 +67,17 @@
   "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes": {
     "peak": 0.18,
     "last": 0.17,
-    "ts": 1796183384
+    "ts": 1796191370
   },
   "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes": {
     "peak": 0.16,
     "last": 0.16,
-    "ts": 1796183384
+    "ts": 1796191370
   },
   "KXNFLGAME-26DEC06SFNYG-NYG|Yes": {
     "peak": 0.29,
     "last": 0.27,
-    "ts": 1796183384
+    "ts": 1796191370
   },
   "KXNBAGAME-26DEC01TORHOU-HOU|Yes": {
     "peak": 0.67,
@@ -92,6 +92,16 @@
   "KXMLBNEXTTEAM-26TGRISHAM12-NONE|Yes": {
     "peak": 0.73,
     "last": 0.73,
-    "ts": 1796183384
+    "ts": 1796191370
+  },
+  "KXNBAGAME-26DEC01MINPOR-POR|Yes": {
+    "peak": 0.18,
+    "last": 0.18,
+    "ts": 1796191370
+  },
+  "KXNBAFRANCHISECOST-31DEC26LV-B8|No": {
+    "peak": 0.46,
+    "last": 0.46,
+    "ts": 1796191370
   }
 }

@@ -1,15 +1,15 @@
 {
   "source": "kalshi",
-  "ts": 1796184348,
-  "updatedAt": "Tue Dec 1 \u00b7 8:05 PM PT",
+  "ts": 1796192221,
+  "updatedAt": "Tue Dec 1 \u00b7 10:17 PM PT",
   "picks": [
     {
-      "ticker": "KXMLBNEXTTEAM-26TGRISHAM12-NONE",
+      "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
       "yesNo": "Yes",
-      "side": "Retires / No Team",
-      "game": "Trent Grisham Next Team",
-      "startTs": 1796310000,
-      "bt": "Other",
+      "side": "Portland",
+      "game": "Minnesota vs Portland",
+      "startTs": 1796184000,
+      "bt": "Moneyline",
       "n": 1
     },
     {
@@ -46,6 +46,15 @@
       "game": "SF vs NYG (Dec 6)",
       "startTs": 1796580000,
       "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAFRANCHISECOST-31DEC26LV-B8",
+      "yesNo": "No",
+      "side": "Above $8 billion",
+      "game": "Las Vegas Pro Basketball Expansion Franchise Price",
+      "startTs": 1798779599,
+      "bt": "Other",
       "n": 1
     }
   ]
