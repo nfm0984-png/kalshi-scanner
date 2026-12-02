@@ -4062,7 +4062,20 @@
       "game": "Brentford vs Arsenal",
       "label": "Arsenal",
       "league": "Soccer"
+    },
+    "Muffat00|KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL|Yes": {
+      "capper": "Muffat00",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
+      "side": "Yes",
+      "price": 0.61,
+      "startTs": 1796238600,
+      "firstTs": 1796235984,
+      "combo": false,
+      "status": "open",
+      "game": "Villanueva vs Janvier",
+      "label": "Gonzalo Villanueva",
+      "league": "Tennis"
     }
   },
-  "updatedTs": 1796234554
+  "updatedTs": 1796235984
 }

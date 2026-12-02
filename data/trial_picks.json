@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 10:02 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 10:26 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10751,6 +10751,27 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 8:01 AM PT",
       "recordedTs": 1796227292,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "Muffat00|KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL|Yes",
+      "nickname": "Muffat00",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
+      "eventTicker": "KXATPCHALLENGERMATCH-26DEC02VILJAN",
+      "game": "Villanueva vs Janvier",
+      "backing": "Gonzalo Villanueva",
+      "yesNo": "Yes",
+      "entry": 0.59,
+      "price": 0.61,
+      "cost": 3285.71,
+      "contracts": 5569.0,
+      "startTs": 1796238600,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 10:26 AM PT",
+      "recordedTs": 1796235984,
       "status": "open",
       "result": null,
       "settledAt": null

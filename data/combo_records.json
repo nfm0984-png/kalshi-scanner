@@ -1752,7 +1752,7 @@
       "l": 1,
       "pnl": -10.0,
       "name": "chosen.bovid",
-      "ts": 1796166937,
+      "ts": 1796235984,
       "boost": false
     },
     "namdarsky": {
@@ -2398,7 +2398,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "JT9999",
-      "ts": 1796166937,
+      "ts": 1796235984,
       "boost": false
     },
     "reana": {
@@ -2693,6 +2693,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796234554,
+  "updatedTs": 1796235984,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
