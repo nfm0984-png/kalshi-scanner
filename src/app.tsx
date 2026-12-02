@@ -53,7 +53,7 @@ interface SizeInfo { tag: "high" | "normal" | "fun" | "thin"; mult: number | nul
 interface Backer { name: string; cost: number; avg?: number | null; line: string; rec?: WL | null; sportRec?: WL | null; bestAt?: string | null; pnl?: number | null; pinned?: boolean; lastTs?: number | null; lastSeen?: string; lastSeenTs?: number | null; tier?: string; addedTs?: number | null; addedLastTs?: number | null; size?: SizeInfo }
 interface Pick { key: string; ticker: string; eventTicker?: string; mid: string; bt: string; big: string; sub: string; view: KalshiView; backers: Backer[]; total: number; tags: string[]; slip?: number | null; startTs: number; state: string; status?: string; result?: string | null; closeTs?: number; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; entry?: number | null; cashout?: CashoutInfo; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; sizeTag?: "big" | "fun" | null; dg?: DGInfo }
 interface Game { id: string; game: string; league: string; startTs: number; start: string; live: boolean; state: string; picks: Pick[]; closeTs?: number }
-interface Capper { nickname: string; profileUrl?: string; tier: string; pinned?: boolean; tag?: string; ranks?: Record<string, number>; profitRanks?: Record<string, any>; onProfitBoard?: boolean; pnl?: number | null; pnlSource?: string | null; weeklyPnl?: number | null; monthlyPnl?: number | null; yearlyPnl?: number | null; tape7d?: number | null; tape30d?: number | null; volumeUsd?: number | null; ageDays?: number | null; graded?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string; formW?: number; formL?: number } | null; gradedAll?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string } | null; sports?: Record<string, SportRec>; bestAt?: string | null; recordLine: string; pickCount: number; followCount?: number; rejectNote?: string; positionsVisible?: boolean; postsVisible?: boolean; pickSource?: string; openPositions?: number; lastTs?: number | null }
+interface Capper { nickname: string; profileUrl?: string; tier: string; pinned?: boolean; tag?: string; ranks?: Record<string, number>; profitRanks?: Record<string, any>; onProfitBoard?: boolean; pnl?: number | null; pnlSource?: string | null; weeklyPnl?: number | null; monthlyPnl?: number | null; yearlyPnl?: number | null; tape7d?: number | null; tape30d?: number | null; volumeUsd?: number | null; ageDays?: number | null; graded?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string; formW?: number; formL?: number } | null; gradedAll?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string } | null; sports?: Record<string, SportRec>; bestAt?: string | null; recordLine: string; pickCount: number; followCount?: number; rejectNote?: string; positionsVisible?: boolean; postsVisible?: boolean; pickSource?: string; openPositions?: number; lastTs?: number | null; form20?: { n: number; w: number; l: number; pnl?: number; dots?: string } | null; closedPnl30?: number | null; hedge?: { events: number; ladder: number; twoSided: number; flag: boolean } | null }
 interface SideCmp { verdict: "this" | "other" | null; thisBest: WL; oppBest: WL; thisName: string; oppName: string }
 interface FollowPick { ticker: string; eventTicker?: string; game: string; backing?: string; label?: string; yesNo: "Yes" | "No" | string; entry?: number | null; price?: number | null; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; cashout?: CashoutInfo; cost?: number | null; contracts?: number | null; startTs: number; closeTs?: number; state?: string; status?: string; result?: string | null; league?: string; bt?: string; nickname: string; recordLine?: string; tier?: string; marketTitle?: string; contractTitle?: string; lastTs?: number | null; slip?: number | null; lastSeen?: string; lastSeenTs?: number | null; addedTs?: number | null; addedLastTs?: number | null; source?: string; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; size?: SizeInfo }
 interface FollowCapper { nickname: string; w: number; l: number; p?: number; n: number; hitPct: number | null; open: number; hidden?: boolean; pnl?: number | null; roi?: number | null; pickSource?: string; positionsVisible?: boolean; postsVisible?: boolean; openPositions?: number; closedW?: number; closedL?: number; closedN?: number; formW?: number; formL?: number; recordLine?: string; profileUrl?: string; rank?: number; manual?: boolean }
@@ -570,7 +570,7 @@ function capperQualityOk(name: string | undefined, now: number, lastMap?: Record
   if (pnl != null && pnl < 0) return false;
   if (year != null && year < 0) return false;
   const month = c ? qualityNum(c.monthlyPnl) : null;
-  const d30 = month != null ? month : (c ? qualityNum(c.tape30d) : null);
+  const d30 = month != null ? month : (c ? (qualityNum(c.tape30d) != null ? qualityNum(c.tape30d) : qualityNum(c.closedPnl30)) : null);
   if (d30 != null && d30 <= 0) return false;
   const last = (lastMap || capperLastTsMap(now))[(name || "").toLowerCase()];
   if (last != null && last < now - QUALITY_SEVEN_SECS) return false;
@@ -602,7 +602,7 @@ function capperSportOk(name: string | undefined, league?: string | null): boolea
   return (rec.w || 0) > (rec.l || 0);
 }
 function capperShownOk(name: string | undefined, now: number, lastMap?: Record<string, number>, league?: string | null): boolean {
-  return capperQualityOk(name, now, lastMap) && capperFormOk(name) && capperSportOk(name, league) && !isColdKalshi(name ? capperOf(name) : undefined);
+  return capperQualityOk(name, now, lastMap) && capperFormOk(name) && capperSportOk(name, league) && !isColdKalshi(name ? capperOf(name) : undefined) && !isHedgeBook(name ? capperOf(name) : undefined);
 }
 function pickPayoutValue(p: { payout?: number | null; view?: { price?: number | null }; price?: number | null; shortPrice?: boolean } | null | undefined): number | null {
   if (!p) return null;
@@ -1047,14 +1047,32 @@ function fullRecord(c?: Capper | null): { w: number; l: number; n: number; profi
   const ra = pick(a), rg = pick(g);
   return ra.n >= rg.n ? ra : rg;
 }
+// Form (Noel, Dec 2): last 20 settled sports positions, from their public closed positions.
+// Hot = 10+ settled and 55%+ wins; under 50% over 10+ is cold. No form data means keep (no change).
+const HOT_MIN_N = 10;
+const HOT_MIN_WR = 0.55;
+function formHot(c?: Capper | null): boolean | null {
+  const f = c && c.form20;
+  if (!f || !(f.n >= HOT_MIN_N)) return null;
+  return f.w / f.n >= HOT_MIN_WR;
+}
+function isFormCold(c?: Capper | null): boolean {
+  const f = c && c.form20;
+  return !!f && f.n >= HOT_MIN_N && f.w / f.n < 0.5;
+}
+// Ladder / two-sided books (long several rungs or both sides of the same game) never lead or back a pick.
+function isHedgeBook(c?: Capper | null): boolean {
+  return !!(c && c.hedge && c.hedge.flag);
+}
 function isColdKalshi(c?: Capper | null): boolean {
   if (!c) return false;
   const r = fullRecord(c);
-  return r.n >= COLD_MIN_N && r.w / r.n < 0.5;
+  return (r.n >= COLD_MIN_N && r.w / r.n < 0.5) || isFormCold(c);
 }
 function isEliteKalshi(c?: Capper | null): boolean {
   if (!c) return false;
   const r = fullRecord(c);
+  if (isHedgeBook(c) || formHot(c) === false) return false;
   return r.n >= ELITE_MIN_N && r.w / r.n >= ELITE_MIN_WR && c.pnl != null && c.pnl > 0 && r.profit != null && r.profit / r.n >= ELITE_MIN_PROFIT_PER_BET;
 }
 function eliteQ(c?: Capper | null): number {
@@ -1075,7 +1093,7 @@ function eliteBackersOf(p: Pick): Backer[] {
 }
 function applyEliteModel(games: Game[]): Game[] {
   return games.map((g: Game) => ({ ...g, picks: (g.picks || []).map((p: Pick) => {
-    const backers = (p.backers || []).filter((b: Backer) => !isColdKalshi(capperOf(b.name)))
+    const backers = (p.backers || []).filter((b: Backer) => !isColdKalshi(capperOf(b.name)) && !isHedgeBook(capperOf(b.name)))
       .sort((a: Backer, b: Backer) => eliteQ(capperOf(b.name)) - eliteQ(capperOf(a.name)));
     return { ...p, backers, total: backers.reduce((s: number, b: Backer) => s + (b.cost || 0), 0) || p.total };
   }).filter((p: Pick) => (p.backers || []).length > 0 && eliteBackersOf(p).length > 0) })).filter((g: Game) => g.picks.length > 0);
@@ -1865,7 +1883,7 @@ function splitInfo(p: Pick, game?: Game | null): { oppN: number; oppLabel: strin
   let oppLabel = "";
   let oppQ = 0;
   opp.forEach((q: Pick) => {
-    const live = (q.backers || []).filter((b: Backer) => !isColdKalshi(capperOf(b.name)));
+    const live = (q.backers || []).filter((b: Backer) => !isColdKalshi(capperOf(b.name)) && !isHedgeBook(capperOf(b.name)));
     oppQ = Math.max(oppQ, sideQ(live));
     const n = live.length;
     if (!n) return;

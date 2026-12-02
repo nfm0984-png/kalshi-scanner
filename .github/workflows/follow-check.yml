@@ -1,6 +1,6 @@
 name: Kalshi follow-check
 # Starts at :25 and :50 UTC in hours when 6:30 AM–midnight PT can fall,
-# and re-checks every Best Capper's public book about every 5 minutes.
+# and runs a light check (elite cappers + books with open picks) about every 10 minutes.
 # Full scans now run at :00 and :30 (with :10/:40 backups) in their own
 # concurrency group, so this loop can run alongside a scan without evicting it.
 # A second cron in the hour recovers when GitHub delays the first job.
@@ -75,6 +75,8 @@ jobs:
         id: loop
         env:
           GH_TOKEN: ${{ github.token }}
+          FOLLOW_LIGHT: "1"
+          FOLLOW_INTERVAL: "600"
           FOLLOW_LOOP_SECS: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.once == 'true') && '1' || '2880' }}
         run: |
           set -euo pipefail

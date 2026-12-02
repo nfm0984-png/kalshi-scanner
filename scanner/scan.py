@@ -19,6 +19,8 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import lib_cappers as lib
+import form_screen as fsc
+import split_policy
 from write_last20 import last20_map
 
 PT = lib.PT
@@ -211,8 +213,8 @@ SCAN_WORKERS = 6  # parallel inspect on the full scan so 200 pins + 200 rotates 
 MIN_FOLLOW_PNL_EARNER = 100000.0  # unused for follows; no-trade earners are Watching
 FOLLOW_HORIZON_DAYS = 30  # Best Cappers keeps near-term sports only, not months-out futures
 FOLLOW_HORIZON_SECS = FOLLOW_HORIZON_DAYS * 86400
-NEW_PER_SCAN_DEFAULT = 100  # each full scan: new official-board + tape names get first claim on the candidate batch
-HOURLY_CANDIDATE_BATCH_DEFAULT = 300  # new/unreviewed + rotating actives (Best Cappers are always refreshed on top of this)
+NEW_PER_SCAN_DEFAULT = 160  # each full scan: new official-board + tape names get first claim on the candidate batch
+HOURLY_CANDIDATE_BATCH_DEFAULT = 400  # new/unreviewed + rotating actives (Best Cappers are always refreshed on top of this)
 
 
 def _env_int(name, default, lo=0, hi=200):
@@ -225,6 +227,7 @@ def _env_int(name, default, lo=0, hi=200):
         return default
 
 
+FOLLOW_LIGHT = os.environ.get("FOLLOW_LIGHT", "").strip().lower() in ("1", "true", "yes")
 NEW_PER_SCAN = _env_int("NEW_PER_SCAN", _env_int("NEW_NAMES", NEW_PER_SCAN_DEFAULT))
 HOURLY_CANDIDATE_BATCH = _env_int("HOURLY_CANDIDATE_BATCH", HOURLY_CANDIDATE_BATCH_DEFAULT, lo=20, hi=500)
 REVIEW_NEW = os.environ.get("REVIEW_NEW", "").strip().lower() in ("1", "true", "yes")
@@ -908,7 +911,11 @@ TAPE_SERIES = [
     "KXNCAABGAME", "KXNHLGAME", "KXMLBGAME",
     "KXATPMATCH", "KXWTAMATCH", "KXUFCFIGHT",
     "KXEPLGAME", "KXUCLGAME", "KXMLSGAME",
+    # Dec 2 2026: wider discovery (each verified to return named traders)
+    "KXNHLSPREAD", "KXNHLTOTAL", "KXMLBSPREAD", "KXMLBTOTAL",
+    "KXWNBAGAME", "KXLALIGAGAME", "KXBUNDESLIGAGAME",
 ]
+TAPE_PAGES_PER_SERIES = 2
 
 
 def fetch_sports_tape_names(http, people, log=print, pages_per_series=1):
@@ -1300,7 +1307,7 @@ def merge_preserved_record(new_cap, old_cap):
             new_cap["bestAt"] = old_cap.get("bestAt")
     if replaced_graded and old_cap.get("recordLine"):
         new_cap["recordLine"] = old_cap.get("recordLine")
-    for key in ("tape7d", "tape30d", "volumeUsd", "ageDays", "recordLine", "pnl", "pnlSource"):
+    for key in ("tape7d", "tape30d", "volumeUsd", "ageDays", "recordLine", "pnl", "pnlSource", "form20", "closedPnl30", "hedge"):
         if old_cap.get(key) is not None and new_cap.get(key) is None:
             new_cap[key] = old_cap.get(key)
     return new_cap
@@ -1400,6 +1407,8 @@ def capper_quality_ok(cap, now, pick=None, stats=None):
     if month is None:
         month = _quality_num(cap.get("tape30d"))
     if month is None:
+        month = _quality_num(cap.get("closedPnl30"))
+    if month is None:
         miss("missingMonth")
     elif month <= 0:
         stats["dropped"] = stats.get("dropped", 0) + 1
@@ -1445,6 +1454,11 @@ def last20_rec(cap, pick=None):
 
 def capper_form_ok(cap, pick=None, stats=None):
     """Drop a capper with fewer than 6 wins in their last-20 settled picks. Missing last-20: keep."""
+    if fsc.is_form_cold((cap or {}).get("form20")):
+        if stats is not None:
+            stats["droppedForm"] = stats.get("droppedForm", 0) + 1
+            stats.setdefault("droppedNames", set()).add(nick_key((cap or {}).get("nickname") or (pick or {}).get("name") or ""))
+        return False
     rec = last20_rec(cap, pick)
     if not rec or not rec.get("n"):
         return True
@@ -1500,8 +1514,18 @@ def capper_sport_ok(cap, pick=None, stats=None, league=None):
     return ok
 
 
+def is_hedge_book(cap):
+    """Ladder / two-sided book (Noel Dec 2): never leads or backs a pick."""
+    return bool(((cap or {}).get("hedge") or {}).get("flag"))
+
+
 def capper_shown_ok(cap, now, pick=None, stats=None, league=None):
     """Quality + last-20 form + best-sport. Used wherever a capper is shown on a pick."""
+    if is_hedge_book(cap):
+        if stats is not None:
+            stats["droppedHedge"] = stats.get("droppedHedge", 0) + 1
+            stats.setdefault("droppedNames", set()).add(nick_key((cap or {}).get("nickname") or (pick or {}).get("name") or ""))
+        return False
     if not capper_quality_ok(cap, now, pick, stats):
         return False
     if not capper_form_ok(cap, pick, stats):
@@ -1639,6 +1663,8 @@ def follow_fail_reason(cap):
     """
     if not is_trackable(cap):
         return "no public positions or posts to track"
+    if is_hedge_book(cap):
+        return "ladder / two-sided book"
     pnl = official_pnl(cap)
     if is_negative_profit(pnl):
         return "negative profit %s" % signed_k(pnl)
@@ -2202,6 +2228,19 @@ def inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=8
         if chosen.get("roi") is not None:
             extra = "%s%.0f%%" % ("+" if chosen["roi"] >= 0 else "", chosen["roi"])
         row["recordLine"] = rec_line(nick, chosen, row.get("pnl"), None, extra, row.get("bestAt"))
+    try:
+        fm = fsc.form_from_closed_holdings(closed_holdings, open_tks, now)
+        if fm:
+            if fm.get("form20"):
+                row["form20"] = fm["form20"]
+            if fm.get("closedPnl30") is not None:
+                row["closedPnl30"] = fm["closedPnl30"]
+            if not row.get("sports") and fm.get("sports"):
+                row["sports"] = fm["sports"]
+        if holdings or closed_holdings:
+            row["hedge"] = fsc.hedge_profile(holdings, closed_holdings)
+    except Exception as e:
+        log("form/hedge profile failed %s: %s" % (nick, e))
     row["followingPicks"] = follow
     row["positionsVisible"] = not positions_hidden
     row["postsVisible"] = bool(posts_visible)
@@ -3333,7 +3372,7 @@ def build(now=None, log=print):
     save_pinned_file(pinned, now)
     save_dbs(active, queue, rejected, now)
     people, board_cov = fetch_all_boards(http, log)
-    tape_new = fetch_sports_tape_names(http, people, log)
+    tape_new = fetch_sports_tape_names(http, people, log, pages_per_series=TAPE_PAGES_PER_SERIES)
     mcache, ecache = {}, {}
     cov = {
         "boards": {k: v for k, v in board_cov.items() if v},
@@ -3654,6 +3693,52 @@ def significant_state(data):
     return (tuple(sorted(rows)), fol, followed, rec)
 
 
+def _row_record(cap):
+    best = (0, 0, 0.0)
+    for key in ("gradedAll", "graded"):
+        g = (cap or {}).get(key) or {}
+        w, l = int(g.get("w") or 0), int(g.get("l") or 0)
+        if w + l >= best[0] + best[1]:
+            best = (w, l, g.get("profit"))
+    return best
+
+
+def is_elite_row(cap):
+    """Same elite rule as the page (split_policy.is_elite), minus hot/ladder which only ever remove."""
+    w, l, profit = _row_record(cap)
+    pnl = (cap or {}).get("pnl")
+    try:
+        return split_policy.is_elite(w, l, pnl, profit)
+    except Exception:
+        return False
+
+
+def light_follow_names(names, prev_caps, active, prev=None):
+    """Elite followed cappers plus any followed book with an open pick in the last payload.
+
+    The page only shows a pick when an elite capper backs it, so a non-elite book
+    with no open pick cannot change what is shown. Full scans refresh everyone.
+    """
+    by_active = {nick_key(r.get("nickname")): r for r in (active.get("cappers") or [])}
+    open_names = set()
+    for fp in ((prev or {}).get("following") or {}).get("picks") or []:
+        open_names.add(nick_key(fp.get("nickname")).lower())
+    for g in (prev or {}).get("games") or []:
+        for pk in g.get("picks") or []:
+            for b in pk.get("backers") or []:
+                open_names.add(nick_key(b.get("name")).lower())
+    out = []
+    for n in names:
+        k = nick_key(n)
+        row = prev_caps.get(k) or by_active.get(k) or {}
+        if (n.lower() in open_names or is_elite_row(row)
+                or (row.get("pickCount") or 0) > 0 or (row.get("followCount") or 0) > 0
+                or not row):
+            if not is_hedge_book(row):
+                out.append(n)
+    return out
+
+
 def build_follow_check(now=None, log=print):
     """Refresh only followed (pinned) cappers' public books. No board crawl, queue, or new names."""
     now = int(now or time.time())
@@ -3694,8 +3779,13 @@ def build_follow_check(now=None, log=print):
     live_cappers = []
     pinned_hidden = set()
     names = pinned_names(pinned)
-    log("follow-check: refreshing %d pinned cappers (all books, $%d+ singles / $%d+ combo stakes, %d workers)" % (len(names), MIN_BET_SINGLE, MIN_BET_COMBO, FOLLOW_WORKERS))
     prev_caps = {nick_key(c.get("nickname")): c for c in (prev.get("cappers") or [])}
+    if FOLLOW_LIGHT:
+        all_n = len(names)
+        names = light_follow_names(names, prev_caps, active, prev)
+        log("follow-check LIGHT: %d of %d pinned (elite cappers + books with open picks)" % (len(names), all_n))
+        cov["lightNames"] = len(names)
+    log("follow-check: refreshing %d pinned cappers (all books, $%d+ singles / $%d+ combo stakes, %d workers)" % (len(names), MIN_BET_SINGLE, MIN_BET_COMBO, FOLLOW_WORKERS))
 
     def _inspect_one(nick):
         local_http = lib.Http()
@@ -3733,7 +3823,7 @@ def build_follow_check(now=None, log=print):
                 "rejectNote": "%s: %s" % (reason, detail), "picks": [], "followingPicks": [],
             }
             old = prev_caps.get(nick_key(nick)) or {}
-            for k in ("profileUrl", "ranks", "profitRanks", "onProfitBoard", "pnl", "weeklyPnl", "monthlyPnl", "yearlyPnl", "tape7d", "tape30d", "volumeUsd", "graded", "gradedAll", "sports", "bestAt", "recordLine", "ageDays"):
+            for k in ("profileUrl", "ranks", "profitRanks", "onProfitBoard", "pnl", "weeklyPnl", "monthlyPnl", "yearlyPnl", "tape7d", "tape30d", "volumeUsd", "graded", "gradedAll", "sports", "bestAt", "recordLine", "ageDays", "form20", "closedPnl30", "hedge"):
                 if old.get(k) is not None and not kept.get(k):
                     kept[k] = old[k]
             live_cappers.append(kept)
@@ -3769,6 +3859,9 @@ def build_follow_check(now=None, log=print):
                     row["sports"] = cap.get("sports")
                 if cap.get("bestAt") is not None:
                     row["bestAt"] = cap.get("bestAt")
+                for fld in ("form20", "closedPnl30", "hedge"):
+                    if cap.get(fld) is not None:
+                        row[fld] = cap.get(fld)
                 if cap.get("pnl") is not None:
                     row["pnl"] = cap.get("pnl")
                 for fld in ("positionsVisible", "postsVisible", "pickSource", "openPositions", "recordLine", "pnlSource"):

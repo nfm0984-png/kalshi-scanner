@@ -1,8 +1,10 @@
 name: Kalshi scanner
-# Full scans at :00 and :30 UTC (same minutes in PT while the offset is whole hours).
-# Backup crons at :10 and :40 recover when GitHub starts the :00/:30 job late or drops it.
-# A backup exits immediately if a full scan published in the last 25 minutes, so it
-# cannot pile onto a scan that already ran. Follow-checks live in follow-check.yml
+# Full scans every ~30 minutes. GitHub drops many scheduled fires, so (Dec 2 2026):
+#  * crons fire every 5-10 minutes (:00/:30 primary, :10/:40, :20/:50, :05/:35 backups);
+#  * every scheduled fire exits at once if a full scan published in the last 25 minutes
+#    or another scan run is still in progress, so crons never pile onto a scan;
+#  * each successful scan chains the next one ("chain" dispatch) at start + 30 minutes,
+#    so the cadence no longer depends on cron delivery at all (not in quiet hours). Follow-checks live in follow-check.yml
 # (own concurrency group) and do not evict a queued full scan.
 # Scheduled runs no-op from midnight–6 AM America/Los_Angeles (DST-safe).
 # workflow_dispatch: leave mode blank (or "scan") for a full scan; "follow-check" for a light run.
@@ -12,12 +14,19 @@ on:
   schedule:
     - cron: "0,30 * * * *"
     - cron: "10,40 * * * *"
+    - cron: "20,50 * * * *"
+    - cron: "5,35 * * * *"
   workflow_dispatch:
     inputs:
+      chain:
+        description: "Chain the next full scan 30 minutes after this one starts (set by the scan itself)"
+        required: false
+        default: false
+        type: boolean
       new_names:
         description: "How many new names to inspect (full scans only; 0 = review the queue only)"
         required: false
-        default: "100"
+        default: "160"
         type: string
       review_new:
         description: "Also inspect the newly queued names in this same full scan"
@@ -79,21 +88,39 @@ jobs:
           ref: main
           fetch-depth: 1
 
+      - name: Note scan start
+        run: echo "SCAN_START=$(date +%s)" >> "$GITHUB_ENV"
+
       # Backup cron only: if a full scan already published in the last 25 minutes,
       # exit without scanning. Primary :00/:30 runs always proceed (outside quiet hours).
       # Manual dispatch always proceeds. public_slate.ts is the last full-scan time
       # (follow-checks do not update that file).
       - name: Skip backup if a full scan just published
         id: recent
-        if: github.event_name == 'schedule' && steps.quiet.outputs.skip != '1' && github.event.schedule == '10,40 * * * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        if: (github.event_name == 'schedule' && steps.quiet.outputs.skip != '1') || (github.event_name == 'workflow_dispatch' && github.event.inputs.chain == 'true')
         run: |
           set -euo pipefail
           git pull --rebase origin main || true
+          # Another scan run still going? Wait briefly (a chained scan starts just as its
+          # parent ends), then skip if one is still running. Never two scans at once.
+          OTHERS=0
+          for i in 1 2 3 4 5 6; do
+            OTHERS=$(gh run list -R "$GITHUB_REPOSITORY" --workflow scanner.yml --status in_progress --json databaseId --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID)] | length" 2>/dev/null || echo 0)
+            [ "${OTHERS:-0}" = "0" ] && break
+            [ "$i" = "6" ] && break
+            sleep 15
+          done
+          export OTHER_SCANS="${OTHERS:-0}"
           python3 - <<'PY'
           import json, os, time
           from pathlib import Path
           p = Path("public_slate.json")
-          skip = "0"
+          skip = "1" if os.environ.get("OTHER_SCANS", "0") not in ("", "0") else "0"
+          chain = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+          if skip == "1":
+              print("Exiting: another scanner run is in progress.")
           age = None
           ts = None
           updated = ""
@@ -104,11 +131,11 @@ jobs:
                   updated = str(d.get("updatedAt") or "")
                   if ts:
                       age = time.time() - ts
-                      if 0 <= age < 25 * 60:
+                      if 0 <= age < 25 * 60 and not chain:
                           skip = "1"
               except Exception as e:
                   print("could not read public_slate.json:", e)
-          if skip == "1":
+          if skip == "1" and age is not None and age < 25 * 60 and not chain:
               print("Backup cron exiting: a full scan published %.1f minutes ago (%s)." % (age / 60.0, updated or ts))
           else:
               print("Backup cron will scan (last full scan age_min=%s, updatedAt=%s)." % (None if age is None else round(age / 60.0, 1), updated))
@@ -124,9 +151,9 @@ jobs:
       - name: Scan or followed-check
         if: github.event_name != 'push' && (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1') && steps.recent.outputs.skip != '1'
         env:
-          NEW_NAMES: ${{ github.event.inputs.new_names || '100' }}
-          NEW_PER_SCAN: ${{ github.event.inputs.new_names || '100' }}
-          HOURLY_CANDIDATE_BATCH: "300"
+          NEW_NAMES: ${{ github.event.inputs.new_names || '160' }}
+          NEW_PER_SCAN: ${{ github.event.inputs.new_names || '160' }}
+          HOURLY_CANDIDATE_BATCH: "400"
           REVIEW_NEW: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.mode != 'follow-check' && github.event.inputs.review_new) && '1' || '' }}
           KALSHI_SCAN_MODE: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'follow-check') && 'follow' || (github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *') && 'follow' || 'scan' }}
         run: |
@@ -225,3 +252,35 @@ jobs:
           done
           echo "deploy dispatch failed after retries" >&2
           exit 1
+
+      # Keep the cadence without depending on GitHub's cron: start the next full scan
+      # 30 minutes after this one started (immediately if this one ran longer).
+      # Scheduled and chained full scans only; manual one-offs do not start a chain.
+      # Skipped in quiet hours (midnight-6 AM PT); the crons restart it at 6 AM.
+      - name: Chain the next full scan
+        if: success() && steps.recent.outputs.skip != '1' && steps.quiet.outputs.skip != '1' && ((github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch' && github.event.inputs.chain == 'true')) && (github.event.inputs.mode || 'scan') == 'scan'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          NOW=$(date +%s)
+          TARGET=$(( ${SCAN_START:-$NOW} + 1800 ))
+          WAIT=$(( TARGET - NOW ))
+          if [ "$WAIT" -lt 0 ]; then WAIT=0; fi
+          if [ "$WAIT" -gt 1500 ]; then WAIT=1500; fi
+          HOUR=$(TZ=America/Los_Angeles date -d "@$(( NOW + WAIT ))" +%H)
+          if [ $((10#$HOUR)) -lt 6 ]; then
+            echo "Next scan would land in quiet hours (PT hour $HOUR); the crons restart at 6 AM."
+            exit 0
+          fi
+          echo "Chaining the next full scan in ${WAIT}s"
+          sleep "$WAIT"
+          i=0
+          while [ $i -lt 4 ]; do
+            i=$((i + 1))
+            if gh workflow run scanner.yml --ref main -R "$GITHUB_REPOSITORY" -f chain=true; then
+              exit 0
+            fi
+            sleep $((i * 8))
+          done
+          echo "chain dispatch failed (the crons still back it up)"

@@ -1,6 +1,8 @@
 #!/bin/bash
-# Run followed-checks of every Best Capper about every 5 minutes for the
-# length of the job (FOLLOW_LOOP_SECS). Runs alongside the hourly full scan.
+# Dec 2 2026: LIGHT follow passes (elite Best Cappers + any followed book with an
+# open pick) every FOLLOW_INTERVAL seconds (default 600 = 10 minutes) for the
+# length of the job (FOLLOW_LOOP_SECS). Full scans refresh every Best Capper.
+# Runs alongside the ~30 minute full scan.
 # Each pass that pushes data dispatches deploy.yml so the site updates now,
 # not only when the loop ends. If a full scan pushed during a pass, the scan
 # wins and this pass is redone from the scan's data on the next cycle.
@@ -9,6 +11,8 @@ set -euo pipefail
 # The workflow runs a copy from $RUNNER_TEMP (each pass resets the checkout to
 # the latest main, which may rewrite this file), so FOLLOW_ROOT points at the repo.
 ROOT="${FOLLOW_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}"
+export FOLLOW_LIGHT="${FOLLOW_LIGHT:-1}"
+INTERVAL="${FOLLOW_INTERVAL:-600}"
 cd "$ROOT"
 
 git config user.name "kalshi-scanner"
@@ -77,6 +81,10 @@ run_once() {
   i=0
   while [ $i -lt 3 ]; do
     i=$((i + 1))
+    # The scan leaves tracked scratch files modified (scanner/.follow_changed,
+    # public_slate.json). They are never committed from a follow pass, but they made
+    # every `git pull --rebase` fail ("You have unstaged changes"). Restore them first.
+    git checkout -q -- . 2>/dev/null || true
     if git pull --rebase origin main && git push; then
       CHANGED=1
       echo "pushed followed check $(git rev-parse --short HEAD)"
@@ -113,7 +121,7 @@ while true; do
   if [ "$NOW" -ge "$END_EPOCH" ]; then
     break
   fi
-  SLEEP=$((START + 300 - NOW))
+  SLEEP=$((START + INTERVAL - NOW))
   if [ "$SLEEP" -lt 5 ]; then
     SLEEP=5
   fi
