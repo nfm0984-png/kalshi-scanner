@@ -1,6 +1,29 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:33 AM PT",
   "scans": [
+    {
+      "ts": 1796240008,
+      "at": "Wed Dec 2 \u00b7 11:33 AM PT",
+      "names": 599,
+      "newFollows": [
+        "loodiedada",
+        "jwubets",
+        "compatible.tiger5576"
+      ],
+      "followed": 202,
+      "target": 300,
+      "openPicks": 8,
+      "ids": [
+        "KXLALIGAGAME-26DEC02RSORMA-RMA|No",
+        "KXEPLGAME-26DEC02MCILEE-MCI|Yes",
+        "KXITFMATCH-26DEC02CARHOR-CAR|Yes",
+        "KXEPLGAME-26DEC02BREARS-ARS|No",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796238190,
       "at": "Wed Dec 2 \u00b7 11:03 AM PT",
@@ -992,33 +1015,6 @@
         "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
         "KXNFLGAME-26NOV29BALHOU-BAL|Yes",
         "KXNFLSPREAD-26NOV29NOCIN-CIN11|No",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26JCHISHOLM13-TOR|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795981813,
-      "at": "Sun Nov 29 \u00b7 11:50 AM PT",
-      "names": 436,
-      "newFollows": [
-        "sleep.rim",
-        "clintmyers",
-        "Totalopath",
-        "generichuman19"
-      ],
-      "followed": 141,
-      "target": 200,
-      "openPicks": 10,
-      "ids": [
-        "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5|Yes",
-        "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
-        "KXNFLSPREAD-26NOV29NOCIN-CIN11|No",
-        "KXELITESERIENGAME-26NOV29VIKVIF-VIK|Yes",
         "KXCOACHOUTMLB-26DEC01-TVIT|No",
         "KXCOACHOUTMLB-26DEC01-MQUA|No",
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",

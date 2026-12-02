@@ -4141,7 +4141,20 @@
       "game": "Carballo vs Hornung",
       "label": "Mateo Carballo",
       "league": "Tennis"
+    },
+    "compatible.tiger5576|KXEPLGAME-26DEC02MCILEE-MCI|Yes": {
+      "capper": "compatible.tiger5576",
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "side": "Yes",
+      "price": 0.65,
+      "startTs": 1796250600,
+      "firstTs": 1796240008,
+      "combo": false,
+      "status": "open",
+      "game": "Manchester City vs Leeds United",
+      "label": "Manchester City",
+      "league": "Soccer"
     }
   },
-  "updatedTs": 1796240371
+  "updatedTs": 1796240008
 }
