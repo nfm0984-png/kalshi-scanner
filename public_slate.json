@@ -1,17 +1,8 @@
 {
   "source": "kalshi",
-  "ts": 1796244684,
-  "updatedAt": "Wed Dec 2 \u00b7 12:51 PM PT",
+  "ts": 1796246567,
+  "updatedAt": "Wed Dec 2 \u00b7 1:22 PM PT",
   "picks": [
-    {
-      "ticker": "KXNCAAWBGAME-26DEC02UCDPAC-UCD",
-      "yesNo": "Yes",
-      "side": "UC Davis",
-      "game": "UC Davis vs Pacific",
-      "startTs": 1796238000,
-      "bt": "Moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
       "yesNo": "No",
@@ -36,6 +27,24 @@
       "side": "Arsenal",
       "game": "Brentford vs Arsenal",
       "startTs": 1796253300,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
+      "yesNo": "No",
+      "side": "Newcastle",
+      "game": "Newcastle vs Manchester United",
+      "startTs": 1796253300,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "yesNo": "No",
+      "side": "Barcelona",
+      "game": "Barcelona vs Atletico",
+      "startTs": 1796254200,
       "bt": "Moneyline",
       "n": 1
     },

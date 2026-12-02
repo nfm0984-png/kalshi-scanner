@@ -4167,7 +4167,33 @@
       "game": "Chelsea vs Crystal Palace",
       "label": "Chelsea",
       "league": "Soccer"
+    },
+    "luckyjackmac|KXEPLGAME-26DEC02NEWMUN-NEW|No": {
+      "capper": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
+      "side": "No",
+      "price": 0.39,
+      "startTs": 1796253300,
+      "firstTs": 1796245465,
+      "combo": false,
+      "status": "open",
+      "game": "Newcastle vs Manchester United",
+      "label": "Newcastle",
+      "league": "Soccer"
+    },
+    "luckyjackmac|KXLALIGAGAME-26DEC02BARATM-BAR|No": {
+      "capper": "luckyjackmac",
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "side": "No",
+      "price": 0.19,
+      "startTs": 1796254200,
+      "firstTs": 1796245465,
+      "combo": false,
+      "status": "open",
+      "game": "Barcelona vs Atletico",
+      "label": "Barcelona",
+      "league": "Soccer"
     }
   },
-  "updatedTs": 1796243646
+  "updatedTs": 1796245465
 }
