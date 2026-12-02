@@ -114,7 +114,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "yunktrader",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "iluminado": {
@@ -141,7 +141,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "AllHunnsNo20sR10s",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "714smith": {
@@ -480,7 +480,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Rev.Z",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "contango": {
@@ -572,7 +572,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "FRANKCASH",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "djcheecake": {
@@ -1039,7 +1039,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "jspana99",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "sej4974": {
@@ -1413,12 +1413,12 @@
       "boost": false
     },
     "collective.goat1258": {
-      "n": 162,
-      "w": 85,
-      "l": 77,
-      "pnl": 1558.49,
+      "n": 168,
+      "w": 87,
+      "l": 81,
+      "pnl": 1704.03,
       "name": "collective.goat1258",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": true
     },
     "phillnmyself229": {
@@ -1427,7 +1427,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "phillnmyself229",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "trojanhorsey": {
@@ -1738,12 +1738,12 @@
       "boost": false
     },
     "dddbbb": {
-      "n": 69,
-      "w": 25,
+      "n": 68,
+      "w": 24,
       "l": 44,
-      "pnl": -6163.69,
+      "pnl": -6187.79,
       "name": "dddbbb",
-      "ts": 1796166937,
+      "ts": 1796234554,
       "boost": false
     },
     "chosen.bovid": {
@@ -2380,7 +2380,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "PG.Mallard",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "007477": {
@@ -2389,7 +2389,7 @@
       "l": 13,
       "pnl": -1.06,
       "name": "007477",
-      "ts": 1796160574,
+      "ts": 1796234554,
       "boost": false
     },
     "jt9999": {
@@ -2672,9 +2672,27 @@
       "name": "UsedAlpaca",
       "ts": 1796232738,
       "boost": false
+    },
+    "overwhelming.wren6662": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "overwhelming.wren6662",
+      "ts": 1796234554,
+      "boost": false
+    },
+    "soft.nightingale4656": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "soft.nightingale4656",
+      "ts": 1796234554,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796232738,
+  "updatedTs": 1796234554,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

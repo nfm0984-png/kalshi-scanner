@@ -1,6 +1,25 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 9:32 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 10:02 AM PT",
   "scans": [
+    {
+      "ts": 1796234554,
+      "at": "Wed Dec 2 \u00b7 10:02 AM PT",
+      "names": 594,
+      "newFollows": [
+        "overwhelming.wren6662",
+        "soft.nightingale4656"
+      ],
+      "followed": 198,
+      "target": 300,
+      "openPicks": 5,
+      "ids": [
+        "KXEPLGAME-26DEC02BREARS-ARS|No",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796232738,
       "at": "Wed Dec 2 \u00b7 9:32 AM PT",
@@ -1010,26 +1029,6 @@
         "KXT20MATCH-26NOV290930GULDES-DES|Yes",
         "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
         "KXSUPERLIGGAME-26NOV29FENERZ-FEN|Yes",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795970545,
-      "at": "Sun Nov 29 \u00b7 8:42 AM PT",
-      "names": 433,
-      "newFollows": [
-        "notTopGyet",
-        "brettlin"
-      ],
-      "followed": 135,
-      "target": 200,
-      "openPicks": 5,
-      "ids": [
         "KXCOACHOUTMLB-26DEC01-TVIT|No",
         "KXCOACHOUTMLB-26DEC01-MQUA|No",
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
