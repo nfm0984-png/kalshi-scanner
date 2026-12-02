@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 2:05 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 2:35 PM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -24486,6 +24486,20 @@
       "date": "2026-12-02",
       "ts": 1796249102,
       "detail": "many fills in minutes, lots of 99\u00a2 size; open=81 trades=6684"
+    },
+    {
+      "nickname": "blank.bluejay6793",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796250920,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "free.owl7972",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796250920,
+      "detail": "hidden"
     }
   ]
 }

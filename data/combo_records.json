@@ -1517,7 +1517,7 @@
       "l": 1,
       "pnl": -0.09,
       "name": "Totalopath",
-      "ts": 1796202183,
+      "ts": 1796250920,
       "boost": false
     },
     "generichuman19": {
@@ -1553,7 +1553,7 @@
       "l": 7,
       "pnl": 841.85,
       "name": "omitch",
-      "ts": 1796202183,
+      "ts": 1796250920,
       "boost": false
     },
     "many.bobcat3299": {
@@ -1562,7 +1562,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "many.bobcat3299",
-      "ts": 1796202183,
+      "ts": 1796250920,
       "boost": false
     },
     "bigdave7": {
@@ -1571,7 +1571,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bigdave7",
-      "ts": 1796202183,
+      "ts": 1796250920,
       "boost": false
     },
     "charlyg35": {
@@ -2880,9 +2880,45 @@
       "name": "LTMN35",
       "ts": 1796249102,
       "boost": false
+    },
+    "blank.cry": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "pnl": 1283.39,
+      "name": "blank.cry",
+      "ts": 1796250920,
+      "boost": false
+    },
+    "sachit21": {
+      "n": 12,
+      "w": 4,
+      "l": 8,
+      "pnl": -14.61,
+      "name": "sachit21",
+      "ts": 1796250920,
+      "boost": false
+    },
+    "shiny.wave5836": {
+      "n": 19,
+      "w": 10,
+      "l": 9,
+      "pnl": 137.4,
+      "name": "shiny.wave5836",
+      "ts": 1796250920,
+      "boost": false
+    },
+    "plot.fish": {
+      "n": 4,
+      "w": 3,
+      "l": 1,
+      "pnl": 24.7,
+      "name": "plot.fish",
+      "ts": 1796250920,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796249102,
+  "updatedTs": 1796250920,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

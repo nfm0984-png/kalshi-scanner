@@ -1,26 +1,8 @@
 {
   "source": "kalshi",
-  "ts": 1796250336,
-  "updatedAt": "Wed Dec 2 \u00b7 2:25 PM PT",
+  "ts": 1796252137,
+  "updatedAt": "Wed Dec 2 \u00b7 2:55 PM PT",
   "picks": [
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV",
-      "yesNo": "Yes",
-      "side": "yes Arsenal,yes Newcastle,yes Barcelona \u00b7 3-leg combo",
-      "game": "Brentford vs Arsenal",
-      "startTs": 1796253300,
-      "bt": "Combo",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
-      "yesNo": "No",
-      "side": "Barcelona",
-      "game": "Barcelona vs Atletico",
-      "startTs": 1796254200,
-      "bt": "Moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
       "yesNo": "Yes",
@@ -28,6 +10,24 @@
       "game": "Minnesota vs Michigan St.",
       "startTs": 1796254200,
       "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXITFWMATCH-26DEC02ELJBOH-BOH",
+      "yesNo": "Yes",
+      "side": "Carolina Bohrer Martins",
+      "game": "El Jardi vs Bohrer Martins",
+      "startTs": 1796256487,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26DEC02PITSTL-5",
+      "yesNo": "Yes",
+      "side": "Over 4.5 goals scored",
+      "game": "Pittsburgh vs St. Louis: Total Goals",
+      "startTs": 1796259600,
+      "bt": "Totals",
       "n": 1
     },
     {

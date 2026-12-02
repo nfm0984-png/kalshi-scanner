@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 2:05 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 2:35 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10919,9 +10919,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 1:04 PM PT",
       "recordedTs": 1796245465,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 2:35 PM PT"
     },
     {
       "id": "Crizzim|KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV|Yes",
@@ -10985,6 +10985,48 @@
       "status": "win",
       "result": "yes",
       "settledAt": "Wed Dec 2 \u00b7 2:05 PM PT"
+    },
+    {
+      "id": "Muffat00|KXITFWMATCH-26DEC02ELJBOH-BOH|Yes",
+      "nickname": "Muffat00",
+      "ticker": "KXITFWMATCH-26DEC02ELJBOH-BOH",
+      "eventTicker": "KXITFWMATCH-26DEC02ELJBOH",
+      "game": "El Jardi vs Bohrer Martins",
+      "backing": "Carolina Bohrer Martins",
+      "yesNo": "Yes",
+      "entry": 0.82,
+      "price": 0.86,
+      "cost": 3644.9,
+      "contracts": 4445.0,
+      "startTs": 1796256487,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 2:35 PM PT",
+      "recordedTs": 1796250920,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "blank.cry|KXNHLTOTAL-26DEC02PITSTL-5|Yes",
+      "nickname": "blank.cry",
+      "ticker": "KXNHLTOTAL-26DEC02PITSTL-5",
+      "eventTicker": "KXNHLTOTAL-26DEC02PITSTL",
+      "game": "Pittsburgh vs St. Louis: Total Goals",
+      "backing": "Over 4.5 goals scored",
+      "yesNo": "Yes",
+      "entry": 0.8298,
+      "price": 0.83,
+      "cost": 4940.37,
+      "contracts": 5954.0,
+      "startTs": 1796259600,
+      "league": "NHL",
+      "bt": "Totals",
+      "recordedAt": "Wed Dec 2 \u00b7 2:35 PM PT",
+      "recordedTs": 1796250920,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."

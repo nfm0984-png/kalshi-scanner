@@ -4233,7 +4233,33 @@
       "game": "Minnesota vs Michigan St.",
       "label": "no Michigan St. wins by over 8.5 points,yes USC wins by over 14.5 points,yes Over 160.5 points",
       "league": "NCAAB"
+    },
+    "Muffat00|KXITFWMATCH-26DEC02ELJBOH-BOH|Yes": {
+      "capper": "Muffat00",
+      "ticker": "KXITFWMATCH-26DEC02ELJBOH-BOH",
+      "side": "Yes",
+      "price": 0.86,
+      "startTs": 1796256487,
+      "firstTs": 1796250920,
+      "combo": false,
+      "status": "open",
+      "game": "El Jardi vs Bohrer Martins",
+      "label": "Carolina Bohrer Martins",
+      "league": "Tennis"
+    },
+    "blank.cry|KXNHLTOTAL-26DEC02PITSTL-5|Yes": {
+      "capper": "blank.cry",
+      "ticker": "KXNHLTOTAL-26DEC02PITSTL-5",
+      "side": "Yes",
+      "price": 0.83,
+      "startTs": 1796259600,
+      "firstTs": 1796250920,
+      "combo": false,
+      "status": "open",
+      "game": "Pittsburgh vs St. Louis: Total Goals",
+      "label": "Over 4.5 goals scored",
+      "league": "NHL"
     }
   },
-  "updatedTs": 1796249102
+  "updatedTs": 1796250920
 }
