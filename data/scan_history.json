@@ -1,6 +1,28 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 11:33 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 12:03 PM PT",
   "scans": [
+    {
+      "ts": 1796241825,
+      "at": "Wed Dec 2 \u00b7 12:03 PM PT",
+      "names": 602,
+      "newFollows": [
+        "serious.jackrabbit0276",
+        "bad.sweat",
+        "ThomasS00"
+      ],
+      "followed": 205,
+      "target": 300,
+      "openPicks": 7,
+      "ids": [
+        "KXEPLGAME-26DEC02CFCCRY-CFC|No",
+        "KXEPLGAME-26DEC02MCILEE-MCI|Yes",
+        "KXEPLGAME-26DEC02BREARS-ARS|No",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796240008,
       "at": "Wed Dec 2 \u00b7 11:33 AM PT",
@@ -992,34 +1014,6 @@
         "KXCOACHOUTMLB-26DEC01-MQUA|No",
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
         "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795985173,
-      "at": "Sun Nov 29 \u00b7 12:46 PM PT",
-      "names": 440,
-      "newFollows": [
-        "unfair.mackerel0621",
-        "Snowyweeb",
-        "omitch",
-        "many.bobcat3299",
-        "bigdave7"
-      ],
-      "followed": 145,
-      "target": 200,
-      "openPicks": 10,
-      "ids": [
-        "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5|Yes",
-        "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
-        "KXNFLGAME-26NOV29BALHOU-BAL|Yes",
-        "KXNFLSPREAD-26NOV29NOCIN-CIN11|No",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26JCHISHOLM13-TOR|Yes",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]

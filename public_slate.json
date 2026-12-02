@@ -1,14 +1,14 @@
 {
   "source": "kalshi",
-  "ts": 1796241030,
-  "updatedAt": "Wed Dec 2 \u00b7 11:50 AM PT",
+  "ts": 1796242945,
+  "updatedAt": "Wed Dec 2 \u00b7 12:22 PM PT",
   "picks": [
     {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
       "yesNo": "No",
-      "side": "Real Madrid",
-      "game": "Real Sociedad vs Real Madrid",
-      "startTs": 1796245200,
+      "side": "Chelsea",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796250600,
       "bt": "Moneyline",
       "n": 1
     },
@@ -17,15 +17,6 @@
       "yesNo": "Yes",
       "side": "Manchester City",
       "game": "Manchester City vs Leeds United",
-      "startTs": 1796250600,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXITFMATCH-26DEC02CARHOR-CAR",
-      "yesNo": "Yes",
-      "side": "Mateo Carballo",
-      "game": "Carballo vs Hornung",
       "startTs": 1796250600,
       "bt": "Moneyline",
       "n": 1
