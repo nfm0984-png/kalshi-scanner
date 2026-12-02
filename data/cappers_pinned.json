@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Wed Dec 2 \u00b7 10:26 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 10:32 AM PT",
   "target": 300,
   "note": "Best Cappers is a rotating top 300 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -367,12 +367,6 @@
       "addedAt": "2026-11-23"
     },
     {
-      "nickname": "grooy",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-25"
-    },
-    {
       "nickname": "direct.cottontail0920",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -403,10 +397,10 @@
       "addedAt": "2026-12-02"
     },
     {
-      "nickname": "chosen.bovid",
+      "nickname": "grooy",
       "tag": "Best Cappers",
       "source": "auto-winning",
-      "addedAt": "2026-11-30"
+      "addedAt": "2026-11-25"
     },
     {
       "nickname": "lockinatorr",
@@ -437,6 +431,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-12-01"
+    },
+    {
+      "nickname": "chosen.bovid",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "luckyjackmac",
@@ -733,6 +733,12 @@
       "addedAt": "2026-11-22"
     },
     {
+      "nickname": "kafrench",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
+    },
+    {
       "nickname": "Isaac.J",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -751,22 +757,16 @@
       "addedAt": "2026-11-29"
     },
     {
-      "nickname": "emji.emji",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-12-01"
-    },
-    {
-      "nickname": "kafrench",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-12-02"
-    },
-    {
       "nickname": "empiremaker70",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-25"
+    },
+    {
+      "nickname": "emji.emji",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-01"
     },
     {
       "nickname": "Gokuuu1",
@@ -1308,18 +1308,18 @@
     "MaxriskCPA",
     "sign.fact",
     "gap.sauce",
-    "grooy",
     "direct.cottontail0920",
     "maybetuesday",
     "cheery.panda7511",
     "YoungGriff",
     "Daniel3089",
-    "chosen.bovid",
+    "grooy",
     "lockinatorr",
     "puglifemrbutters",
     "successful.koi2475",
     "tcsp.dad",
     "marciococ",
+    "chosen.bovid",
     "luckyjackmac",
     "child.cop",
     "DTWD",
@@ -1350,10 +1350,10 @@
     "l3g1a",
     "maximus2162",
     "oromag",
+    "Muffat00",
     "sack.sportDuuva1",
     "sleep.rim",
     "frankydrose",
-    "Muffat00",
     "DougieDiggs",
     "Snoz3berries",
     "tru3f0rmr",
@@ -1369,12 +1369,12 @@
     "firm.tip",
     "ustrader",
     "coolness77",
+    "kafrench",
     "Isaac.J",
     "nskubic24",
     "clintmyers",
-    "emji.emji",
-    "kafrench",
     "empiremaker70",
+    "emji.emji",
     "Gokuuu1",
     "Bobbyoracle",
     "mctbones",

@@ -1,8 +1,17 @@
 {
   "source": "kalshi",
-  "ts": 1796235654,
-  "updatedAt": "Wed Dec 2 \u00b7 10:20 AM PT",
+  "ts": 1796237461,
+  "updatedAt": "Wed Dec 2 \u00b7 10:51 AM PT",
   "picks": [
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
+      "yesNo": "Yes",
+      "side": "Gonzalo Villanueva",
+      "game": "Villanueva vs Janvier",
+      "startTs": 1796238600,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
       "yesNo": "No",

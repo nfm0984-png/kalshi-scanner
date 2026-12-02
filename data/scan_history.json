@@ -1,6 +1,23 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 10:02 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 10:32 AM PT",
   "scans": [
+    {
+      "ts": 1796236372,
+      "at": "Wed Dec 2 \u00b7 10:32 AM PT",
+      "names": 598,
+      "newFollows": [],
+      "followed": 198,
+      "target": 300,
+      "openPicks": 6,
+      "ids": [
+        "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL|Yes",
+        "KXEPLGAME-26DEC02BREARS-ARS|No",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796234554,
       "at": "Wed Dec 2 \u00b7 10:02 AM PT",
@@ -1008,32 +1025,6 @@
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
         "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795974075,
-      "at": "Sun Nov 29 \u00b7 9:41 AM PT",
-      "names": 433,
-      "newFollows": [
-        "jimj",
-        "glowing.fern7609",
-        "c00rsc0nsumer",
-        "milouhlenkott"
-      ],
-      "followed": 138,
-      "target": 200,
-      "openPicks": 9,
-      "ids": [
-        "KXT20MATCH-26NOV290930GULDES-GUL|Yes",
-        "KXT20MATCH-26NOV290930GULDES-DES|Yes",
-        "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
-        "KXSUPERLIGGAME-26NOV29FENERZ-FEN|Yes",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]
     }
