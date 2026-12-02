@@ -4260,7 +4260,20 @@
       "game": "Pittsburgh vs St. Louis: Total Goals",
       "label": "Over 4.5 goals scored",
       "league": "NHL"
+    },
+    "PrettyFlacko42|KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7|Yes": {
+      "capper": "PrettyFlacko42",
+      "ticker": "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7",
+      "side": "Yes",
+      "price": 0.452,
+      "startTs": 1796256000,
+      "firstTs": 1796255084,
+      "combo": true,
+      "status": "open",
+      "game": "Memphis vs Detroit",
+      "label": "yes Daniss Jenkins: 20+,no Kel'el Ware: 30+,no Precious Achiuwa: 20+",
+      "league": "NBA"
     }
   },
-  "updatedTs": 1796254484
+  "updatedTs": 1796255084
 }
