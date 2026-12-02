@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 12:03 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 12:34 PM PT",
   "scans": [
+    {
+      "ts": 1796243646,
+      "at": "Wed Dec 2 \u00b7 12:34 PM PT",
+      "names": 605,
+      "newFollows": [
+        "drunk.screen",
+        "GizzleThaG",
+        "panicky.tortoise4349",
+        "howtobip"
+      ],
+      "followed": 209,
+      "target": 300,
+      "openPicks": 8,
+      "ids": [
+        "KXNCAAWBGAME-26DEC02UCDPAC-UCD|Yes",
+        "KXEPLGAME-26DEC02CFCCRY-CFC|No",
+        "KXEPLGAME-26DEC02MCILEE-MCI|Yes",
+        "KXEPLGAME-26DEC02BREARS-ARS|No",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796241825,
       "at": "Wed Dec 2 \u00b7 12:03 PM PT",
@@ -990,26 +1014,6 @@
         "KXNHLGAME-26NOV29VANBOS-BOS|Yes",
         "KXNBAGAME-26NOV29DENTOR-DEN|Yes",
         "KXCHLLDPGAME-26NOV29UCHUA-UC|Yes",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795988555,
-      "at": "Sun Nov 29 \u00b7 1:42 PM PT",
-      "names": 445,
-      "newFollows": [
-        "CharlyG35"
-      ],
-      "followed": 145,
-      "target": 200,
-      "openPicks": 6,
-      "ids": [
-        "KXNHLGAME-26NOV29VANBOS-BOS|Yes",
         "KXCOACHOUTMLB-26DEC01-TVIT|No",
         "KXCOACHOUTMLB-26DEC01-MQUA|No",
         "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",

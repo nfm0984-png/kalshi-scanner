@@ -195,7 +195,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "king.45",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "davmjxn": {
@@ -213,7 +213,7 @@
       "l": 16,
       "pnl": 3140.24,
       "name": "fen.dachi",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "iknowballmorethanu": {
@@ -415,7 +415,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Watsons.burnerr",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "milesdavis": {
@@ -847,7 +847,7 @@
       "l": 0,
       "pnl": 19.2,
       "name": "dant",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "powerful.terrier4093": {
@@ -1282,7 +1282,7 @@
       "l": 34,
       "pnl": 9.06,
       "name": "dradmiral",
-      "ts": 1796199785,
+      "ts": 1796243646,
       "boost": true
     },
     "cheery.panda7511": {
@@ -1472,7 +1472,7 @@
       "l": 5,
       "pnl": -2541.86,
       "name": "glowing.fern7609",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "jimj": {
@@ -1490,7 +1490,7 @@
       "l": 1,
       "pnl": -20.0,
       "name": "c00rsc0nsumer",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "milouhlenkott": {
@@ -1499,7 +1499,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "milouhlenkott",
-      "ts": 1796195677,
+      "ts": 1796243646,
       "boost": false
     },
     "sleep.rim": {
@@ -2762,9 +2762,46 @@
       "name": "ThomasS00",
       "ts": 1796241825,
       "boost": false
+    },
+    "drunk.screen": {
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "pnl": 22.38,
+      "name": "drunk.screen",
+      "ts": 1796243646,
+      "boost": false
+    },
+    "gizzlethag": {
+      "n": 43,
+      "w": 24,
+      "l": 19,
+      "pnl": 81.31,
+      "name": "GizzleThaG",
+      "ts": 1796243646,
+      "boost": true
+    },
+    "panicky.tortoise4349": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -6.88,
+      "name": "panicky.tortoise4349",
+      "ts": 1796243646,
+      "boost": false
+    },
+    "howtobip": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "howtobip",
+      "ts": 1796243646,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796241825,
+  "updatedTs": 1796243646,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

@@ -1,8 +1,17 @@
 {
   "source": "kalshi",
-  "ts": 1796242945,
-  "updatedAt": "Wed Dec 2 \u00b7 12:22 PM PT",
+  "ts": 1796244684,
+  "updatedAt": "Wed Dec 2 \u00b7 12:51 PM PT",
   "picks": [
+    {
+      "ticker": "KXNCAAWBGAME-26DEC02UCDPAC-UCD",
+      "yesNo": "Yes",
+      "side": "UC Davis",
+      "game": "UC Davis vs Pacific",
+      "startTs": 1796238000,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
       "yesNo": "No",
