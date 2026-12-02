@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 2:02 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 2:10 PM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -214,7 +214,7 @@
       },
       "closedPnl30": 149346.84,
       "hedge": {
-        "events": 385,
+        "events": 386,
         "ladder": 1,
         "twoSided": 2,
         "flag": false
@@ -222,7 +222,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 0,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796247283,
       "pickCount": 0,
@@ -1745,8 +1745,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796247283,
-      "pickCount": 1,
-      "followCount": 1
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "reach.draft",
@@ -145007,7 +145007,7 @@
       },
       "closedPnl30": 13150.32,
       "hedge": {
-        "events": 364,
+        "events": 362,
         "ladder": 37,
         "twoSided": 0,
         "flag": false
@@ -145015,7 +145015,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 6,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796247283,
       "pickCount": 0,
@@ -219791,7 +219791,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 4,
+      "openPositions": 5,
       "pickSource": "positions+posts",
       "lastChecked": 1796247283,
       "pickCount": 0,
@@ -258385,7 +258385,7 @@
       },
       "closedPnl30": 18130.0,
       "hedge": {
-        "events": 371,
+        "events": 372,
         "ladder": 7,
         "twoSided": 0,
         "flag": false
@@ -258393,11 +258393,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 2,
+      "openPositions": 3,
       "pickSource": "positions+posts",
       "lastChecked": 1796247283,
       "pickCount": 0,
-      "followCount": 0
+      "followCount": 1
     },
     {
       "nickname": "accountant",
@@ -316170,7 +316170,7 @@
       },
       "closedPnl30": 3426.97,
       "hedge": {
-        "events": 381,
+        "events": 382,
         "ladder": 4,
         "twoSided": 20,
         "flag": false
@@ -316178,7 +316178,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 7,
+      "openPositions": 8,
       "pickSource": "positions",
       "lastChecked": 1796247283,
       "pickCount": 0,
@@ -357675,8 +357675,8 @@
       "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796247283,
-      "pickCount": 3,
-      "followCount": 3
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "managerial.dormouse",
@@ -375513,7 +375513,7 @@
       },
       "closedPnl30": 5492.06,
       "hedge": {
-        "events": 384,
+        "events": 383,
         "ladder": 0,
         "twoSided": 7,
         "flag": false
@@ -375521,7 +375521,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 5,
+      "openPositions": 3,
       "pickSource": "positions",
       "lastChecked": 1796247283,
       "pickCount": 0,
