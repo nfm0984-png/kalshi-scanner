@@ -4128,7 +4128,20 @@
       "game": "Liverpool vs Sunderland",
       "label": "yes Liverpool,yes Manchester City",
       "league": "Soccer"
+    },
+    "Muffat00|KXITFMATCH-26DEC02CARHOR-CAR|Yes": {
+      "capper": "Muffat00",
+      "ticker": "KXITFMATCH-26DEC02CARHOR-CAR",
+      "side": "Yes",
+      "price": 0.74,
+      "startTs": 1796250600,
+      "firstTs": 1796239772,
+      "combo": false,
+      "status": "open",
+      "game": "Carballo vs Hornung",
+      "label": "Mateo Carballo",
+      "league": "Tennis"
     }
   },
-  "updatedTs": 1796238190
+  "updatedTs": 1796239772
 }

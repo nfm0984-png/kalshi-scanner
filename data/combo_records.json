@@ -1477,11 +1477,11 @@
     },
     "jimj": {
       "n": 94,
-      "w": 41,
-      "l": 53,
-      "pnl": -155.74,
+      "w": 40,
+      "l": 54,
+      "pnl": -182.64,
       "name": "jimj",
-      "ts": 1796183384,
+      "ts": 1796239772,
       "boost": false
     },
     "c00rsc0nsumer": {
@@ -2057,7 +2057,7 @@
       "l": 0,
       "pnl": 4.82,
       "name": "Rich426",
-      "ts": 1796183384,
+      "ts": 1796239772,
       "boost": false
     },
     "hicksypoo97": {
@@ -2711,6 +2711,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796238190,
+  "updatedTs": 1796239772,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

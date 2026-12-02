@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:29 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10772,9 +10772,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 10:26 AM PT",
       "recordedTs": 1796235984,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 11:29 AM PT"
     },
     {
       "id": "luckyjackmac|KXLALIGAGAME-26DEC02RSORMA-RMA|No",
@@ -10793,6 +10793,27 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
       "recordedTs": 1796238190,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "Muffat00|KXITFMATCH-26DEC02CARHOR-CAR|Yes",
+      "nickname": "Muffat00",
+      "ticker": "KXITFMATCH-26DEC02CARHOR-CAR",
+      "eventTicker": "KXITFMATCH-26DEC02CARHOR",
+      "game": "Carballo vs Hornung",
+      "backing": "Mateo Carballo",
+      "yesNo": "Yes",
+      "entry": 0.69,
+      "price": 0.74,
+      "cost": 5451.0,
+      "contracts": 7900.0,
+      "startTs": 1796250600,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 11:29 AM PT",
+      "recordedTs": 1796239772,
       "status": "open",
       "result": null,
       "settledAt": null

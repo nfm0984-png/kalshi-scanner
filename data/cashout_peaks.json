@@ -76,7 +76,7 @@
   },
   "KXNFLGAME-26DEC06SFNYG-NYG|Yes": {
     "peak": 0.29,
-    "last": 0.28,
+    "last": 0.27,
     "ts": 1796238190
   },
   "KXNBAGAME-26DEC01TORHOU-HOU|Yes": {
@@ -131,7 +131,7 @@
   },
   "KXLALIGAGAME-26DEC02RSORMA-RMA|No": {
     "peak": 0.37,
-    "last": 0.37,
+    "last": 0.01,
     "ts": 1796238190
   },
   "KXLALIGATOTAL-26DEC02RSORMA-3|No": {
@@ -142,6 +142,11 @@
   "KXEPLGAME-26DEC02MCILEE-MCI|Yes": {
     "peak": 0.61,
     "last": 0.61,
+    "ts": 1796238190
+  },
+  "KXITFMATCH-26DEC02CARHOR-CAR|Yes": {
+    "peak": 0.71,
+    "last": 0.71,
     "ts": 1796238190
   }
 }
