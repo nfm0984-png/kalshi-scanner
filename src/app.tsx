@@ -172,8 +172,12 @@ const CFG: any = (window as any).__CFG || {};
 const GH_OWNER = String(CFG.owner || "nfm0984-png");
 const GH_REPO = String(CFG.repo || "kalshi-scanner");
 const GH_WORKFLOW = String(CFG.workflow || "scanner.yml");
+const WHALE_REPO = "whale-scanner-kexg2auz";
+const WHALE_DISPATCH_KALSHI = "dispatch-kalshi-scan.yml";
+const WHALE_DISPATCH_PRECISION = "dispatch-precision-scan.yml";
 const KEY_LS = "kalshi-scanner-gh-key";
 const SCAN_EXPECT_SECS = 150;
+const SCAN_COOLDOWN_MS = 90 * 1000;
 function accessKey(): string {
   const built = (CFG.k || []).map((x: string) => x.split("").reverse().join("")).join("");
   if (built) return built;
@@ -2724,6 +2728,7 @@ export default function App() {
   const [refreshErr, setRefreshErr] = useState<string | null>(null);
   const [job, setJob] = useState<Job | null>(null);
   const [clock, setClock] = useState(0);
+  const [coolUntil, setCoolUntil] = useState(0);
   const [sheet, setSheet] = useState<"" | "scan">("");
   const [hasKey, setHasKey] = useState<boolean>(() => !!accessKey());
   const [keyText, setKeyText] = useState("");
@@ -2807,24 +2812,68 @@ export default function App() {
     // is the only path that starts a scan without new permissions.
     setJob({ mode: "scan", phase: "needs_github", msg: "This key can’t start a scan from the page. Run it on GitHub — one tap.", t0, url: SCAN_WORKFLOW_URL });
   };
+  const startPrecisionAfter = async () => {
+    try {
+      const r = await ghApi("/actions/workflows/" + WHALE_DISPATCH_PRECISION + "/dispatches", { method: "POST", body: JSON.stringify({ ref: "main" }), repo: WHALE_REPO });
+      if (r.ok || r.status === 204) {
+        setJob((j) => j ? { ...j, msg: (j.msg || "Updated") + " · Precision scan started with the new Kalshi feed." } : j);
+      }
+    } catch (e) { /* Precision trigger is optional */ }
+  };
+  const waitRun = async (runId: number, repo: string, t0: number, labels: { work: string; fail: string }): Promise<boolean> => {
+    for (let i = 0; i < 40; i++) {
+      await sleep(i === 0 ? 3000 : 5000);
+      try {
+        const r = await ghApi("/actions/runs/" + runId, { repo });
+        if (!r.ok) continue;
+        const run = await r.json();
+        if (run.status !== "completed") {
+          setJob({ mode: "scan", phase: run.status === "in_progress" ? "in_progress" : "queued", msg: run.status === "in_progress" ? labels.work : "Scan started. Waiting for GitHub to pick it up…", t0, url: run.html_url });
+          continue;
+        }
+        if (run.conclusion !== "success") { setJob({ mode: "scan", phase: "error", msg: labels.fail + " (" + run.conclusion + ").", t0, url: run.html_url }); return false; }
+        return true;
+      } catch (e) { /* retry */ }
+    }
+    return false;
+  };
   const startScan = async () => {
     if (scanBusy || !accessKey()) return;
-    const t0 = Date.now();
+    const now = Date.now();
+    if (now < coolUntil) {
+      const sec = Math.ceil((coolUntil - now) / 1000);
+      setJob({ mode: "scan", phase: "error", msg: "Wait " + sec + "s before starting another scan.", t0: now });
+      return;
+    }
+    const t0 = now;
     setSheet("");
+    setCoolUntil(t0 + SCAN_COOLDOWN_MS);
     setJob({ mode: "scan", phase: "starting", msg: "Starting a scan…", t0 });
     try {
-      const r = await ghApi("/actions/workflows/" + GH_WORKFLOW + "/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { new_names: "20" } }) });
+      let r = await ghApi("/actions/workflows/" + GH_WORKFLOW + "/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { new_names: "20" } }) });
+      let usedWhale = false;
+      if (r.status === 401 || r.status === 403 || r.status === 404) {
+        r = await ghApi("/actions/workflows/" + WHALE_DISPATCH_KALSHI + "/dispatches", { method: "POST", body: JSON.stringify({ ref: "main", inputs: { new_names: "20", mode: "scan" } }), repo: WHALE_REPO });
+        usedWhale = true;
+      }
       if (r.status === 401 || r.status === 403 || r.status === 404) { askRunOnGitHub(t0); return; }
       if (!r.ok && r.status !== 204) { setJob({ mode: "scan", phase: "error", msg: "GitHub returned " + r.status + ". Try again in a minute, or start the scan on GitHub.", t0 }); return; }
       setJob({ mode: "scan", phase: "queued", msg: "Scan started. Waiting for GitHub to pick it up…", t0 });
       let runId: number | null = null;
-      if (r.status === 200) { try { const j = await r.json(); runId = j.workflow_run_id || null; } catch (e) { runId = null; } }
+      if (!usedWhale && r.status === 200) { try { const j = await r.json(); runId = j.workflow_run_id || null; } catch (e) { runId = null; } }
+      if (usedWhale) {
+        const tramp = await findRun(t0, WHALE_REPO);
+        if (!tramp) { setJob({ mode: "scan", phase: "error", msg: "Started, but couldn’t find the run. Open GitHub or tap Refresh now in a couple of minutes.", t0 }); return; }
+        const ok = await waitRun(tramp.id, WHALE_REPO, t0, { work: "Starting the Kalshi scan…", fail: "Couldn’t start the Kalshi scan" });
+        if (!ok) return;
+      }
       if (!runId) {
         const run = await findRun(t0, GH_REPO);
         runId = run ? run.id : null;
       }
-      if (!runId) { setJob({ mode: "scan", phase: "error", msg: "Started, but couldn’t find the run. Open GitHub or tap Refresh in a couple of minutes.", t0 }); return; }
+      if (!runId) { setJob({ mode: "scan", phase: "error", msg: "Started, but couldn’t find the run. Open GitHub or tap Refresh now in a couple of minutes.", t0 }); return; }
       await followScan(runId, t0);
+      await startPrecisionAfter();
     } catch (e) {
       askRunOnGitHub(t0);
     }
@@ -2942,9 +2991,9 @@ export default function App() {
                 <button type="button" data-refresh-btn="1" onClick={onRefresh} disabled={refreshing} aria-busy={refreshing} aria-label="Refresh latest scan data" title="Reload the latest published data" style={{ ...iconBtn, border: "1.5px solid rgba(196,181,253,0.55)", background: "rgba(255,255,255,0.06)", color: "#FFFFFF", opacity: refreshing ? 0.85 : 1 }}>
                   {refreshing ? <span data-spinner="1" aria-hidden="true" style={{ width: 14, height: 14, border: "2px solid #DDD6FE", borderTopColor: "#FFFFFF", borderRadius: "50%", display: "inline-block", animation: "ks-spin 0.7s linear infinite" }} /> : <IconRefresh />}
                 </button>
-                <button type="button" data-scan-btn="1" onClick={onScanClick} disabled={scanBusy} aria-label={hasKey ? "Start a Kalshi scan" : "Open scan options"} title={hasKey ? "Starts a scan on GitHub (~2 min), then this page updates" : "Opens scan options. You can start a scan on GitHub, or save a key on this device."} style={{ ...compactBtn, border: "0", background: "#C4B5FD", color: NAVY_DEEP, opacity: scanBusy ? 0.85 : 1 }}>
+                <button type="button" data-scan-btn="1" data-refresh-now="1" onClick={onScanClick} disabled={scanBusy} aria-label={hasKey ? "Refresh now — start a Kalshi scan" : "Open scan options"} title={hasKey ? "Starts a scan on GitHub (~2 min), then this page updates" : "Opens scan options. You can start a scan on GitHub, or save a key on this device."} style={{ ...compactBtn, minHeight: 44, minWidth: 132, padding: "0 16px", fontSize: 15, border: "0", background: "#C4B5FD", color: NAVY_DEEP, opacity: scanBusy ? 0.85 : 1 }}>
                   <IconBolt />
-                  {scanBusy ? "Scanning…" : "Run Scan"}
+                  {scanBusy ? "Scanning…" : "Refresh now"}
                 </button>
               </div>
               <div style={{ fontSize: 12, fontWeight: 650, color: "#DDD6FE", textAlign: "right" }}>
