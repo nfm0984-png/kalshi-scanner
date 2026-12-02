@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 12:48 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 1:03 AM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -23842,6 +23842,41 @@
       "date": "2026-12-02",
       "ts": 1796201329,
       "detail": "open=0 trades=2000"
+    },
+    {
+      "nickname": "8to5onCleveland",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796202183,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "OutsideTheCode",
+      "reason": "no sports activity",
+      "date": "2026-12-02",
+      "ts": 1796202183,
+      "detail": "open=0 trades=0"
+    },
+    {
+      "nickname": "Betoneverything.34571",
+      "reason": "no sports activity",
+      "date": "2026-12-02",
+      "ts": 1796202183,
+      "detail": "open=0 trades=0"
+    },
+    {
+      "nickname": "empirical.narwhal8139",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796202183,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "feel.top",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796202183,
+      "detail": "hidden"
     }
   ]
 }
