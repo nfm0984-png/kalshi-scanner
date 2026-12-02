@@ -67,17 +67,17 @@
   "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes": {
     "peak": 0.18,
     "last": 0.17,
-    "ts": 1796191370
+    "ts": 1796195677
   },
   "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes": {
     "peak": 0.16,
     "last": 0.16,
-    "ts": 1796191370
+    "ts": 1796195677
   },
   "KXNFLGAME-26DEC06SFNYG-NYG|Yes": {
     "peak": 0.29,
     "last": 0.27,
-    "ts": 1796191370
+    "ts": 1796195677
   },
   "KXNBAGAME-26DEC01TORHOU-HOU|Yes": {
     "peak": 0.67,
@@ -102,6 +102,11 @@
   "KXNBAFRANCHISECOST-31DEC26LV-B8|No": {
     "peak": 0.46,
     "last": 0.46,
-    "ts": 1796191370
+    "ts": 1796195677
+  },
+  "KXITFWMATCH-26DEC02KAPLIN-LIN|Yes": {
+    "peak": 0.55,
+    "last": 0.55,
+    "ts": 1796195677
   }
 }

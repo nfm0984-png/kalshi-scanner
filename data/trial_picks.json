@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Tue Dec 1 \u00b7 10:02 PM PT",
+  "updatedAt": "Tue Dec 1 \u00b7 11:14 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10667,9 +10667,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Dec 1 \u00b7 10:02 PM PT",
       "recordedTs": 1796191370,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Tue Dec 1 \u00b7 11:14 PM PT"
     },
     {
       "id": "ippeiarbs|KXNBAFRANCHISECOST-31DEC26LV-B8|No",
@@ -10688,6 +10688,27 @@
       "bt": "Other",
       "recordedAt": "Tue Dec 1 \u00b7 10:02 PM PT",
       "recordedTs": 1796191370,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "PrettyFlacko42|KXITFWMATCH-26DEC02KAPLIN-LIN|Yes",
+      "nickname": "PrettyFlacko42",
+      "ticker": "KXITFWMATCH-26DEC02KAPLIN-LIN",
+      "eventTicker": "KXITFWMATCH-26DEC02KAPLIN",
+      "game": "Kapoor vs Lin",
+      "backing": "Fang An Lin",
+      "yesNo": "Yes",
+      "entry": 0.5573,
+      "price": 0.57,
+      "cost": 1266.29,
+      "contracts": 2272.0,
+      "startTs": 1796212800,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Tue Dec 1 \u00b7 11:14 PM PT",
+      "recordedTs": 1796195677,
       "status": "open",
       "result": null,
       "settledAt": null
