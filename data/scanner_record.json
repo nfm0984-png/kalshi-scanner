@@ -4072,10 +4072,11 @@
       "startTs": 1796238600,
       "firstTs": 1796235984,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Villanueva vs Janvier",
       "label": "Gonzalo Villanueva",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796248960
     },
     "luckyjackmac|KXLALIGAGAME-26DEC02RSORMA-RMA|No": {
       "capper": "luckyjackmac",
@@ -4234,5 +4235,5 @@
       "league": "NCAAB"
     }
   },
-  "updatedTs": 1796247283
+  "updatedTs": 1796248960
 }
