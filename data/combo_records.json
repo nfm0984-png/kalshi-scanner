@@ -2916,9 +2916,36 @@
       "name": "plot.fish",
       "ts": 1796250920,
       "boost": false
+    },
+    "available.boar7891": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": 6.3,
+      "name": "available.boar7891",
+      "ts": 1796252737,
+      "boost": false
+    },
+    "codykatz29": {
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "pnl": -83.98,
+      "name": "codykatz29",
+      "ts": 1796252737,
+      "boost": false
+    },
+    "bigcornbread94": {
+      "n": 6,
+      "w": 1,
+      "l": 5,
+      "pnl": 12.64,
+      "name": "bigcornbread94",
+      "ts": 1796252737,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796253283,
+  "updatedTs": 1796252737,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
