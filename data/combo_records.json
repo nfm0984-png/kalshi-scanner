@@ -957,7 +957,7 @@
       "l": 8,
       "pnl": 88.75,
       "name": "governing.dinosaur",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "harsh.aid": {
@@ -1183,7 +1183,7 @@
       "l": 11,
       "pnl": -4.07,
       "name": "Ajp9211",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "nskubic24": {
@@ -1264,7 +1264,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "emji.emji",
-      "ts": 1795940924,
+      "ts": 1796183384,
       "boost": false
     },
     "extraordinary.dachshund2124": {
@@ -1476,12 +1476,12 @@
       "boost": false
     },
     "jimj": {
-      "n": 90,
-      "w": 38,
-      "l": 52,
-      "pnl": -167.84,
+      "n": 94,
+      "w": 41,
+      "l": 53,
+      "pnl": -155.74,
       "name": "jimj",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "c00rsc0nsumer": {
@@ -2043,13 +2043,13 @@
       "boost": false
     },
     "carlcarl": {
-      "n": 107,
-      "w": 87,
-      "l": 20,
-      "pnl": -78.91,
+      "n": 110,
+      "w": 89,
+      "l": 21,
+      "pnl": 483.45,
       "name": "CarlCarl",
-      "ts": 1796058241,
-      "boost": false
+      "ts": 1796183384,
+      "boost": true
     },
     "rich426": {
       "n": 1,
@@ -2057,7 +2057,7 @@
       "l": 0,
       "pnl": 4.82,
       "name": "Rich426",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "hicksypoo97": {
@@ -2066,7 +2066,7 @@
       "l": 24,
       "pnl": -47.42,
       "name": "hicksypoo97",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "row.point": {
@@ -2075,7 +2075,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "row.point",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "haileyapodaca": {
@@ -2084,16 +2084,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "HaileyApodaca",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "bad.row": {
-      "n": 7,
-      "w": 3,
+      "n": 9,
+      "w": 5,
       "l": 4,
-      "pnl": -29.53,
+      "pnl": 1318.77,
       "name": "bad.row",
-      "ts": 1796058241,
+      "ts": 1796183384,
       "boost": false
     },
     "supak": {
@@ -2436,9 +2436,28 @@
       "name": "mjnewt",
       "ts": 1796173753,
       "boost": false
+    },
+    "labrettblue": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "labrettblue",
+      "ts": 1796183384,
+      "boost": false
+    },
+    "quixotic.termite2663": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "quixotic.termite2663",
+      "ts": 1796183384,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796173753,
+  "updatedTs": 1796183384,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

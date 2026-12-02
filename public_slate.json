@@ -1,58 +1,13 @@
 {
   "source": "kalshi",
-  "ts": 1796174522,
-  "updatedAt": "Tue Dec 1 \u00b7 5:22 PM PT",
+  "ts": 1796184348,
+  "updatedAt": "Tue Dec 1 \u00b7 8:05 PM PT",
   "picks": [
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026A6IWGE4S4J43ULAC-M3ZGQACP2",
-      "yesNo": "Yes",
-      "side": "yes Cleveland,yes Philadelphia \u00b7 2-leg combo",
-      "game": "Indiana vs Cleveland",
-      "startTs": 1796169600,
-      "bt": "Combo",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
-      "yesNo": "Yes",
-      "side": "Philadelphia",
-      "game": "Memphis vs Philadelphia",
-      "startTs": 1796169600,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI7",
-      "yesNo": "Yes",
-      "side": "Philadelphia wins by over 6.5 points",
-      "game": "Memphis vs Philadelphia: Spread",
-      "startTs": 1796169600,
-      "bt": "Spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA",
-      "yesNo": "Yes",
-      "side": "Iowa",
-      "game": "Iowa vs Purdue",
-      "startTs": 1796169600,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Houston",
-      "game": "Toronto vs Houston",
-      "startTs": 1796175000,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE",
+      "ticker": "KXMLBNEXTTEAM-26TGRISHAM12-NONE",
       "yesNo": "Yes",
       "side": "Retires / No Team",
-      "game": "Enrique Hern\u00e1ndez Next Team",
+      "game": "Trent Grisham Next Team",
       "startTs": 1796310000,
       "bt": "Other",
       "n": 1

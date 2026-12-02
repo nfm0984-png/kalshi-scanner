@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Tue Dec 1 \u00b7 5:09 PM PT",
+  "updatedAt": "Tue Dec 1 \u00b7 7:49 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10352,9 +10352,9 @@
       "bt": "Moneyline",
       "recordedAt": "Mon Nov 30 \u00b7 12:43 PM PT",
       "recordedTs": 1796071435,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Tue Dec 1 \u00b7 7:49 PM PT"
     },
     {
       "id": "djcheecake|KXNBAGAME-26NOV30BOSDAL-DAL|Yes",
@@ -10499,9 +10499,9 @@
       "bt": "Spread",
       "recordedAt": "Mon Nov 30 \u00b7 11:15 PM PT",
       "recordedTs": 1796109348,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Tue Dec 1 \u00b7 7:49 PM PT"
     },
     {
       "id": "new.jackal9072|KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
@@ -10583,9 +10583,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Dec 1 \u00b7 1:29 PM PT",
       "recordedTs": 1796160574,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Tue Dec 1 \u00b7 7:49 PM PT"
     },
     {
       "id": "djcheecake|KXNBAGAME-26DEC01MEMPHI-PHI|Yes",
@@ -10604,9 +10604,9 @@
       "bt": "Moneyline",
       "recordedAt": "Tue Dec 1 \u00b7 5:09 PM PT",
       "recordedTs": 1796173753,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Tue Dec 1 \u00b7 7:49 PM PT"
     },
     {
       "id": "nassmoneyyy|KXMVECROSSCATEGORY-S2026A6IWGE4S4J43ULAC-M3ZGQACP2|Yes",
@@ -10625,6 +10625,27 @@
       "bt": "Combo",
       "recordedAt": "Tue Dec 1 \u00b7 5:09 PM PT",
       "recordedTs": 1796173753,
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Tue Dec 1 \u00b7 7:49 PM PT"
+    },
+    {
+      "id": "ippeiarbs|KXMLBNEXTTEAM-26TGRISHAM12-NONE|Yes",
+      "nickname": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26TGRISHAM12-NONE",
+      "eventTicker": "KXMLBNEXTTEAM-26TGRISHAM12",
+      "game": "Trent Grisham Next Team",
+      "backing": "Retires / No Team",
+      "yesNo": "Yes",
+      "entry": 0.7332,
+      "price": 0.79,
+      "cost": 1374.01,
+      "contracts": 1874.0,
+      "startTs": 1796310000,
+      "league": "MLB",
+      "bt": "Other",
+      "recordedAt": "Tue Dec 1 \u00b7 7:49 PM PT",
+      "recordedTs": 1796183384,
       "status": "open",
       "result": null,
       "settledAt": null

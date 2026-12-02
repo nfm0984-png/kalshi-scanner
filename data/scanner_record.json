@@ -3870,10 +3870,11 @@
       "startTs": 1796169600,
       "firstTs": 1796071435,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Iowa vs Purdue",
       "label": "Iowa",
-      "league": "NCAAB"
+      "league": "NCAAB",
+      "gradedTs": 1796183384
     },
     "djcheecake|KXNBAGAME-26NOV30BOSDAL-DAL|Yes": {
       "capper": "djcheecake",
@@ -3937,10 +3938,11 @@
       "startTs": 1796169600,
       "firstTs": 1796109348,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Memphis vs Philadelphia: Spread",
       "label": "Philadelphia wins by over 6.5 points",
-      "league": "NBA"
+      "league": "NBA",
+      "gradedTs": 1796183384
     },
     "new.jackal9072|KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes": {
       "capper": "new.jackal9072",
@@ -3993,7 +3995,20 @@
       "game": "Toronto vs Houston",
       "label": "Houston",
       "league": "NBA"
+    },
+    "ippeiarbs|KXMLBNEXTTEAM-26TGRISHAM12-NONE|Yes": {
+      "capper": "ippeiarbs",
+      "ticker": "KXMLBNEXTTEAM-26TGRISHAM12-NONE",
+      "side": "Yes",
+      "price": 0.79,
+      "startTs": 1796310000,
+      "firstTs": 1796183384,
+      "combo": false,
+      "status": "open",
+      "game": "Trent Grisham Next Team",
+      "label": "Retires / No Team",
+      "league": "MLB"
     }
   },
-  "updatedTs": 1796173753
+  "updatedTs": 1796183384
 }
