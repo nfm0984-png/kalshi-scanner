@@ -341,7 +341,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Dimesy",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "whig": {
@@ -350,7 +350,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "whig",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "jakem12": {
@@ -359,7 +359,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "jakem12",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "bdadams": {
@@ -709,7 +709,7 @@
       "l": 1,
       "pnl": 68.91,
       "name": "classic.toucan",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "firm.tip": {
@@ -1098,11 +1098,11 @@
     },
     "direct.cottontail0920": {
       "n": 31,
-      "w": 13,
-      "l": 18,
-      "pnl": 8583.59,
+      "w": 14,
+      "l": 17,
+      "pnl": 9293.35,
       "name": "direct.cottontail0920",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": true
     },
     "alphap": {
@@ -1255,7 +1255,7 @@
       "l": 4,
       "pnl": -45.82,
       "name": "lay.pipe",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "emji.emji": {
@@ -1309,7 +1309,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dutch.bass",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "scottaholic": {
@@ -1584,12 +1584,12 @@
       "boost": true
     },
     "saulgoedman": {
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "l": 1,
-      "pnl": 0.26,
+      "l": 2,
+      "pnl": -27.03,
       "name": "saulgoedman",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "okieredraider": {
@@ -1607,7 +1607,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "drysparrow",
-      "ts": 1796092525,
+      "ts": 1796221838,
       "boost": false
     },
     "loan.jazz": {
@@ -2518,9 +2518,37 @@
       "name": "dc714808",
       "ts": 1796220024,
       "boost": false
+    },
+    "benfranklin": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "benfranklin",
+      "ts": 1796221838,
+      "boost": false
+    },
+    "wrigley75": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Wrigley75",
+      "ts": 1796221838,
+      "boost": false
+    },
+    "wpzstj23": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": 87.43,
+      "name": "wpzstj23",
+      "ts": 1796221838,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796220024,
+  "updatedTs": 1796221838,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

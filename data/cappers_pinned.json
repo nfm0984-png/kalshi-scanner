@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Wed Dec 2 \u00b7 6:00 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 6:30 AM PT",
   "target": 300,
   "note": "Best Cappers is a rotating top 300 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -163,16 +163,16 @@
       "addedAt": "2026-11-22"
     },
     {
-      "nickname": "dutch.bass",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-28"
-    },
-    {
       "nickname": "unknown.address",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-29"
+    },
+    {
+      "nickname": "dutch.bass",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-28"
     },
     {
       "nickname": "FRANKCASH",
@@ -325,16 +325,16 @@
       "addedAt": "2026-11-29"
     },
     {
-      "nickname": "chosen.bovid",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-11-30"
-    },
-    {
       "nickname": "MaxriskCPA",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-12-02"
+    },
+    {
+      "nickname": "chosen.bovid",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-11-30"
     },
     {
       "nickname": "gap.sauce",
@@ -715,12 +715,6 @@
       "addedAt": "2026-11-30"
     },
     {
-      "nickname": "emji.emji",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-12-01"
-    },
-    {
       "nickname": "Bobbyoracle",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -728,6 +722,12 @@
     },
     {
       "nickname": "mctbones",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-01"
+    },
+    {
+      "nickname": "emji.emji",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-12-01"
@@ -901,16 +901,16 @@
       "addedAt": "2026-11-26"
     },
     {
-      "nickname": "beard.sink",
-      "tag": "Best Cappers",
-      "source": "auto-winning",
-      "addedAt": "2026-12-01"
-    },
-    {
       "nickname": "jakem12",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-21"
+    },
+    {
+      "nickname": "beard.sink",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-01"
     },
     {
       "nickname": "yard.work",
@@ -961,10 +961,22 @@
       "addedAt": "2026-11-23"
     },
     {
+      "nickname": "benfranklin",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
+    },
+    {
       "nickname": "prospective.beetle3089",
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-29"
+    },
+    {
+      "nickname": "Wrigley75",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
     },
     {
       "nickname": "dry.elk1499",
@@ -1111,6 +1123,12 @@
       "addedAt": "2026-11-28"
     },
     {
+      "nickname": "wpzstj23",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
+    },
+    {
       "nickname": "norrisfan",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -1154,8 +1172,8 @@
     "pogoburger",
     "iluminado",
     "reluctant.fox5394",
-    "dutch.bass",
     "unknown.address",
+    "dutch.bass",
     "FRANKCASH",
     "dradmiral",
     "yunktrader",
@@ -1181,8 +1199,8 @@
     "HolmesWand",
     "CMasters3",
     "saulgoedman",
-    "chosen.bovid",
     "MaxriskCPA",
+    "chosen.bovid",
     "gap.sauce",
     "grooy",
     "direct.cottontail0920",
@@ -1246,9 +1264,9 @@
     "empiremaker70",
     "Gokuuu1",
     "mahimahi",
-    "emji.emji",
     "Bobbyoracle",
     "mctbones",
+    "emji.emji",
     "HaileyApodaca",
     "SeanLikesRice",
     "davethebabe",
@@ -1277,8 +1295,8 @@
     "007477",
     "Snowyweeb",
     "captainamerica.",
-    "beard.sink",
     "jakem12",
+    "beard.sink",
     "yard.work",
     "Kearney",
     "trojanhorsey",
@@ -1287,7 +1305,9 @@
     "brettlin",
     "Thatcbrboi",
     "bdadams",
+    "benfranklin",
     "prospective.beetle3089",
+    "Wrigley75",
     "dry.elk1499",
     "Stiinzy",
     "d.palombo",
@@ -1312,6 +1332,7 @@
     "due.clay",
     "flying.hare7791",
     "TheRealJag",
+    "wpzstj23",
     "norrisfan",
     "kevin702",
     "BWmarkets",

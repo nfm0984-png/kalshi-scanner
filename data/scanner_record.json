@@ -4031,11 +4031,12 @@
       "startTs": 1796212800,
       "firstTs": 1796195677,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Kapoor vs Lin",
       "label": "Fang An Lin",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796221838
     }
   },
-  "updatedTs": 1796220024
+  "updatedTs": 1796221838
 }
