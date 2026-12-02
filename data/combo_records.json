@@ -518,7 +518,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Stiinzy",
-      "ts": 1796049878,
+      "ts": 1796173753,
       "boost": false
     },
     "bigbone69": {
@@ -527,7 +527,7 @@
       "l": 1,
       "pnl": -99.98,
       "name": "Bigbone69",
-      "ts": 1796049878,
+      "ts": 1796173753,
       "boost": false
     },
     "888max": {
@@ -1454,7 +1454,7 @@
       "l": 0,
       "pnl": 29.41,
       "name": "notTopGyet",
-      "ts": 1796049878,
+      "ts": 1796173753,
       "boost": false
     },
     "brettlin": {
@@ -1463,7 +1463,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "brettlin",
-      "ts": 1796049878,
+      "ts": 1796173753,
       "boost": false
     },
     "glowing.fern7609": {
@@ -1783,12 +1783,12 @@
       "boost": false
     },
     "crizzim": {
-      "n": 0,
+      "n": 1,
       "w": 0,
-      "l": 0,
-      "pnl": 0.0,
+      "l": 1,
+      "pnl": -10.0,
       "name": "Crizzim",
-      "ts": 1796049878,
+      "ts": 1796173753,
       "boost": false
     },
     "kearney": {
@@ -1797,16 +1797,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Kearney",
-      "ts": 1796049878,
+      "ts": 1796173753,
       "boost": false
     },
     "shaptown88": {
-      "n": 13,
+      "n": 12,
       "w": 2,
-      "l": 11,
-      "pnl": -19.98,
+      "l": 10,
+      "pnl": -16.58,
       "name": "Shaptown88",
-      "ts": 1796053459,
+      "ts": 1796173753,
       "boost": false
     },
     "embarrassed.tyrannosaurus": {
@@ -1924,7 +1924,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "iman07",
-      "ts": 1796054299,
+      "ts": 1796173753,
       "boost": false
     },
     "pcs58": {
@@ -1933,7 +1933,7 @@
       "l": 1,
       "pnl": -20.86,
       "name": "PCS58",
-      "ts": 1796054299,
+      "ts": 1796173753,
       "boost": false
     },
     "crack.stand": {
@@ -1942,7 +1942,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "crack.stand",
-      "ts": 1796054299,
+      "ts": 1796173753,
       "boost": false
     },
     "bubugambler": {
@@ -2418,9 +2418,27 @@
       "name": "determined.peak7636",
       "ts": 1796166937,
       "boost": false
+    },
+    "hftspread": {
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "pnl": -419.95,
+      "name": "hftspread",
+      "ts": 1796173753,
+      "boost": false
+    },
+    "mjnewt": {
+      "n": 9,
+      "w": 2,
+      "l": 7,
+      "pnl": 3277.22,
+      "name": "mjnewt",
+      "ts": 1796173753,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796166937,
+  "updatedTs": 1796173753,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

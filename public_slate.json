@@ -1,8 +1,26 @@
 {
   "source": "kalshi",
-  "ts": 1796167859,
-  "updatedAt": "Tue Dec 1 \u00b7 3:30 PM PT",
+  "ts": 1796174522,
+  "updatedAt": "Tue Dec 1 \u00b7 5:22 PM PT",
   "picks": [
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026A6IWGE4S4J43ULAC-M3ZGQACP2",
+      "yesNo": "Yes",
+      "side": "yes Cleveland,yes Philadelphia \u00b7 2-leg combo",
+      "game": "Indiana vs Cleveland",
+      "startTs": 1796169600,
+      "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
+      "yesNo": "Yes",
+      "side": "Philadelphia",
+      "game": "Memphis vs Philadelphia",
+      "startTs": 1796169600,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI7",
       "yesNo": "Yes",
