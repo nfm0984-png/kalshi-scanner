@@ -87,7 +87,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "pogoburger",
-      "ts": 1796140629,
+      "ts": 1796227292,
       "boost": false
     },
     "door.whale": {
@@ -921,7 +921,7 @@
       "l": 2,
       "pnl": -0.17,
       "name": "biscuitshooker",
-      "ts": 1796140629,
+      "ts": 1796227292,
       "boost": false
     },
     "caughtintheusa": {
@@ -1120,7 +1120,7 @@
       "l": 8,
       "pnl": -966.48,
       "name": "l3g1a",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": false
     },
     "ezmoney713": {
@@ -1341,12 +1341,12 @@
       "boost": false
     },
     "maximus2162": {
-      "n": 87,
-      "w": 49,
-      "l": 38,
-      "pnl": 561.78,
+      "n": 90,
+      "w": 51,
+      "l": 39,
+      "pnl": 584.4,
       "name": "maximus2162",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": true
     },
     "jmoc32": {
@@ -1355,7 +1355,7 @@
       "l": 2,
       "pnl": 16.68,
       "name": "jmoc32",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": false
     },
     "tcsp.dad": {
@@ -1364,7 +1364,7 @@
       "l": 8,
       "pnl": -231.14,
       "name": "tcsp.dad",
-      "ts": 1796140629,
+      "ts": 1796227292,
       "boost": false
     },
     "yard.work": {
@@ -1661,7 +1661,7 @@
       "l": 0,
       "pnl": 835.03,
       "name": "prospective.beetle3089",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": false
     },
     "beckford": {
@@ -2298,7 +2298,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lumchara",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": false
     },
     "roundfaced": {
@@ -2316,7 +2316,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "mctbones",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": false
     },
     "beard.sink": {
@@ -2325,7 +2325,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "beard.sink",
-      "ts": 1796137385,
+      "ts": 1796227292,
       "boost": false
     },
     "slendie": {
@@ -2582,9 +2582,27 @@
       "name": "Daniel3089",
       "ts": 1796225475,
       "boost": false
+    },
+    "luckyjackmac": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "luckyjackmac",
+      "ts": 1796227292,
+      "boost": false
+    },
+    "frankydrose": {
+      "n": 16,
+      "w": 6,
+      "l": 10,
+      "pnl": 17.83,
+      "name": "frankydrose",
+      "ts": 1796227292,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796227131,
+  "updatedTs": 1796227292,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

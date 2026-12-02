@@ -4049,7 +4049,20 @@
       "game": "Ponchet vs Kostovic",
       "label": "Jessika Ponchet",
       "league": "Tennis"
+    },
+    "luckyjackmac|KXEPLGAME-26DEC02BREARS-ARS|No": {
+      "capper": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
+      "side": "No",
+      "price": 0.52,
+      "startTs": 1796253300,
+      "firstTs": 1796227292,
+      "combo": false,
+      "status": "open",
+      "game": "Brentford vs Arsenal",
+      "label": "Arsenal",
+      "league": "Soccer"
     }
   },
-  "updatedTs": 1796227131
+  "updatedTs": 1796227292
 }

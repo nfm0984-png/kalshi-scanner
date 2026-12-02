@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 7:58 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 8:01 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10733,6 +10733,27 @@
       "status": "loss",
       "result": "no",
       "settledAt": "Wed Dec 2 \u00b7 7:58 AM PT"
+    },
+    {
+      "id": "luckyjackmac|KXEPLGAME-26DEC02BREARS-ARS|No",
+      "nickname": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
+      "eventTicker": "KXEPLGAME-26DEC02BREARS",
+      "game": "Brentford vs Arsenal",
+      "backing": "Arsenal",
+      "yesNo": "No",
+      "entry": 0.51,
+      "price": 0.52,
+      "cost": 2040.0,
+      "contracts": 4000.0,
+      "startTs": 1796253300,
+      "league": "Soccer",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 8:01 AM PT",
+      "recordedTs": 1796227292,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."
