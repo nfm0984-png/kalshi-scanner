@@ -121,7 +121,7 @@
   },
   "KXEPLGAME-26DEC02BREARS-ARS|No": {
     "peak": 0.53,
-    "last": 0.53,
+    "last": 0.51,
     "ts": 1796240008
   },
   "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL|Yes": {
@@ -147,6 +147,11 @@
   "KXITFMATCH-26DEC02CARHOR-CAR|Yes": {
     "peak": 0.71,
     "last": 0.71,
+    "ts": 1796240008
+  },
+  "KXEPLGAME-26DEC02CFCCRY-CFC|No": {
+    "peak": 0.47,
+    "last": 0.47,
     "ts": 1796240008
   }
 }

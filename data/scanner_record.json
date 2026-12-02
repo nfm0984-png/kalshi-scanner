@@ -4154,7 +4154,20 @@
       "game": "Manchester City vs Leeds United",
       "label": "Manchester City",
       "league": "Soccer"
+    },
+    "luckyjackmac|KXEPLGAME-26DEC02CFCCRY-CFC|No": {
+      "capper": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "side": "No",
+      "price": 0.48,
+      "startTs": 1796250600,
+      "firstTs": 1796241572,
+      "combo": false,
+      "status": "open",
+      "game": "Chelsea vs Crystal Palace",
+      "label": "Chelsea",
+      "league": "Soccer"
     }
   },
-  "updatedTs": 1796240008
+  "updatedTs": 1796241572
 }

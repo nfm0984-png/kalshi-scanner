@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 11:33 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:59 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10793,9 +10793,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
       "recordedTs": 1796238190,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 11:59 AM PT"
     },
     {
       "id": "Muffat00|KXITFMATCH-26DEC02CARHOR-CAR|Yes",
@@ -10835,6 +10835,27 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 11:33 AM PT",
       "recordedTs": 1796240008,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "luckyjackmac|KXEPLGAME-26DEC02CFCCRY-CFC|No",
+      "nickname": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "eventTicker": "KXEPLGAME-26DEC02CFCCRY",
+      "game": "Chelsea vs Crystal Palace",
+      "backing": "Chelsea",
+      "yesNo": "No",
+      "entry": 0.4579,
+      "price": 0.48,
+      "cost": 1831.68,
+      "contracts": 4000.0,
+      "startTs": 1796250600,
+      "league": "Soccer",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 11:59 AM PT",
+      "recordedTs": 1796241572,
       "status": "open",
       "result": null,
       "settledAt": null
