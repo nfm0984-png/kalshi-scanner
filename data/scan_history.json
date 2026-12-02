@@ -1,6 +1,29 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 10:32 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
   "scans": [
+    {
+      "ts": 1796238190,
+      "at": "Wed Dec 2 \u00b7 11:03 AM PT",
+      "names": 598,
+      "newFollows": [
+        "tail.hell"
+      ],
+      "followed": 199,
+      "target": 300,
+      "openPicks": 10,
+      "ids": [
+        "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL|Yes",
+        "KXLALIGAGAME-26DEC02RSORMA-RMA|No",
+        "KXLALIGATOTAL-26DEC02RSORMA-3|No",
+        "KXEPLGAME-26DEC02MCILEE-MCI|Yes",
+        "KXMVECROSSCATEGORY-S2026L3DZVCBFE6XMNKHW-EBHU3XO4V|Yes",
+        "KXEPLGAME-26DEC02BREARS-ARS|No",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796236372,
       "at": "Wed Dec 2 \u00b7 10:32 AM PT",
@@ -1002,29 +1025,6 @@
         "KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
         "KXMLBNEXTTEAM-26JCHISHOLM13-TOR|Yes",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1795977876,
-      "at": "Sun Nov 29 \u00b7 10:44 AM PT",
-      "names": 436,
-      "newFollows": [],
-      "followed": 137,
-      "target": 200,
-      "openPicks": 10,
-      "ids": [
-        "KXMVECROSSCATEGORY-S2026NX2EKIPXEYLN2ANS-GBW7OAIB5|Yes",
-        "KXMVECROSSCATEGORY0-S2026GUYL6OSE46BRFGLN-GTJ47W5ML|Yes",
-        "KXNFLGAME-26NOV29BALHOU-BAL|Yes",
-        "KXNFLSPREAD-26NOV29NOCIN-CIN11|No",
-        "KXCZEFLGAME-26NOV29FCZSPA-SPA|Yes",
-        "KXHNLGAME-26NOV29HAJRUD-HAJ|Yes",
-        "KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
         "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]
     }

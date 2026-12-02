@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 10:32 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10772,6 +10772,27 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 10:26 AM PT",
       "recordedTs": 1796235984,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "luckyjackmac|KXLALIGAGAME-26DEC02RSORMA-RMA|No",
+      "nickname": "luckyjackmac",
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "eventTicker": "KXLALIGAGAME-26DEC02RSORMA",
+      "game": "Real Sociedad vs Real Madrid",
+      "backing": "Real Madrid",
+      "yesNo": "No",
+      "entry": 0.3431,
+      "price": 0.38,
+      "cost": 1372.29,
+      "contracts": 4000.0,
+      "startTs": 1796245200,
+      "league": "Soccer",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
+      "recordedTs": 1796238190,
       "status": "open",
       "result": null,
       "settledAt": null

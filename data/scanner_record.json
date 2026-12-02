@@ -4076,7 +4076,59 @@
       "game": "Villanueva vs Janvier",
       "label": "Gonzalo Villanueva",
       "league": "Tennis"
+    },
+    "luckyjackmac|KXLALIGAGAME-26DEC02RSORMA-RMA|No": {
+      "capper": "luckyjackmac",
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "side": "No",
+      "price": 0.38,
+      "startTs": 1796245200,
+      "firstTs": 1796238190,
+      "combo": false,
+      "status": "open",
+      "game": "Real Sociedad vs Real Madrid",
+      "label": "Real Madrid",
+      "league": "Soccer"
+    },
+    "trick|KXLALIGATOTAL-26DEC02RSORMA-3|No": {
+      "capper": "trick",
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-3",
+      "side": "No",
+      "price": 0.5,
+      "startTs": 1796248800,
+      "firstTs": 1796238190,
+      "combo": false,
+      "status": "open",
+      "game": "Real Sociedad vs Real Madrid: Total Goals",
+      "label": "Over 2.5 goals scored",
+      "league": "Soccer"
+    },
+    "trick|KXEPLGAME-26DEC02MCILEE-MCI|Yes": {
+      "capper": "trick",
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "side": "Yes",
+      "price": 0.62,
+      "startTs": 1796250600,
+      "firstTs": 1796238190,
+      "combo": false,
+      "status": "open",
+      "game": "Manchester City vs Leeds United",
+      "label": "Manchester City",
+      "league": "Soccer"
+    },
+    "trick|KXMVECROSSCATEGORY-S2026L3DZVCBFE6XMNKHW-EBHU3XO4V|Yes": {
+      "capper": "trick",
+      "ticker": "KXMVECROSSCATEGORY-S2026L3DZVCBFE6XMNKHW-EBHU3XO4V",
+      "side": "Yes",
+      "price": 0.47,
+      "startTs": 1796250600,
+      "firstTs": 1796238190,
+      "combo": true,
+      "status": "open",
+      "game": "Liverpool vs Sunderland",
+      "label": "yes Liverpool,yes Manchester City",
+      "league": "Soccer"
     }
   },
-  "updatedTs": 1796236372
+  "updatedTs": 1796238190
 }

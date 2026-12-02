@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1796237461,
-  "updatedAt": "Wed Dec 2 \u00b7 10:51 AM PT",
+  "ts": 1796239190,
+  "updatedAt": "Wed Dec 2 \u00b7 11:19 AM PT",
   "picks": [
     {
       "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
@@ -10,6 +10,42 @@
       "game": "Villanueva vs Janvier",
       "startTs": 1796238600,
       "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "No",
+      "side": "Real Madrid",
+      "game": "Real Sociedad vs Real Madrid",
+      "startTs": 1796245200,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-3",
+      "yesNo": "No",
+      "side": "Over 2.5 goals scored",
+      "game": "Real Sociedad vs Real Madrid: Total Goals",
+      "startTs": 1796248800,
+      "bt": "Totals",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City",
+      "game": "Manchester City vs Leeds United",
+      "startTs": 1796250600,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026L3DZVCBFE6XMNKHW-EBHU3XO4V",
+      "yesNo": "Yes",
+      "side": "yes Liverpool,yes Manchester City \u00b7 2-leg combo",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796250600,
+      "bt": "Combo",
       "n": 1
     },
     {
