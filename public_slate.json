@@ -1,8 +1,17 @@
 {
   "source": "kalshi",
-  "ts": 1796222883,
-  "updatedAt": "Wed Dec 2 \u00b7 6:48 AM PT",
+  "ts": 1796224596,
+  "updatedAt": "Wed Dec 2 \u00b7 7:16 AM PT",
   "picks": [
+    {
+      "ticker": "KXITFMATCH-26DEC02THINOR-NOR",
+      "yesNo": "Yes",
+      "side": "Isaac Nortey",
+      "game": "Thies vs Nortey",
+      "startTs": 1796221800,
+      "bt": "Moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-JVST",
       "yesNo": "Yes",

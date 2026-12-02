@@ -1,6 +1,6 @@
 {
   "tag": "Best Cappers",
-  "updatedAt": "Wed Dec 2 \u00b7 6:30 AM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:01 AM PT",
   "target": 300,
   "note": "Best Cappers is a rotating top 300 of good official Kalshi projected-PnL leaderboard cappers whose public trades can be tracked, official all-time profit is positive, and they have no losing reconstructed record. Each full scan reranks by performance (veteran Wilson record, recent form, then official PnL) and keeps the top of the list. Manual pins stay. If a board fetch fails, the last list is kept. Leaderboard earners with no public trades go to Watching. doNotPin still blocks current losers; names who later pass the good-only gate can re-enter.",
   "doNotPin": [
@@ -307,6 +307,12 @@
       "addedAt": "2026-11-29"
     },
     {
+      "nickname": "thefast65",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
+    },
+    {
       "nickname": "HolmesWand",
       "tag": "Best Cappers",
       "source": "auto-winning",
@@ -341,6 +347,12 @@
       "tag": "Best Cappers",
       "source": "auto-winning",
       "addedAt": "2026-11-23"
+    },
+    {
+      "nickname": "sign.fact",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
     },
     {
       "nickname": "grooy",
@@ -709,10 +721,10 @@
       "addedAt": "2026-12-02"
     },
     {
-      "nickname": "mahimahi",
+      "nickname": "emji.emji",
       "tag": "Best Cappers",
       "source": "auto-winning",
-      "addedAt": "2026-11-30"
+      "addedAt": "2026-12-01"
     },
     {
       "nickname": "Bobbyoracle",
@@ -727,10 +739,16 @@
       "addedAt": "2026-12-01"
     },
     {
-      "nickname": "emji.emji",
+      "nickname": "mahimahi",
       "tag": "Best Cappers",
       "source": "auto-winning",
-      "addedAt": "2026-12-01"
+      "addedAt": "2026-11-30"
+    },
+    {
+      "nickname": "kafrench",
+      "tag": "Best Cappers",
+      "source": "auto-winning",
+      "addedAt": "2026-12-02"
     },
     {
       "nickname": "HaileyApodaca",
@@ -1196,12 +1214,14 @@
     "714Smith",
     "sgmb49",
     "unfair.mackerel0621",
+    "thefast65",
     "HolmesWand",
     "CMasters3",
     "saulgoedman",
     "MaxriskCPA",
     "chosen.bovid",
     "gap.sauce",
+    "sign.fact",
     "grooy",
     "direct.cottontail0920",
     "cheery.panda7511",
@@ -1263,10 +1283,11 @@
     "clintmyers",
     "empiremaker70",
     "Gokuuu1",
-    "mahimahi",
+    "emji.emji",
     "Bobbyoracle",
     "mctbones",
-    "emji.emji",
+    "mahimahi",
+    "kafrench",
     "HaileyApodaca",
     "SeanLikesRice",
     "davethebabe",

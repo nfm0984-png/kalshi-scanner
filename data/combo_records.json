@@ -51,7 +51,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "loyal.lion9691",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "workertrader": {
@@ -368,7 +368,7 @@
       "l": 1,
       "pnl": 13.4,
       "name": "bdadams",
-      "ts": 1796092525,
+      "ts": 1796223661,
       "boost": false
     },
     "mild.fire": {
@@ -377,7 +377,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "mild.fire",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "lebronthanos": {
@@ -396,7 +396,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "d.palombo",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "drib": {
@@ -671,7 +671,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "empiremaker70",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "confubae": {
@@ -718,7 +718,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "firm.tip",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "clintmyers": {
@@ -1328,7 +1328,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "SeanLikesRice",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "truewonder": {
@@ -1643,16 +1643,16 @@
       "l": 1,
       "pnl": -2.69,
       "name": "Thatcbrboi",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "puglifemrbutters": {
-      "n": 601,
-      "w": 389,
-      "l": 212,
-      "pnl": -743.51,
+      "n": 610,
+      "w": 386,
+      "l": 224,
+      "pnl": -815.7,
       "name": "puglifemrbutters",
-      "ts": 1796101019,
+      "ts": 1796223661,
       "boost": false
     },
     "prospective.beetle3089": {
@@ -2546,9 +2546,36 @@
       "name": "wpzstj23",
       "ts": 1796221838,
       "boost": false
+    },
+    "thefast65": {
+      "n": 34,
+      "w": 12,
+      "l": 22,
+      "pnl": 17.43,
+      "name": "thefast65",
+      "ts": 1796223661,
+      "boost": true
+    },
+    "sign.fact": {
+      "n": 8,
+      "w": 3,
+      "l": 5,
+      "pnl": -35.63,
+      "name": "sign.fact",
+      "ts": 1796223661,
+      "boost": false
+    },
+    "kafrench": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": 19.08,
+      "name": "kafrench",
+      "ts": 1796223661,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796221838,
+  "updatedTs": 1796223661,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
