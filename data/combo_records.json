@@ -2943,9 +2943,18 @@
       "name": "bigcornbread94",
       "ts": 1796252737,
       "boost": false
+    },
+    "buckeyeguy24": {
+      "n": 47,
+      "w": 30,
+      "l": 17,
+      "pnl": 7890.77,
+      "name": "Buckeyeguy24",
+      "ts": 1796254553,
+      "boost": true
     }
   },
   "minN": 30,
-  "updatedTs": 1796255084,
+  "updatedTs": 1796254553,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
