@@ -387,7 +387,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lebronthanos",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "d.palombo": {
@@ -545,7 +545,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "deadpoet086",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "beaudane": {
@@ -554,7 +554,7 @@
       "l": 32,
       "pnl": 0.4,
       "name": "beaudane",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": true
     },
     "absolute.turtle7508": {
@@ -662,7 +662,7 @@
       "l": 4,
       "pnl": 38.78,
       "name": "bird.pointer",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "empiremaker70": {
@@ -736,7 +736,7 @@
       "l": 0,
       "pnl": 1.01,
       "name": "djm975",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "chasingunits": {
@@ -984,7 +984,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dry.elk1499",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "eatingworms": {
@@ -993,7 +993,7 @@
       "l": 1,
       "pnl": 42.4,
       "name": "Eatingworms",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "due.clay": {
@@ -1382,7 +1382,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "calm.lizard1107",
-      "ts": 1796145432,
+      "ts": 1796229108,
       "boost": false
     },
     "mauricioheredia": {
@@ -1670,16 +1670,16 @@
       "l": 2,
       "pnl": -11.76,
       "name": "beckford",
-      "ts": 1796140629,
+      "ts": 1796229108,
       "boost": false
     },
     "dougiediggs": {
-      "n": 27,
-      "w": 12,
+      "n": 28,
+      "w": 13,
       "l": 15,
-      "pnl": -797.75,
+      "pnl": -291.38,
       "name": "DougieDiggs",
-      "ts": 1796145432,
+      "ts": 1796229108,
       "boost": false
     },
     "worthwhile.platypus1457": {
@@ -2600,9 +2600,27 @@
       "name": "frankydrose",
       "ts": 1796227292,
       "boost": false
+    },
+    "xziggyx": {
+      "n": 7,
+      "w": 2,
+      "l": 5,
+      "pnl": 46.13,
+      "name": "XZiggyX",
+      "ts": 1796229108,
+      "boost": false
+    },
+    "rileystaz": {
+      "n": 12,
+      "w": 3,
+      "l": 9,
+      "pnl": 1187.79,
+      "name": "rileystaz",
+      "ts": 1796229108,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796227292,
+  "updatedTs": 1796229108,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
