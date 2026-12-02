@@ -60,7 +60,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "WorkerTrader",
-      "ts": 1796137385,
+      "ts": 1796227131,
       "boost": false
     },
     "profitprofet": {
@@ -460,7 +460,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "kevin702",
-      "ts": 1796109348,
+      "ts": 1796227131,
       "boost": false
     },
     "bwmarkets": {
@@ -2585,6 +2585,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796225475,
+  "updatedTs": 1796227131,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
