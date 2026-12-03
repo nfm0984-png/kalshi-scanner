@@ -1,201 +1,91 @@
 {
-  "date": "2026-12-01",
-  "label": "Tue Dec 1, 2026 PT",
-  "updatedAt": "Wed Dec 2 \u00b7 7:49 AM PT",
+  "date": "2026-12-02",
+  "label": "Wed Dec 2, 2026 PT",
+  "updatedAt": "Thu Dec 3 \u00b7 8:03 AM PT",
   "w": 8,
-  "l": 1,
-  "pending": 1,
-  "pnl": 1.97,
+  "l": 12,
+  "pending": 0,
+  "pnl": -7.79,
   "pnlNote": "Flat $1 at the first shown price \u00b7 unique contracts only",
   "hiddenSplits": 0,
   "breakdown": [
     {
-      "w": 8,
-      "l": 1,
-      "pending": 1,
-      "pnl": 1.97,
-      "n": 10,
+      "w": 1,
+      "l": 0,
+      "pending": 0,
+      "pnl": 0.61,
+      "n": 1,
+      "label": "2+ agree"
+    },
+    {
+      "w": 7,
+      "l": 12,
+      "pending": 0,
+      "pnl": -8.4,
+      "n": 19,
       "label": "Single capper"
     },
     {
-      "w": 8,
-      "l": 1,
-      "pending": 1,
-      "pnl": 1.97,
-      "n": 10,
+      "w": 7,
+      "l": 10,
+      "pending": 0,
+      "pnl": -6.92,
+      "n": 17,
       "label": "Singles"
     },
     {
       "w": 1,
-      "l": 1,
-      "pending": 1,
-      "pnl": 0.08,
+      "l": 2,
+      "pending": 0,
+      "pnl": -0.87,
       "n": 3,
+      "label": "Combos"
+    },
+    {
+      "w": 1,
+      "l": 10,
+      "pending": 0,
+      "pnl": -8.87,
+      "n": 11,
       "label": "Underdogs (\u22652.0x)"
     },
     {
-      "w": 5,
-      "l": 0,
+      "w": 7,
+      "l": 2,
       "pending": 0,
-      "pnl": 1.89,
-      "n": 5,
+      "pnl": 1.08,
+      "n": 9,
       "label": "Favorites (<2.0x)"
     }
   ],
   "picks": [
     {
-      "capper": "lot.set",
-      "ticker": "KXITFMATCH-26DEC01SODREN-SOD",
+      "capper": "PrettyFlacko42",
+      "ticker": "KXITFWMATCH-26DEC02KAPLIN-LIN",
       "side": "YES",
       "combo": false,
-      "price": 0.54,
-      "payout": 1.85,
-      "startTs": 1796122800,
-      "label": "Saheb Sodhi",
-      "result": "W",
-      "pnl": 0.85,
+      "price": 0.57,
+      "payout": 1.75,
+      "startTs": 1796212800,
+      "label": "Fang An Lin",
+      "result": "L",
+      "pnl": -1.0,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "lot.set"
+        "PrettyFlacko42"
       ],
-      "capperNote": "lot.set"
-    },
-    {
-      "capper": "ippeiarbs",
-      "ticker": "KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG",
-      "side": "YES",
-      "combo": false,
-      "price": 0.99,
-      "payout": 1.01,
-      "startTs": 1796137200,
-      "label": "Stays with New York G or Retires",
-      "result": "W",
-      "pnl": 0.01,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ippeiarbs"
-      ],
-      "capperNote": "ippeiarbs"
-    },
-    {
-      "capper": "ippeiarbs",
-      "ticker": "KXNFLNEXTTEAM-26BTHOMAS7-JAC",
-      "side": "YES",
-      "combo": false,
-      "price": 0.99,
-      "payout": 1.01,
-      "startTs": 1796137200,
-      "label": "Jacksonville",
-      "result": "W",
-      "pnl": 0.01,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "ippeiarbs"
-      ],
-      "capperNote": "ippeiarbs"
-    },
-    {
-      "capper": "ippeiarbs",
-      "ticker": "KXCOACHOUTMLB-26DEC01-TVIT",
-      "side": "NO",
-      "combo": false,
-      "price": 1.0,
-      "payout": null,
-      "startTs": 1796137200,
-      "label": "Tony Vitello",
-      "result": "W",
-      "pnl": null,
-      "yesNo": "NO",
-      "agree": 1,
-      "cappers": [
-        "ippeiarbs"
-      ],
-      "capperNote": "ippeiarbs"
-    },
-    {
-      "capper": "ippeiarbs",
-      "ticker": "KXCOACHOUTMLB-26DEC01-MQUA",
-      "side": "NO",
-      "combo": false,
-      "price": 1.0,
-      "payout": null,
-      "startTs": 1796137200,
-      "label": "Matt Quatraro",
-      "result": "W",
-      "pnl": null,
-      "yesNo": "NO",
-      "agree": 1,
-      "cappers": [
-        "ippeiarbs"
-      ],
-      "capperNote": "ippeiarbs"
-    },
-    {
-      "capper": "jackivouce",
-      "ticker": "KXNEXTTEAMNFL-26ARODGERS8-PIT",
-      "side": "NO",
-      "combo": false,
-      "price": 0.645,
-      "payout": 1.55,
-      "startTs": 1796137200,
-      "label": "Pittsburgh",
-      "result": "W",
-      "pnl": 0.55,
-      "yesNo": "NO",
-      "agree": 1,
-      "cappers": [
-        "jackivouce"
-      ],
-      "capperNote": "jackivouce"
-    },
-    {
-      "capper": "basquetipster",
-      "ticker": "KXITFMATCH-26DEC01BORHAS-HAS",
-      "side": "NO",
-      "combo": false,
-      "price": 0.39,
-      "payout": 2.56,
-      "startTs": 1796151600,
-      "label": "Jordan Hasson",
-      "result": "pending",
-      "pnl": null,
-      "yesNo": "NO",
-      "agree": 1,
-      "cappers": [
-        "basquetipster"
-      ],
-      "capperNote": "basquetipster"
-    },
-    {
-      "capper": "jeffpaulIA",
-      "ticker": "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA",
-      "side": "YES",
-      "combo": false,
-      "price": 0.48,
-      "payout": 2.08,
-      "startTs": 1796169600,
-      "label": "Iowa",
-      "result": "W",
-      "pnl": 1.08,
-      "yesNo": "YES",
-      "agree": 1,
-      "cappers": [
-        "jeffpaulIA"
-      ],
-      "capperNote": "jeffpaulIA"
+      "capperNote": "PrettyFlacko42"
     },
     {
       "capper": "worthwhile.platypus1457",
-      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI7",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PONKOS-PON",
       "side": "YES",
       "combo": false,
-      "price": 0.46,
-      "payout": 2.17,
-      "startTs": 1796169600,
-      "label": "Philadelphia wins by over 6.5 points",
+      "price": 0.16,
+      "payout": 6.25,
+      "startTs": 1796227200,
+      "label": "Jessika Ponchet",
       "result": "L",
       "pnl": -1.0,
       "yesNo": "YES",
@@ -206,34 +96,332 @@
       "capperNote": "worthwhile.platypus1457"
     },
     {
-      "capper": "PrettyFlacko42",
-      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "capper": "Muffat00",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
       "side": "YES",
       "combo": false,
-      "price": 0.68,
-      "payout": 1.47,
-      "startTs": 1796175000,
-      "label": "Houston",
+      "price": 0.61,
+      "payout": 1.64,
+      "startTs": 1796238600,
+      "label": "Gonzalo Villanueva",
       "result": "W",
-      "pnl": 0.47,
+      "pnl": 0.64,
       "yesNo": "YES",
       "agree": 1,
       "cappers": [
-        "PrettyFlacko42"
+        "Muffat00"
       ],
-      "capperNote": "PrettyFlacko42"
+      "capperNote": "Muffat00"
+    },
+    {
+      "capper": "luckyjackmac",
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "side": "NO",
+      "combo": false,
+      "price": 0.38,
+      "payout": 2.63,
+      "startTs": 1796245200,
+      "label": "Real Madrid",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "luckyjackmac"
+      ],
+      "capperNote": "luckyjackmac"
+    },
+    {
+      "capper": "trick",
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-3",
+      "side": "NO",
+      "combo": false,
+      "price": 0.5,
+      "payout": 2.0,
+      "startTs": 1796248800,
+      "label": "Over 2.5 goals scored",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "trick"
+      ],
+      "capperNote": "trick"
+    },
+    {
+      "capper": "Muffat00",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
+      "side": "YES",
+      "combo": false,
+      "price": 0.83,
+      "payout": 1.2,
+      "startTs": 1796249400,
+      "label": "Elena Pridankina",
+      "result": "W",
+      "pnl": 0.2,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "Muffat00"
+      ],
+      "capperNote": "Muffat00"
+    },
+    {
+      "capper": "trick",
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "side": "YES",
+      "combo": false,
+      "price": 0.62,
+      "payout": 1.61,
+      "startTs": 1796250600,
+      "label": "Manchester City",
+      "result": "W",
+      "pnl": 0.61,
+      "yesNo": "YES",
+      "agree": 2,
+      "cappers": [
+        "trick",
+        "compatible.tiger5576"
+      ],
+      "capperNote": "2 cappers"
+    },
+    {
+      "capper": "Muffat00",
+      "ticker": "KXITFMATCH-26DEC02CARHOR-CAR",
+      "side": "YES",
+      "combo": false,
+      "price": 0.74,
+      "payout": 1.35,
+      "startTs": 1796250600,
+      "label": "Mateo Carballo",
+      "result": "W",
+      "pnl": 0.35,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "Muffat00"
+      ],
+      "capperNote": "Muffat00"
+    },
+    {
+      "capper": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "side": "NO",
+      "combo": false,
+      "price": 0.48,
+      "payout": 2.08,
+      "startTs": 1796250600,
+      "label": "Chelsea",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "luckyjackmac"
+      ],
+      "capperNote": "luckyjackmac"
+    },
+    {
+      "capper": "trick",
+      "ticker": "KXMVECROSSCATEGORY-S2026L3DZVCBFE6XMNKHW-EBHU3XO4V",
+      "side": "YES",
+      "combo": true,
+      "price": 0.47,
+      "payout": 2.13,
+      "startTs": 1796250600,
+      "label": "yes Liverpool,yes Manchester City",
+      "result": "W",
+      "pnl": 1.13,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "trick"
+      ],
+      "capperNote": "trick"
+    },
+    {
+      "capper": "Crizzim",
+      "ticker": "KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV",
+      "side": "YES",
+      "combo": true,
+      "price": 0.41,
+      "payout": 2.44,
+      "startTs": 1796253300,
+      "label": "yes Arsenal,yes Newcastle,yes Barcelona",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "Crizzim"
+      ],
+      "capperNote": "Crizzim"
+    },
+    {
+      "capper": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
+      "side": "NO",
+      "combo": false,
+      "price": 0.52,
+      "payout": 1.92,
+      "startTs": 1796253300,
+      "label": "Arsenal",
+      "result": "W",
+      "pnl": 0.92,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "luckyjackmac"
+      ],
+      "capperNote": "luckyjackmac"
+    },
+    {
+      "capper": "luckyjackmac",
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
+      "side": "NO",
+      "combo": false,
+      "price": 0.39,
+      "payout": 2.56,
+      "startTs": 1796253300,
+      "label": "Newcastle",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "luckyjackmac"
+      ],
+      "capperNote": "luckyjackmac"
+    },
+    {
+      "capper": "DTWD",
+      "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
+      "side": "YES",
+      "combo": true,
+      "price": 0.126,
+      "payout": 7.94,
+      "startTs": 1796254200,
+      "label": "no Michigan St. wins by over 8.5 points,yes USC wins by over 14.5 points,yes Over 160.5 points",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "DTWD"
+      ],
+      "capperNote": "DTWD"
+    },
+    {
+      "capper": "luckyjackmac",
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "side": "NO",
+      "combo": false,
+      "price": 0.19,
+      "payout": 5.26,
+      "startTs": 1796254200,
+      "label": "Barcelona",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "luckyjackmac"
+      ],
+      "capperNote": "luckyjackmac"
+    },
+    {
+      "capper": "Muffat00",
+      "ticker": "KXITFWMATCH-26DEC02ELJBOH-BOH",
+      "side": "YES",
+      "combo": false,
+      "price": 0.86,
+      "payout": 1.16,
+      "startTs": 1796256487,
+      "label": "Carolina Bohrer Martins",
+      "result": "W",
+      "pnl": 0.16,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "Muffat00"
+      ],
+      "capperNote": "Muffat00"
+    },
+    {
+      "capper": "blank.cry",
+      "ticker": "KXNHLTOTAL-26DEC02PITSTL-5",
+      "side": "YES",
+      "combo": false,
+      "price": 0.83,
+      "payout": 1.2,
+      "startTs": 1796259600,
+      "label": "Over 4.5 goals scored",
+      "result": "W",
+      "pnl": 0.2,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "blank.cry"
+      ],
+      "capperNote": "blank.cry"
+    },
+    {
+      "capper": "djcheecake",
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "side": "YES",
+      "combo": false,
+      "price": 0.52,
+      "payout": 1.92,
+      "startTs": 1796259600,
+      "label": "Dallas",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "djcheecake"
+      ],
+      "capperNote": "djcheecake"
+    },
+    {
+      "capper": "reluctant.fox5394",
+      "ticker": "KXDIMAYORGAME-26DEC02CANSFE-CAN",
+      "side": "YES",
+      "combo": false,
+      "price": 0.05,
+      "payout": 20.0,
+      "startTs": 1796272200,
+      "label": "Atletico Nacional",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "YES",
+      "agree": 1,
+      "cappers": [
+        "reluctant.fox5394"
+      ],
+      "capperNote": "reluctant.fox5394"
+    },
+    {
+      "capper": "reluctant.fox5394",
+      "ticker": "KXDIMAYORGAME-26DEC02CANSFE-TIE",
+      "side": "NO",
+      "combo": false,
+      "price": 0.1,
+      "payout": 10.0,
+      "startTs": 1796272200,
+      "label": "Tie",
+      "result": "L",
+      "pnl": -1.0,
+      "yesNo": "NO",
+      "agree": 1,
+      "cappers": [
+        "reluctant.fox5394"
+      ],
+      "capperNote": "reluctant.fox5394"
     }
   ],
   "history": [
-    {
-      "date": "2026-11-25",
-      "label": "Wed Nov 25, 2026 PT",
-      "w": 19,
-      "l": 25,
-      "pending": 0,
-      "pnl": -13.74,
-      "n": 44
-    },
     {
       "date": "2026-11-26",
       "label": "Thu Nov 26, 2026 PT",
@@ -287,6 +475,15 @@
       "pending": 1,
       "pnl": 1.97,
       "n": 10
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Wed Dec 2, 2026 PT",
+      "w": 8,
+      "l": 12,
+      "pending": 0,
+      "pnl": -7.79,
+      "n": 20
     }
   ]
 }
