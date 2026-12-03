@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:42 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -11024,9 +11024,9 @@
       "bt": "Totals",
       "recordedAt": "Wed Dec 2 \u00b7 2:35 PM PT",
       "recordedTs": 1796250920,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 7:42 PM PT"
     },
     {
       "id": "PrettyFlacko42|KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7|Yes",
@@ -11066,9 +11066,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 4:36 PM PT",
       "recordedTs": 1796258205,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Wed Dec 2 \u00b7 7:42 PM PT"
     },
     {
       "id": "nmt23|KXNFLGAME-26DEC06BUFNE-BUF|Yes",
@@ -11108,9 +11108,9 @@
       "bt": "Spread",
       "recordedAt": "Wed Dec 2 \u00b7 5:06 PM PT",
       "recordedTs": 1796260015,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Wed Dec 2 \u00b7 7:42 PM PT"
     },
     {
       "id": "worthwhile.platypus1457|KXNFLSPREAD-26DEC03KCLAR-KC3|Yes",
@@ -11213,9 +11213,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
       "recordedTs": 1796268760,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Wed Dec 2 \u00b7 7:42 PM PT"
     },
     {
       "id": "reluctant.fox5394|KXDIMAYORGAME-26DEC02CANSFE-TIE|No",
@@ -11234,6 +11234,27 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
       "recordedTs": 1796268760,
+      "status": "loss",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 7:42 PM PT"
+    },
+    {
+      "id": "PrettyFlacko42|KXNBAGAME-26DEC02MINLAC-MIN|Yes",
+      "nickname": "PrettyFlacko42",
+      "ticker": "KXNBAGAME-26DEC02MINLAC-MIN",
+      "eventTicker": "KXNBAGAME-26DEC02MINLAC",
+      "game": "Minnesota vs Los Angeles C",
+      "backing": "Minnesota",
+      "yesNo": "Yes",
+      "entry": 0.62,
+      "price": 0.61,
+      "cost": 1748.4,
+      "contracts": 2820.0,
+      "startTs": 1796268600,
+      "league": "NBA",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 7:42 PM PT",
+      "recordedTs": 1796269360,
       "status": "open",
       "result": null,
       "settledAt": null

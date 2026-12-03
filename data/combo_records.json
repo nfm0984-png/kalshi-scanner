@@ -341,7 +341,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Dimesy",
-      "ts": 1796221838,
+      "ts": 1796269360,
       "boost": false
     },
     "whig": {
@@ -1607,7 +1607,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "drysparrow",
-      "ts": 1796221838,
+      "ts": 1796269360,
       "boost": false
     },
     "loan.jazz": {
@@ -3063,6 +3063,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796268760,
+  "updatedTs": 1796269360,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

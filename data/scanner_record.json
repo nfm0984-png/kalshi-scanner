@@ -4269,10 +4269,11 @@
       "startTs": 1796259600,
       "firstTs": 1796250920,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Pittsburgh vs St. Louis: Total Goals",
       "label": "Over 4.5 goals scored",
-      "league": "NHL"
+      "league": "NHL",
+      "gradedTs": 1796269360
     },
     "djcheecake|KXNBAGAME-26DEC02ORLDAL-DAL|Yes": {
       "capper": "djcheecake",
@@ -4282,10 +4283,11 @@
       "startTs": 1796259600,
       "firstTs": 1796258205,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Orlando vs Dallas",
       "label": "Dallas",
-      "league": "NBA"
+      "league": "NBA",
+      "gradedTs": 1796269360
     },
     "nmt23|KXNFLGAME-26DEC06BUFNE-BUF|Yes": {
       "capper": "nmt23",
@@ -4340,5 +4342,5 @@
       "league": "Sports"
     }
   },
-  "updatedTs": 1796268760
+  "updatedTs": 1796269360
 }
