@@ -1,6 +1,26 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 10:40 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:10 PM PT",
   "scans": [
+    {
+      "ts": 1796281828,
+      "at": "Wed Dec 2 \u00b7 11:10 PM PT",
+      "names": 619,
+      "newFollows": [
+        "danielb17",
+        "original.takin",
+        "LGDas"
+      ],
+      "followed": 222,
+      "target": 300,
+      "openPicks": 5,
+      "ids": [
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes",
+        "KXNFLGAME-26DEC06BUFNE-BUF|Yes"
+      ]
+    },
     {
       "ts": 1796280014,
       "at": "Wed Dec 2 \u00b7 10:40 PM PT",
@@ -983,27 +1003,6 @@
       "target": 300,
       "openPicks": 3,
       "ids": [
-        "KXNFLGAME-26NOV30CARTB-TB|No",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"
-      ]
-    },
-    {
-      "ts": 1796063167,
-      "at": "Mon Nov 30 \u00b7 10:26 AM PT",
-      "names": 486,
-      "newFollows": [
-        "CharlyG35",
-        "jealous.akita4059",
-        "mahimahi",
-        "davethebabe",
-        "straightforward.owl1649"
-      ],
-      "followed": 190,
-      "target": 300,
-      "openPicks": 4,
-      "ids": [
-        "KXATPCHALLENGERMATCH-26NOV30TENHER-HER|Yes",
         "KXNFLGAME-26NOV30CARTB-TB|No",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
         "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"

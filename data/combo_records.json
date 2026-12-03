@@ -405,7 +405,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "drib",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "watsons.burnerr": {
@@ -424,7 +424,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "milesdavis",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "bullishkirby": {
@@ -433,7 +433,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bullishkirby",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "bananastand21": {
@@ -442,7 +442,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bananastand21",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "norrisfan": {
@@ -804,12 +804,12 @@
       "boost": false
     },
     "spot.ship": {
-      "n": 11,
-      "w": 9,
+      "n": 12,
+      "w": 10,
       "l": 2,
-      "pnl": 257101.76,
+      "pnl": 314562.61,
       "name": "spot.ship",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "getabrainclown": {
@@ -838,7 +838,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "flying.hare7791",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "dant": {
@@ -876,7 +876,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "TheRealJag",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "blond.class": {
@@ -1002,7 +1002,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "due.clay",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "brope6": {
@@ -2575,12 +2575,12 @@
       "boost": false
     },
     "daniel3089": {
-      "n": 33,
-      "w": 16,
+      "n": 32,
+      "w": 15,
       "l": 17,
-      "pnl": -39.98,
+      "pnl": -47.21,
       "name": "Daniel3089",
-      "ts": 1796225475,
+      "ts": 1796281828,
       "boost": false
     },
     "luckyjackmac": {
@@ -3109,9 +3109,36 @@
       "name": "1K.ZL1",
       "ts": 1796280014,
       "boost": false
+    },
+    "danielb17": {
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "pnl": 0.87,
+      "name": "danielb17",
+      "ts": 1796281828,
+      "boost": false
+    },
+    "original.takin": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "original.takin",
+      "ts": 1796281828,
+      "boost": false
+    },
+    "lgdas": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "LGDas",
+      "ts": 1796281828,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796280014,
+  "updatedTs": 1796281828,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
