@@ -3015,9 +3015,36 @@
       "name": "luchadaddy",
       "ts": 1796258205,
       "boost": false
+    },
+    "chuckles254": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "chuckles254",
+      "ts": 1796261845,
+      "boost": false
+    },
+    "jbrooks32": {
+      "n": 12,
+      "w": 0,
+      "l": 12,
+      "pnl": -2089.53,
+      "name": "JBrooks32",
+      "ts": 1796261845,
+      "boost": false
+    },
+    "fxcj": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "fxcj",
+      "ts": 1796261845,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796262533,
+  "updatedTs": 1796261845,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

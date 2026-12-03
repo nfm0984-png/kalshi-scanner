@@ -4059,11 +4059,10 @@
       "startTs": 1796253300,
       "firstTs": 1796227292,
       "combo": false,
-      "status": "win",
+      "status": "open",
       "game": "Brentford vs Arsenal",
       "label": "Arsenal",
-      "league": "Soccer",
-      "gradedTs": 1796262533
+      "league": "Soccer"
     },
     "Muffat00|KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL|Yes": {
       "capper": "Muffat00",
@@ -4185,11 +4184,10 @@
       "startTs": 1796253300,
       "firstTs": 1796245465,
       "combo": false,
-      "status": "loss",
+      "status": "open",
       "game": "Newcastle vs Manchester United",
       "label": "Newcastle",
-      "league": "Soccer",
-      "gradedTs": 1796262533
+      "league": "Soccer"
     },
     "luckyjackmac|KXLALIGAGAME-26DEC02BARATM-BAR|No": {
       "capper": "luckyjackmac",
@@ -4226,11 +4224,10 @@
       "startTs": 1796253300,
       "firstTs": 1796247283,
       "combo": true,
-      "status": "loss",
+      "status": "open",
       "game": "Brentford vs Arsenal",
       "label": "yes Arsenal,yes Newcastle,yes Barcelona",
-      "league": "Soccer",
-      "gradedTs": 1796262533
+      "league": "Soccer"
     },
     "DTWD|KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC|Yes": {
       "capper": "DTWD",
@@ -4311,5 +4308,5 @@
       "league": "NFL"
     }
   },
-  "updatedTs": 1796262533
+  "updatedTs": 1796261845
 }
