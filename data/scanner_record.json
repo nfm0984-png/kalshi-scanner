@@ -4114,10 +4114,11 @@
       "startTs": 1796250600,
       "firstTs": 1796238190,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Manchester City vs Leeds United",
       "label": "Manchester City",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796260733
     },
     "trick|KXMVECROSSCATEGORY-S2026L3DZVCBFE6XMNKHW-EBHU3XO4V|Yes": {
       "capper": "trick",
@@ -4127,10 +4128,11 @@
       "startTs": 1796250600,
       "firstTs": 1796238190,
       "combo": true,
-      "status": "open",
+      "status": "win",
       "game": "Liverpool vs Sunderland",
       "label": "yes Liverpool,yes Manchester City",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796260733
     },
     "Muffat00|KXITFMATCH-26DEC02CARHOR-CAR|Yes": {
       "capper": "Muffat00",
@@ -4140,10 +4142,11 @@
       "startTs": 1796250600,
       "firstTs": 1796239772,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Carballo vs Hornung",
       "label": "Mateo Carballo",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796260733
     },
     "compatible.tiger5576|KXEPLGAME-26DEC02MCILEE-MCI|Yes": {
       "capper": "compatible.tiger5576",
@@ -4153,10 +4156,11 @@
       "startTs": 1796250600,
       "firstTs": 1796240008,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Manchester City vs Leeds United",
       "label": "Manchester City",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796260733
     },
     "luckyjackmac|KXEPLGAME-26DEC02CFCCRY-CFC|No": {
       "capper": "luckyjackmac",
@@ -4166,10 +4170,11 @@
       "startTs": 1796250600,
       "firstTs": 1796241572,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Chelsea vs Crystal Palace",
       "label": "Chelsea",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796260733
     },
     "luckyjackmac|KXEPLGAME-26DEC02NEWMUN-NEW|No": {
       "capper": "luckyjackmac",
@@ -4205,10 +4210,11 @@
       "startTs": 1796249400,
       "firstTs": 1796247283,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "Pridankina vs Pigato",
       "label": "Elena Pridankina",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796260733
     },
     "Crizzim|KXMVECROSSCATEGORY-S2026SAVEWEES45VJTUGR-6YIX5MDOV|Yes": {
       "capper": "Crizzim",
@@ -4287,7 +4293,20 @@
       "game": "Buffalo vs New England",
       "label": "Buffalo",
       "league": "NFL"
+    },
+    "worthwhile.platypus1457|KXNFLSPREAD-26DEC03KCLAR-KC3|Yes": {
+      "capper": "worthwhile.platypus1457",
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
+      "side": "Yes",
+      "price": 0.48,
+      "startTs": 1796346900,
+      "firstTs": 1796260733,
+      "combo": false,
+      "status": "open",
+      "game": "Kansas City vs Los Angeles R: Spread",
+      "label": "Kansas City wins by over 2.5 points",
+      "league": "NFL"
     }
   },
-  "updatedTs": 1796258205
+  "updatedTs": 1796260733
 }

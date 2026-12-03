@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 4:36 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 5:18 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -11087,6 +11087,27 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 4:36 PM PT",
       "recordedTs": 1796258205,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "worthwhile.platypus1457|KXNFLSPREAD-26DEC03KCLAR-KC3|Yes",
+      "nickname": "worthwhile.platypus1457",
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
+      "eventTicker": "KXNFLSPREAD-26DEC03KCLAR",
+      "game": "Kansas City vs Los Angeles R: Spread",
+      "backing": "Kansas City wins by over 2.5 points",
+      "yesNo": "Yes",
+      "entry": 0.48,
+      "price": 0.48,
+      "cost": 2219.04,
+      "contracts": 4623.0,
+      "startTs": 1796346900,
+      "league": "NFL",
+      "bt": "Spread",
+      "recordedAt": "Wed Dec 2 \u00b7 5:18 PM PT",
+      "recordedTs": 1796260733,
       "status": "open",
       "result": null,
       "settledAt": null

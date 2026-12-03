@@ -181,17 +181,22 @@
   },
   "KXNHLTOTAL-26DEC02PITSTL-5|Yes": {
     "peak": 0.82,
-    "last": 0.82,
+    "last": 0.75,
     "ts": 1796258205
   },
   "KXNBAGAME-26DEC02ORLDAL-DAL|Yes": {
-    "peak": 0.5,
-    "last": 0.5,
+    "peak": 0.56,
+    "last": 0.56,
     "ts": 1796258205
   },
   "KXNFLGAME-26DEC06BUFNE-BUF|Yes": {
     "peak": 0.81,
     "last": 0.81,
+    "ts": 1796258205
+  },
+  "KXNFLSPREAD-26DEC03KCLAR-KC3|Yes": {
+    "peak": 0.47,
+    "last": 0.47,
     "ts": 1796258205
   }
 }
