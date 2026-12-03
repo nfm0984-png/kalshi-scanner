@@ -4199,10 +4199,11 @@
       "startTs": 1796254200,
       "firstTs": 1796245465,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Barcelona vs Atletico",
       "label": "Barcelona",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796263658
     },
     "Muffat00|KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI|Yes": {
       "capper": "Muffat00",
@@ -4240,10 +4241,11 @@
       "startTs": 1796254200,
       "firstTs": 1796247283,
       "combo": true,
-      "status": "open",
+      "status": "loss",
       "game": "Minnesota vs Michigan St.",
       "label": "no Michigan St. wins by over 8.5 points,yes USC wins by over 14.5 points,yes Over 160.5 points",
-      "league": "NCAAB"
+      "league": "NCAAB",
+      "gradedTs": 1796263658
     },
     "Muffat00|KXITFWMATCH-26DEC02ELJBOH-BOH|Yes": {
       "capper": "Muffat00",
@@ -4311,5 +4313,5 @@
       "league": "NFL"
     }
   },
-  "updatedTs": 1796263137
+  "updatedTs": 1796263658
 }

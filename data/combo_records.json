@@ -15,7 +15,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "uuqoo",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "bama0037": {
@@ -24,16 +24,16 @@
       "l": 0,
       "pnl": 0.0,
       "name": "bama0037",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "jackivouce": {
       "n": 2999,
       "w": 2949,
       "l": 50,
-      "pnl": 20034.0,
+      "pnl": 20002.28,
       "name": "jackivouce",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": true
     },
     "autofade": {
@@ -286,7 +286,7 @@
       "l": 18,
       "pnl": -13.46,
       "name": "coolness77",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "muffat00": {
@@ -323,7 +323,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "tru3f0rmr",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "kelab": {
@@ -332,7 +332,7 @@
       "l": 2,
       "pnl": -11.69,
       "name": "kelab",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "dimesy": {
@@ -1020,7 +1020,7 @@
       "l": 1,
       "pnl": -5.47,
       "name": "conventional.dove4438",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "captainamerica.": {
@@ -1404,12 +1404,12 @@
       "boost": false
     },
     "dtwd": {
-      "n": 20,
+      "n": 21,
       "w": 6,
-      "l": 14,
-      "pnl": 9852.97,
+      "l": 15,
+      "pnl": 8373.39,
       "name": "DTWD",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "collective.goat1258": {
@@ -2232,7 +2232,7 @@
       "l": 7,
       "pnl": 379.45,
       "name": "moneydiet",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "preciselocks100": {
@@ -2507,7 +2507,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "wad.",
-      "ts": 1796220024,
+      "ts": 1796263658,
       "boost": false
     },
     "dc714808": {
@@ -3042,9 +3042,27 @@
       "name": "fxcj",
       "ts": 1796261845,
       "boost": false
+    },
+    "kira1089": {
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "pnl": 138.27,
+      "name": "Kira1089",
+      "ts": 1796263658,
+      "boost": false
+    },
+    "future.halibut5827": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": 12.13,
+      "name": "future.halibut5827",
+      "ts": 1796263658,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796263137,
+  "updatedTs": 1796263658,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
