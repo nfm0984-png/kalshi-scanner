@@ -1355,7 +1355,7 @@
       "l": 2,
       "pnl": 16.68,
       "name": "jmoc32",
-      "ts": 1796227292,
+      "ts": 1796306449,
       "boost": false
     },
     "tcsp.dad": {
@@ -1382,7 +1382,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "calm.lizard1107",
-      "ts": 1796229108,
+      "ts": 1796306449,
       "boost": false
     },
     "mauricioheredia": {
@@ -1661,7 +1661,7 @@
       "l": 0,
       "pnl": 835.03,
       "name": "prospective.beetle3089",
-      "ts": 1796227292,
+      "ts": 1796306449,
       "boost": false
     },
     "beckford": {
@@ -1674,12 +1674,12 @@
       "boost": false
     },
     "dougiediggs": {
-      "n": 28,
-      "w": 13,
+      "n": 29,
+      "w": 14,
       "l": 15,
-      "pnl": -291.38,
+      "pnl": 192.46,
       "name": "DougieDiggs",
-      "ts": 1796229108,
+      "ts": 1796306449,
       "boost": false
     },
     "worthwhile.platypus1457": {
@@ -2316,7 +2316,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "mctbones",
-      "ts": 1796227292,
+      "ts": 1796306449,
       "boost": false
     },
     "beard.sink": {
@@ -3163,9 +3163,72 @@
       "name": "Deiby106",
       "ts": 1796284047,
       "boost": false
+    },
+    "chosen.saluki9206": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "chosen.saluki9206",
+      "ts": 1796306449,
+      "boost": false
+    },
+    "wunder": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "wunder",
+      "ts": 1796306449,
+      "boost": false
+    },
+    "studybibleandeconomics": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "StudyBibleAndEconomics",
+      "ts": 1796306449,
+      "boost": false
+    },
+    "elgambool": {
+      "n": 18,
+      "w": 11,
+      "l": 7,
+      "pnl": 13951.06,
+      "name": "ElGambool",
+      "ts": 1796306449,
+      "boost": false
+    },
+    "eaglehack": {
+      "n": 34,
+      "w": 18,
+      "l": 16,
+      "pnl": 130.46,
+      "name": "eaglehack",
+      "ts": 1796306449,
+      "boost": true
+    },
+    "xhewyp": {
+      "n": 34,
+      "w": 11,
+      "l": 23,
+      "pnl": 28.61,
+      "name": "XhewyP",
+      "ts": 1796306449,
+      "boost": true
+    },
+    "blushing.dingo5447": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "blushing.dingo5447",
+      "ts": 1796306449,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796284047,
+  "updatedTs": 1796306449,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
