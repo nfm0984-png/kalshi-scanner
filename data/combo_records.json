@@ -368,7 +368,7 @@
       "l": 1,
       "pnl": 13.4,
       "name": "bdadams",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "mild.fire": {
@@ -377,7 +377,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "mild.fire",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "lebronthanos": {
@@ -396,7 +396,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "d.palombo",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "drib": {
@@ -671,7 +671,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "empiremaker70",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "confubae": {
@@ -718,7 +718,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "firm.tip",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "clintmyers": {
@@ -1328,7 +1328,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "SeanLikesRice",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "truewonder": {
@@ -1643,7 +1643,7 @@
       "l": 1,
       "pnl": -2.69,
       "name": "Thatcbrboi",
-      "ts": 1796223661,
+      "ts": 1796280014,
       "boost": false
     },
     "puglifemrbutters": {
@@ -3060,9 +3060,58 @@
       "name": "future.halibut5827",
       "ts": 1796263658,
       "boost": false
+    },
+    "noahwinsbets": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "noahwinsbets",
+      "ts": 1796280014,
+      "boost": false
+    },
+    "attentive.bobcat3279": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "attentive.bobcat3279",
+      "ts": 1796280014,
+      "boost": false
+    },
+    "kblends": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "Kblends",
+      "ts": 1796280014,
+      "boost": false
+    },
+    "brendab517": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "BrendaB517",
+      "ts": 1796280014,
+      "boost": false
+    },
+    "1k.zl1": {
+      "hidden": true,
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "1K.ZL1",
+      "ts": 1796280014,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796278080,
+  "updatedTs": 1796280014,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

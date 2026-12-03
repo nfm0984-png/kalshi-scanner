@@ -1,53 +1,8 @@
 {
   "source": "kalshi",
-  "ts": 1796264913,
-  "updatedAt": "Wed Dec 2 \u00b7 6:28 PM PT",
+  "ts": 1796281481,
+  "updatedAt": "Wed Dec 2 \u00b7 11:04 PM PT",
   "picks": [
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7",
-      "yesNo": "Yes",
-      "side": "yes Daniss Jenkins: 20+,no Kel'el Ware: 30+,no Precious Achiuwa: 20+ \u00b7 3-leg combo",
-      "game": "Memphis vs Detroit",
-      "startTs": 1796256000,
-      "bt": "Combo",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Dallas",
-      "game": "Orlando vs Dallas",
-      "startTs": 1796259600,
-      "bt": "Moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02ORLDAL-DAL2",
-      "yesNo": "Yes",
-      "side": "Dallas wins by over 1.5 points",
-      "game": "Orlando vs Dallas: Spread",
-      "startTs": 1796259600,
-      "bt": "Spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC02PITSTL-5",
-      "yesNo": "Yes",
-      "side": "Over 4.5 goals scored",
-      "game": "Pittsburgh vs St. Louis: Total Goals",
-      "startTs": 1796259600,
-      "bt": "Totals",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
-      "yesNo": "Yes",
-      "side": "Kansas City wins by over 2.5 points",
-      "game": "Kansas City vs Los Angeles R: Spread",
-      "startTs": 1796346900,
-      "bt": "Spread",
-      "n": 1
-    },
     {
       "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-JVST",
       "yesNo": "Yes",
