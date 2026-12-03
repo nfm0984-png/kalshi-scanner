@@ -709,7 +709,7 @@
       "l": 1,
       "pnl": 68.91,
       "name": "classic.toucan",
-      "ts": 1796221838,
+      "ts": 1796268161,
       "boost": false
     },
     "firm.tip": {
@@ -1102,7 +1102,7 @@
       "l": 17,
       "pnl": 9293.35,
       "name": "direct.cottontail0920",
-      "ts": 1796221838,
+      "ts": 1796268161,
       "boost": true
     },
     "alphap": {
@@ -3063,6 +3063,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796267561,
+  "updatedTs": 1796268161,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
