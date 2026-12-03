@@ -51,7 +51,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "loyal.lion9691",
-      "ts": 1796223661,
+      "ts": 1796277479,
       "boost": false
     },
     "workertrader": {
@@ -2562,7 +2562,7 @@
       "l": 5,
       "pnl": -35.63,
       "name": "sign.fact",
-      "ts": 1796223661,
+      "ts": 1796277479,
       "boost": false
     },
     "kafrench": {
@@ -3063,6 +3063,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796276879,
+  "updatedTs": 1796277479,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
