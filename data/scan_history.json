@@ -1,6 +1,31 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 4:06 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 4:36 PM PT",
   "scans": [
+    {
+      "ts": 1796258205,
+      "at": "Wed Dec 2 \u00b7 4:36 PM PT",
+      "names": 621,
+      "newFollows": [
+        "win.child4",
+        "nmt23",
+        "bigred2007",
+        "luchadaddy"
+      ],
+      "followed": 227,
+      "target": 300,
+      "openPicks": 9,
+      "ids": [
+        "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC|Yes",
+        "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7|Yes",
+        "KXNBAGAME-26DEC02ORLDAL-DAL|Yes",
+        "KXNHLTOTAL-26DEC02PITSTL-5|Yes",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes",
+        "KXNFLGAME-26DEC06BUFNE-BUF|Yes"
+      ]
+    },
     {
       "ts": 1796256371,
       "at": "Wed Dec 2 \u00b7 4:06 PM PT",
@@ -993,27 +1018,6 @@
         "KXNFLGAME-26NOV30CARTB-TB|No",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
         "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"
-      ]
-    },
-    {
-      "ts": 1796023540,
-      "at": "Sun Nov 29 \u00b7 11:25 PM PT",
-      "names": 448,
-      "newFollows": [
-        "Razorlines"
-      ],
-      "followed": 149,
-      "target": 200,
-      "openPicks": 3,
-      "ids": [
-        "KXNFLGAME-26NOV30CARTB-TB|No",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
-        "ippeiarbs|KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "ippeiarbs|KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "ippeiarbs|KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
       ]
     }
   ]

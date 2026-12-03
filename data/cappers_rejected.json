@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 4:06 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 4:36 PM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -24682,6 +24682,34 @@
       "date": "2026-12-02",
       "ts": 1796256371,
       "detail": "hidden"
+    },
+    {
+      "nickname": "high.gecko3001",
+      "reason": "hidden book",
+      "date": "2026-12-02",
+      "ts": 1796258205,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "jmotyl",
+      "reason": "no sports activity",
+      "date": "2026-12-02",
+      "ts": 1796258205,
+      "detail": "open=1 trades=2"
+    },
+    {
+      "nickname": "quantposer",
+      "reason": "market-maker",
+      "date": "2026-12-02",
+      "ts": 1796258205,
+      "detail": "mostly maker fills; open=38 trades=2000"
+    },
+    {
+      "nickname": "RumbleCrumble",
+      "reason": "market-maker",
+      "date": "2026-12-02",
+      "ts": 1796258205,
+      "detail": "mostly maker fills; open=25 trades=100"
     }
   ]
 }

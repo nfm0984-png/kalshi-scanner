@@ -2979,9 +2979,45 @@
       "name": "crystalvision",
       "ts": 1796256371,
       "boost": false
+    },
+    "win.child4": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "win.child4",
+      "ts": 1796258205,
+      "boost": false
+    },
+    "nmt23": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "nmt23",
+      "ts": 1796258205,
+      "boost": false
+    },
+    "bigred2007": {
+      "n": 39,
+      "w": 15,
+      "l": 24,
+      "pnl": -2468.13,
+      "name": "bigred2007",
+      "ts": 1796258205,
+      "boost": false
+    },
+    "luchadaddy": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -9.99,
+      "name": "luchadaddy",
+      "ts": 1796258205,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796256371,
+  "updatedTs": 1796258205,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

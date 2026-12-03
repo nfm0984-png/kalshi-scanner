@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1796257556,
-  "updatedAt": "Wed Dec 2 \u00b7 4:25 PM PT",
+  "ts": 1796259484,
+  "updatedAt": "Wed Dec 2 \u00b7 4:58 PM PT",
   "picks": [
     {
       "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
@@ -19,6 +19,15 @@
       "game": "Memphis vs Detroit",
       "startTs": 1796256000,
       "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Dallas",
+      "game": "Orlando vs Dallas",
+      "startTs": 1796259600,
+      "bt": "Moneyline",
       "n": 1
     },
     {
@@ -63,6 +72,15 @@
       "side": "New York G",
       "game": "SF vs NYG (Dec 6)",
       "startTs": 1796580000,
+      "bt": "Moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "yesNo": "Yes",
+      "side": "Buffalo",
+      "game": "Buffalo vs New England",
+      "startTs": 1796592300,
       "bt": "Moneyline",
       "n": 1
     }

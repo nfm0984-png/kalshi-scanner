@@ -4100,10 +4100,11 @@
       "startTs": 1796248800,
       "firstTs": 1796238190,
       "combo": false,
-      "status": "open",
+      "status": "loss",
       "game": "Real Sociedad vs Real Madrid: Total Goals",
       "label": "Over 2.5 goals scored",
-      "league": "Soccer"
+      "league": "Soccer",
+      "gradedTs": 1796258205
     },
     "trick|KXEPLGAME-26DEC02MCILEE-MCI|Yes": {
       "capper": "trick",
@@ -4260,7 +4261,33 @@
       "game": "Pittsburgh vs St. Louis: Total Goals",
       "label": "Over 4.5 goals scored",
       "league": "NHL"
+    },
+    "djcheecake|KXNBAGAME-26DEC02ORLDAL-DAL|Yes": {
+      "capper": "djcheecake",
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "side": "Yes",
+      "price": 0.52,
+      "startTs": 1796259600,
+      "firstTs": 1796258205,
+      "combo": false,
+      "status": "open",
+      "game": "Orlando vs Dallas",
+      "label": "Dallas",
+      "league": "NBA"
+    },
+    "nmt23|KXNFLGAME-26DEC06BUFNE-BUF|Yes": {
+      "capper": "nmt23",
+      "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "side": "Yes",
+      "price": 0.82,
+      "startTs": 1796592300,
+      "firstTs": 1796258205,
+      "combo": false,
+      "status": "open",
+      "game": "Buffalo vs New England",
+      "label": "Buffalo",
+      "league": "NFL"
     }
   },
-  "updatedTs": 1796256371
+  "updatedTs": 1796258205
 }
