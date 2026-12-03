@@ -1,6 +1,26 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 11:10 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 11:47 PM PT",
   "scans": [
+    {
+      "ts": 1796284047,
+      "at": "Wed Dec 2 \u00b7 11:47 PM PT",
+      "names": 622,
+      "newFollows": [
+        "gamblingdan",
+        "parkerpanda",
+        "Deiby106"
+      ],
+      "followed": 223,
+      "target": 300,
+      "openPicks": 5,
+      "ids": [
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes",
+        "KXNFLGAME-26DEC06BUFNE-BUF|Yes"
+      ]
+    },
     {
       "ts": 1796281828,
       "at": "Wed Dec 2 \u00b7 11:10 PM PT",
@@ -987,25 +1007,6 @@
         "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes",
         "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
         "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes"
-      ]
-    },
-    {
-      "ts": 1796067508,
-      "at": "Mon Nov 30 \u00b7 11:38 AM PT",
-      "names": 488,
-      "newFollows": [
-        "new.jackal9072",
-        "town.dad",
-        "glowing.fern7609",
-        "truewonder"
-      ],
-      "followed": 194,
-      "target": 300,
-      "openPicks": 3,
-      "ids": [
-        "KXNFLGAME-26NOV30CARTB-TB|No",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"
       ]
     }
   ]

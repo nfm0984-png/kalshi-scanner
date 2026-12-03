@@ -60,7 +60,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "WorkerTrader",
-      "ts": 1796227131,
+      "ts": 1796284047,
       "boost": false
     },
     "profitprofet": {
@@ -87,7 +87,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "pogoburger",
-      "ts": 1796227292,
+      "ts": 1796284047,
       "boost": false
     },
     "door.whale": {
@@ -451,7 +451,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "norrisfan",
-      "ts": 1796225475,
+      "ts": 1796284047,
       "boost": false
     },
     "kevin702": {
@@ -460,7 +460,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "kevin702",
-      "ts": 1796227131,
+      "ts": 1796284047,
       "boost": false
     },
     "bwmarkets": {
@@ -921,7 +921,7 @@
       "l": 2,
       "pnl": -0.17,
       "name": "biscuitshooker",
-      "ts": 1796227292,
+      "ts": 1796284047,
       "boost": false
     },
     "caughtintheusa": {
@@ -1115,12 +1115,12 @@
       "boost": false
     },
     "l3g1a": {
-      "n": 15,
+      "n": 14,
       "w": 7,
-      "l": 8,
-      "pnl": -966.48,
+      "l": 7,
+      "pnl": -716.51,
       "name": "l3g1a",
-      "ts": 1796227292,
+      "ts": 1796284047,
       "boost": false
     },
     "ezmoney713": {
@@ -1364,7 +1364,7 @@
       "l": 8,
       "pnl": -231.14,
       "name": "tcsp.dad",
-      "ts": 1796227292,
+      "ts": 1796284047,
       "boost": false
     },
     "yard.work": {
@@ -2298,7 +2298,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lumchara",
-      "ts": 1796227292,
+      "ts": 1796284047,
       "boost": false
     },
     "roundfaced": {
@@ -2598,7 +2598,7 @@
       "l": 10,
       "pnl": 17.83,
       "name": "frankydrose",
-      "ts": 1796227292,
+      "ts": 1796284047,
       "boost": false
     },
     "xziggyx": {
@@ -3136,9 +3136,36 @@
       "name": "LGDas",
       "ts": 1796281828,
       "boost": false
+    },
+    "gamblingdan": {
+      "n": 4,
+      "w": 2,
+      "l": 2,
+      "pnl": 24.06,
+      "name": "gamblingdan",
+      "ts": 1796284047,
+      "boost": false
+    },
+    "parkerpanda": {
+      "n": 0,
+      "w": 0,
+      "l": 0,
+      "pnl": 0.0,
+      "name": "parkerpanda",
+      "ts": 1796284047,
+      "boost": false
+    },
+    "deiby106": {
+      "n": 3,
+      "w": 1,
+      "l": 2,
+      "pnl": -5.9,
+      "name": "Deiby106",
+      "ts": 1796284047,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796281828,
+  "updatedTs": 1796284047,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
