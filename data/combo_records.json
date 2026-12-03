@@ -2952,9 +2952,36 @@
       "name": "Buckeyeguy24",
       "ts": 1796254553,
       "boost": true
+    },
+    "rapid.mallard": {
+      "n": 71,
+      "w": 38,
+      "l": 33,
+      "pnl": -180.85,
+      "name": "rapid.mallard",
+      "ts": 1796256371,
+      "boost": false
+    },
+    "dlokz": {
+      "n": 41,
+      "w": 8,
+      "l": 33,
+      "pnl": -50.24,
+      "name": "Dlokz",
+      "ts": 1796256371,
+      "boost": false
+    },
+    "crystalvision": {
+      "n": 25,
+      "w": 12,
+      "l": 13,
+      "pnl": -32.11,
+      "name": "crystalvision",
+      "ts": 1796256371,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796256166,
+  "updatedTs": 1796256371,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

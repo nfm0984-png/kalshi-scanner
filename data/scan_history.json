@@ -1,6 +1,28 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 3:35 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 4:06 PM PT",
   "scans": [
+    {
+      "ts": 1796256371,
+      "at": "Wed Dec 2 \u00b7 4:06 PM PT",
+      "names": 620,
+      "newFollows": [
+        "rapid.mallard",
+        "Dlokz",
+        "crystalvision"
+      ],
+      "followed": 223,
+      "target": 300,
+      "openPicks": 7,
+      "ids": [
+        "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC|Yes",
+        "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7|Yes",
+        "KXNHLTOTAL-26DEC02PITSTL-5|Yes",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes"
+      ]
+    },
     {
       "ts": 1796254553,
       "at": "Wed Dec 2 \u00b7 3:35 PM PT",
@@ -981,28 +1003,6 @@
         "Razorlines"
       ],
       "followed": 149,
-      "target": 200,
-      "openPicks": 3,
-      "ids": [
-        "KXNFLGAME-26NOV30CARTB-TB|No",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
-        "ippeiarbs|KXCOACHOUTMLB-26DEC01-MQUA|No",
-        "ippeiarbs|KXCOACHOUTMLB-26DEC01-TVIT|No",
-        "ippeiarbs|KXNEXTTEAMNFL-26KTHIBODEAUX5-NYG|Yes",
-        "ippeiarbs|KXNFLNEXTTEAM-26BTHOMAS7-JAC|Yes",
-        "jackivouce|KXNEXTTEAMNFL-26ARODGERS8-PIT|No"
-      ]
-    },
-    {
-      "ts": 1796017535,
-      "at": "Sun Nov 29 \u00b7 9:45 PM PT",
-      "names": 448,
-      "newFollows": [
-        "unknown.address",
-        "boobvoo"
-      ],
-      "followed": 148,
       "target": 200,
       "openPicks": 3,
       "ids": [

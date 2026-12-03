@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1796255662,
-  "updatedAt": "Wed Dec 2 \u00b7 3:54 PM PT",
+  "ts": 1796257556,
+  "updatedAt": "Wed Dec 2 \u00b7 4:25 PM PT",
   "picks": [
     {
       "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
@@ -9,6 +9,15 @@
       "side": "no Michigan St. wins by over 8.5 points,yes USC wins by over 14.5 points,yes Over 160.5 points \u00b7 3-leg combo",
       "game": "Minnesota vs Michigan St.",
       "startTs": 1796254200,
+      "bt": "Combo",
+      "n": 1
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7",
+      "yesNo": "Yes",
+      "side": "yes Daniss Jenkins: 20+,no Kel'el Ware: 30+,no Precious Achiuwa: 20+ \u00b7 3-leg combo",
+      "game": "Memphis vs Detroit",
+      "startTs": 1796256000,
       "bt": "Combo",
       "n": 1
     },
