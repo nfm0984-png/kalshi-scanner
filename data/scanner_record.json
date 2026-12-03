@@ -4342,7 +4342,20 @@
       "label": "Tie",
       "league": "Sports",
       "gradedTs": 1796281828
+    },
+    "Muffat00|KXITFWMATCH-26DEC03PAWCHI-PAW|Yes": {
+      "capper": "Muffat00",
+      "ticker": "KXITFWMATCH-26DEC03PAWCHI-PAW",
+      "side": "Yes",
+      "price": 0.69,
+      "startTs": 1796317200,
+      "firstTs": 1796309014,
+      "combo": false,
+      "status": "open",
+      "game": "Pawelska vs Chiarello",
+      "label": "Maja Pawelska",
+      "league": "Tennis"
     }
   },
-  "updatedTs": 1796306449
+  "updatedTs": 1796309014
 }

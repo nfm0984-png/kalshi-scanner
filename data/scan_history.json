@@ -1,6 +1,32 @@
 {
-  "updatedAt": "Thu Dec 3 \u00b7 6:00 AM PT",
+  "updatedAt": "Thu Dec 3 \u00b7 6:43 AM PT",
   "scans": [
+    {
+      "ts": 1796309014,
+      "at": "Thu Dec 3 \u00b7 6:43 AM PT",
+      "names": 630,
+      "newFollows": [
+        "skoobasteve",
+        "Lee.Cadby",
+        "bigC23",
+        "squeeze4184",
+        "shaycui17",
+        "end.pass",
+        "NDBoston",
+        "BLESSEDCHAZZ"
+      ],
+      "followed": 238,
+      "target": 300,
+      "openPicks": 6,
+      "ids": [
+        "KXITFWMATCH-26DEC03PAWCHI-PAW|Yes",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes",
+        "KXNFLGAME-26DEC06BUFNE-BUF|Yes"
+      ]
+    },
     {
       "ts": 1796306449,
       "at": "Thu Dec 3 \u00b7 6:00 AM PT",
@@ -992,25 +1018,6 @@
         "KXNFLGAME-26NOV30CARTB-TB|No",
         "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes",
         "KXMLBNEXTTEAM-26EHERNNDEZ8-NONE|Yes",
-        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
-        "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes"
-      ]
-    },
-    {
-      "ts": 1796075558,
-      "at": "Mon Nov 30 \u00b7 1:52 PM PT",
-      "names": 494,
-      "newFollows": [
-        "anz.wins",
-        "Naystradamus"
-      ],
-      "followed": 195,
-      "target": 300,
-      "openPicks": 4,
-      "ids": [
-        "KXNBAGAME-26NOV30BOSDAL-DAL|Yes",
-        "KXNFLGAME-26NOV30CARTB-TB|No",
-        "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA|Yes",
         "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
         "ippeiarbs|KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes"
       ]

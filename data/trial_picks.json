@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Thu Dec 3 \u00b7 6:00 AM PT",
+  "updatedAt": "Thu Dec 3 \u00b7 6:43 AM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -11258,6 +11258,27 @@
       "status": "win",
       "result": "yes",
       "settledAt": "Wed Dec 2 \u00b7 10:08 PM PT"
+    },
+    {
+      "id": "Muffat00|KXITFWMATCH-26DEC03PAWCHI-PAW|Yes",
+      "nickname": "Muffat00",
+      "ticker": "KXITFWMATCH-26DEC03PAWCHI-PAW",
+      "eventTicker": "KXITFWMATCH-26DEC03PAWCHI",
+      "game": "Pawelska vs Chiarello",
+      "backing": "Maja Pawelska",
+      "yesNo": "Yes",
+      "entry": 0.8494,
+      "price": 0.69,
+      "cost": 1693.78,
+      "contracts": 1994.0,
+      "startTs": 1796317200,
+      "league": "Tennis",
+      "bt": "Moneyline",
+      "recordedAt": "Thu Dec 3 \u00b7 6:43 AM PT",
+      "recordedTs": 1796309014,
+      "status": "open",
+      "result": null,
+      "settledAt": null
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."

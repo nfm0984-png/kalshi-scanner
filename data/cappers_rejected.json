@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Thu Dec 3 \u00b7 6:00 AM PT",
+  "updatedAt": "Thu Dec 3 \u00b7 6:43 AM PT",
   "cappers": [
     {
       "nickname": "clis41",
@@ -26390,6 +26390,20 @@
       "date": "2026-12-03",
       "ts": 1796306449,
       "detail": "many fills in minutes; open=29 trades=3232"
+    },
+    {
+      "nickname": "mr.ozi",
+      "reason": "hidden book",
+      "date": "2026-12-03",
+      "ts": 1796309014,
+      "detail": "hidden"
+    },
+    {
+      "nickname": "kannon.talken",
+      "reason": "market-maker",
+      "date": "2026-12-03",
+      "ts": 1796309014,
+      "detail": "mostly maker fills; open=58 trades=6100"
     }
   ]
 }
