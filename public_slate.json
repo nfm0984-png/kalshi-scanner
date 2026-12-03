@@ -1,7 +1,7 @@
 {
   "source": "kalshi",
-  "ts": 1796259484,
-  "updatedAt": "Wed Dec 2 \u00b7 4:58 PM PT",
+  "ts": 1796261288,
+  "updatedAt": "Wed Dec 2 \u00b7 5:28 PM PT",
   "picks": [
     {
       "ticker": "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC",
@@ -31,12 +31,30 @@
       "n": 1
     },
     {
+      "ticker": "KXNBASPREAD-26DEC02ORLDAL-DAL2",
+      "yesNo": "Yes",
+      "side": "Dallas wins by over 1.5 points",
+      "game": "Orlando vs Dallas: Spread",
+      "startTs": 1796259600,
+      "bt": "Spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLTOTAL-26DEC02PITSTL-5",
       "yesNo": "Yes",
       "side": "Over 4.5 goals scored",
       "game": "Pittsburgh vs St. Louis: Total Goals",
       "startTs": 1796259600,
       "bt": "Totals",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
+      "yesNo": "Yes",
+      "side": "Kansas City wins by over 2.5 points",
+      "game": "Kansas City vs Los Angeles R: Spread",
+      "startTs": 1796346900,
+      "bt": "Spread",
       "n": 1
     },
     {

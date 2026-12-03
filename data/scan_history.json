@@ -1,6 +1,28 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 4:36 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 5:06 PM PT",
   "scans": [
+    {
+      "ts": 1796260015,
+      "at": "Wed Dec 2 \u00b7 5:06 PM PT",
+      "names": 627,
+      "newFollows": [],
+      "followed": 227,
+      "target": 300,
+      "openPicks": 11,
+      "ids": [
+        "KXMVECROSSCATEGORY-S2026J2WZEUGYHGJX5AO7-YFBMSH6PC|Yes",
+        "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7|Yes",
+        "KXNBAGAME-26DEC02ORLDAL-DAL|Yes",
+        "KXNBASPREAD-26DEC02ORLDAL-DAL2|Yes",
+        "KXNHLTOTAL-26DEC02PITSTL-5|Yes",
+        "KXNFLSPREAD-26DEC03KCLAR-KC3|Yes",
+        "KXNCAAFGAME-26DEC04JVSTLIB-JVST|Yes",
+        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes",
+        "KXNCAAFGAME-26DEC05INDUCLA-UCLA|Yes",
+        "KXNFLGAME-26DEC06SFNYG-NYG|Yes",
+        "KXNFLGAME-26DEC06BUFNE-BUF|Yes"
+      ]
+    },
     {
       "ts": 1796258205,
       "at": "Wed Dec 2 \u00b7 4:36 PM PT",
@@ -991,30 +1013,6 @@
       "target": 300,
       "openPicks": 3,
       "ids": [
-        "KXNFLGAME-26NOV30CARTB-TB|No",
-        "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
-        "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"
-      ]
-    },
-    {
-      "ts": 1796049878,
-      "at": "Mon Nov 30 \u00b7 6:44 AM PT",
-      "names": 447,
-      "newFollows": [
-        "dddbbb",
-        "dradmiral",
-        "chosen.bovid",
-        "namdarsky",
-        "miky2002",
-        "ProfitMaxxr",
-        "Crizzim",
-        "Kearney"
-      ],
-      "followed": 156,
-      "target": 200,
-      "openPicks": 4,
-      "ids": [
-        "KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT|Yes",
         "KXNFLGAME-26NOV30CARTB-TB|No",
         "KXMLBNEXTTEAM-26MSCHERZER31-NONE|Yes",
         "KXMVECROSSCATEGORY-S2026ISNP7RJ2TK23FONF-Y22W2Z3DJ|Yes"

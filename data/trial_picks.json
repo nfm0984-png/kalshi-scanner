@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 5:18 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 5:06 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -11092,6 +11092,27 @@
       "settledAt": null
     },
     {
+      "id": "worthwhile.platypus1457|KXNBASPREAD-26DEC02ORLDAL-DAL2|Yes",
+      "nickname": "worthwhile.platypus1457",
+      "ticker": "KXNBASPREAD-26DEC02ORLDAL-DAL2",
+      "eventTicker": "KXNBASPREAD-26DEC02ORLDAL",
+      "game": "Orlando vs Dallas: Spread",
+      "backing": "Dallas wins by over 1.5 points",
+      "yesNo": "Yes",
+      "entry": 0.49,
+      "price": 0.5,
+      "cost": 2510.27,
+      "contracts": 5123.0,
+      "startTs": 1796259600,
+      "league": "NBA",
+      "bt": "Spread",
+      "recordedAt": "Wed Dec 2 \u00b7 5:06 PM PT",
+      "recordedTs": 1796260015,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
       "id": "worthwhile.platypus1457|KXNFLSPREAD-26DEC03KCLAR-KC3|Yes",
       "nickname": "worthwhile.platypus1457",
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
@@ -11106,8 +11127,8 @@
       "startTs": 1796346900,
       "league": "NFL",
       "bt": "Spread",
-      "recordedAt": "Wed Dec 2 \u00b7 5:18 PM PT",
-      "recordedTs": 1796260733,
+      "recordedAt": "Wed Dec 2 \u00b7 5:06 PM PT",
+      "recordedTs": 1796260015,
       "status": "open",
       "result": null,
       "settledAt": null
