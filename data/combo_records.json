@@ -2535,7 +2535,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "Wrigley75",
-      "ts": 1796221838,
+      "ts": 1796276879,
       "boost": false
     },
     "wpzstj23": {
@@ -2544,7 +2544,7 @@
       "l": 1,
       "pnl": 87.43,
       "name": "wpzstj23",
-      "ts": 1796221838,
+      "ts": 1796276879,
       "boost": false
     },
     "thefast65": {
@@ -3063,6 +3063,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796269840,
+  "updatedTs": 1796276879,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
