@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Thu Dec 3 \u00b7 6:43 AM PT",
+  "updatedAt": "Thu Dec 3 \u00b7 8:11 AM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -71,42 +71,12 @@
       "addedAt": "2026-11-20",
       "form20": {
         "n": 20,
-        "w": 12,
-        "l": 8,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 12789.82,
-        "dots": "LWLWLLLWWWWWWLWWLLWW",
+        "pnl": 17183.09,
+        "dots": "LLWWWWWWLWWLLWWWWWWW",
         "bets": [
-          {
-            "t": "KXBRASILEIROGAME-26DEC02CAPSPA-SPA",
-            "y": "",
-            "ts": 1796241600,
-            "p": -858.03
-          },
-          {
-            "t": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
-            "y": "",
-            "ts": 1796241600,
-            "p": 3220.0
-          },
-          {
-            "t": "KXCOPPAITALIAGAME-26DEC02COMCRE-COM",
-            "y": "",
-            "ts": 1796241600,
-            "p": -266.48
-          },
-          {
-            "t": "KXDFBPOKALGAME-26DEC02BOCFCA-FCA",
-            "y": "",
-            "ts": 1796241600,
-            "p": 2629.6
-          },
-          {
-            "t": "KXDFBPOKALGAME-26DEC02FCKSCF-SCF",
-            "y": "",
-            "ts": 1796241600,
-            "p": -1218.92
-          },
           {
             "t": "KXDFBPOKALGAME-26DEC02LEVRBL-RBL",
             "y": "",
@@ -196,23 +166,54 @@
             "y": "",
             "ts": 1796241600,
             "p": 166.56
+          },
+          {
+            "t": "KXLALIGAGAME-26DEC02BARATM-ATM",
+            "y": "N",
+            "ts": 1796241600,
+            "p": 551.55
+          },
+          {
+            "t": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 491.34
+          },
+          {
+            "t": "KXEPLGAME-26DEC02CFCCRY-CFC",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 6392.82
+          },
+          {
+            "t": "KXLALIGATOTAL-26DEC02RSORMA-3",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 114.48
+          },
+          {
+            "t": "KXMLSTOTAL-26DEC02SJHOU-4",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 349.25
           }
         ]
       },
-      "closedPnl30": 164256.9,
+      "closedPnl30": 91760.62,
       "hedge": {
-        "events": 1312,
-        "ladder": 53,
-        "twoSided": 3,
+        "events": 370,
+        "ladder": 25,
+        "twoSided": 0,
         "flag": false
       },
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "BWmarkets",
@@ -430,66 +431,12 @@
       "addedAt": "2026-11-20",
       "form20": {
         "n": 20,
-        "w": 13,
-        "l": 7,
+        "w": 12,
+        "l": 8,
         "settled": 20,
-        "pnl": 11444.19,
-        "dots": "LWWWWWWWWLLWLWLWLLWW",
+        "pnl": 26280.91,
+        "dots": "LLWLWLWLLWWLWWWWWWWL",
         "bets": [
-          {
-            "t": "KXDFBPOKALGAME-26DEC02BOCFCA-FCA",
-            "y": "N",
-            "ts": 1796241600,
-            "p": -50.22
-          },
-          {
-            "t": "KXCOPPAITALIAGAME-26DEC02COMCRE-CRE",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 21.47
-          },
-          {
-            "t": "KXMLSGAME-26DEC02NEPHI-NE",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 8473.49
-          },
-          {
-            "t": "KXEPLGAME-26DEC02CFCCRY-CFC",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 473.78
-          },
-          {
-            "t": "KXEPLGAME-26DEC02NEWMUN-NEW",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 96.6
-          },
-          {
-            "t": "KXDFBPOKALGAME-26DEC02SGEBVB-SGE",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 134.35
-          },
-          {
-            "t": "KXDFBPOKALTOTAL-26DEC02LEVRBL-7",
-            "y": "N",
-            "ts": 1796241600,
-            "p": 2570.15
-          },
-          {
-            "t": "KXCOPPAITALIATOTAL-26DEC02COMCRE-2",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 209.56
-          },
-          {
-            "t": "KXBRASILEIROTOTAL-26DEC02BAHATL-4",
-            "y": "N",
-            "ts": 1796241600,
-            "p": 1549.8
-          },
           {
             "t": "KXLIGAMXTOTAL-26DEC02TOLCRA-3",
             "y": "Y",
@@ -555,14 +502,68 @@
             "y": "",
             "ts": 1796241600,
             "p": 8.12
+          },
+          {
+            "t": "KXLIGAMXGAME-26DEC02TOLCRA-TOL",
+            "y": "N",
+            "ts": 1796241600,
+            "p": -2173.63
+          },
+          {
+            "t": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 16553.9
+          },
+          {
+            "t": "KXDFBPOKALTOTAL-26DEC02SGEBVB-7",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 12847.21
+          },
+          {
+            "t": "KXDFBPOKALGAME-26DEC02FCKSCF-SCF",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 259.48
+          },
+          {
+            "t": "KXLALIGATOTAL-26DEC02BARATM-3",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 224.05
+          },
+          {
+            "t": "KXDFBPOKAL1HTOTAL-26DEC02SGEBVB-2",
+            "y": "N",
+            "ts": 1796241600,
+            "p": 286.34
+          },
+          {
+            "t": "KXLALIGATOTAL-26DEC02BARATM-4",
+            "y": "N",
+            "ts": 1796241600,
+            "p": 267.08
+          },
+          {
+            "t": "KXEPLGAME-26DEC02AVLEVE-AVL",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 199.16
+          },
+          {
+            "t": "KXMLSGAME-26DEC02SJHOU-SJ",
+            "y": "N",
+            "ts": 1796241600,
+            "p": -147.89
           }
         ]
       },
-      "closedPnl30": 215961.66,
+      "closedPnl30": 159171.8,
       "hedge": {
-        "events": 1369,
-        "ladder": 86,
-        "twoSided": 28,
+        "events": 384,
+        "ladder": 1,
+        "twoSided": 2,
         "flag": false
       },
       "followingPicks": [],
@@ -571,7 +572,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "iluminado",
@@ -631,24 +633,12 @@
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
-        "w": 11,
-        "l": 9,
+        "w": 10,
+        "l": 10,
         "settled": 20,
-        "pnl": 2346.42,
-        "dots": "WWWWWLWLLLLLLLWWWWWL",
+        "pnl": 2022.38,
+        "dots": "WWWLWLLLLLLLWWWLWWWL",
         "bets": [
-          {
-            "t": "KXITFMATCH-26DEC02ROVCAR-CAR",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 146.03
-          },
-          {
-            "t": "KXITFMATCH-26DEC02BRUBRU2-BRU",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 105.89
-          },
           {
             "t": "KXITFWMATCH-26DEC02BURIVA-BUR",
             "y": "Y",
@@ -734,6 +724,18 @@
             "p": 43.83
           },
           {
+            "t": "KXITFWMATCH-26DEC02PODCAD-POD",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 112.27
+          },
+          {
+            "t": "KXATPCHALLENGERMATCH-26DEC02TALBEL-TAL",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -184.39
+          },
+          {
             "t": "KXITFMATCH-26DEC03AJDECH-ECH",
             "y": "Y",
             "ts": 1796328000,
@@ -759,9 +761,9 @@
           }
         ]
       },
-      "closedPnl30": 80015.89,
+      "closedPnl30": 83208.64,
       "hedge": {
-        "events": 728,
+        "events": 390,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -772,7 +774,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "autofade",
@@ -1589,18 +1592,12 @@
       "addedAt": "2026-11-20",
       "form20": {
         "n": 20,
-        "w": 15,
-        "l": 5,
+        "w": 14,
+        "l": 6,
         "settled": 20,
-        "pnl": 39495.93,
-        "dots": "WLLWWWWWLWLWWWLWWWWW",
+        "pnl": 33170.8,
+        "dots": "LLLWWWWWLWLWWWLWWWWW",
         "bets": [
-          {
-            "t": "KXNFLTOTAL-26NOV25GBLAR-44",
-            "y": "N",
-            "ts": 1795636800,
-            "p": 4162.75
-          },
           {
             "t": "KXUCLSPREAD-26NOV25SPOMUN-MUN2",
             "y": "Y",
@@ -1612,6 +1609,12 @@
             "y": "Y",
             "ts": 1795636800,
             "p": -1992.6
+          },
+          {
+            "t": "KXNFL1HTEAMTOTAL-26NOV25GBLAR-LAR11",
+            "y": "N",
+            "ts": 1795636800,
+            "p": -2162.38
           },
           {
             "t": "KXNFLSPREAD-26NOV26KCBUF-BUF3",
@@ -1759,7 +1762,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 1
     },
     {
       "nickname": "TheGrinder",
@@ -2392,19 +2396,19 @@
       "tape30d": null,
       "ageDays": 259,
       "graded": {
-        "n": 81,
+        "n": 82,
         "w": 57,
-        "l": 23,
+        "l": 24,
         "roi": null,
-        "profit": 16777.78,
+        "profit": 15066.15,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 81,
+        "n": 82,
         "w": 57,
-        "l": 23,
+        "l": 24,
         "roi": null,
-        "profit": 16777.78,
+        "profit": 15066.15,
         "sample": "positions"
       },
       "sports": {
@@ -2438,33 +2442,27 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Muffat00 \u00b7 57-23 \u00b7 +$228 all",
+      "recordLine": "Muffat00 \u00b7 57-24 \u00b7 +$228 all",
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
         "w": 13,
         "l": 7,
         "settled": 20,
-        "pnl": -8554.55,
-        "dots": "WWLLLWWLWWWWWWLWLWLW",
+        "pnl": -6792.55,
+        "dots": "WWLLWWLWWWWWWLWLWLWL",
         "bets": [
           {
-            "t": "KXATPCHALLENGERMATCH-26NOV25COPDJU-COP",
+            "t": "KXITFMATCH-26NOV25OSMALE-ALE",
             "y": "Y",
             "ts": 1795636800,
-            "p": 53.93
+            "p": 955.51
           },
           {
-            "t": "KXATPCHALLENGERMATCH-26NOV25DEDPRI-DED",
+            "t": "KXNCAAMBGAME-26NOV25WAKEMSST-WAKE",
             "y": "Y",
             "ts": 1795636800,
-            "p": 119.99
-          },
-          {
-            "t": "KXNFLGAME-26NOV25GBLAR-GB",
-            "y": "",
-            "ts": 1795636800,
-            "p": -2571.46
+            "p": 120.58
           },
           {
             "t": "KXITFMATCH-26NOV26MORMAN-MAN",
@@ -2567,10 +2565,16 @@
             "y": "Y",
             "ts": 1796328000,
             "p": 856.02
+          },
+          {
+            "t": "KXITFWMATCH-26DEC03PAWCHI-PAW",
+            "y": "Y",
+            "ts": 1796328000,
+            "p": -1711.63
           }
         ]
       },
-      "closedPnl30": 16096.2,
+      "closedPnl30": 14384.57,
       "hedge": {
         "events": 80,
         "ladder": 0,
@@ -2609,10 +2613,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 1
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "reach.draft",
@@ -4055,17 +4060,17 @@
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
-        "w": 10,
-        "l": 10,
+        "w": 9,
+        "l": 11,
         "settled": 20,
-        "pnl": 14221.66,
-        "dots": "WWWLLWWLWWLLLWWWLLLL",
+        "pnl": 11389.32,
+        "dots": "LWWLLWWLWWLLLWWWLLLL",
         "bets": [
           {
-            "t": "KXT20MATCH-26NOV220930ADKRDUB-ADKR",
+            "t": "KXT20MATCH-26NOV220930ADKRDUB-DUB",
             "y": "",
             "ts": 1795377600,
-            "p": 276.12
+            "p": -2556.22
           },
           {
             "t": "KXT20MATCH-26NOV230930DESSW-DES",
@@ -4196,7 +4201,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "bospredicts",
@@ -18605,7 +18611,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Freshprincemari249",
@@ -19229,7 +19236,8 @@
       "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "lack.house",
@@ -22696,10 +22704,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 2,
+      "openPositions": 1,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "sum.skull",
@@ -24395,7 +24404,8 @@
       "openPositions": 0,
       "pickSource": "hidden",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "usual.hummingbird1606",
@@ -26210,7 +26220,8 @@
       "openPositions": 41,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "yunktrader",
@@ -42800,24 +42811,12 @@
       "addedAt": "2026-11-23",
       "form20": {
         "n": 20,
-        "w": 12,
-        "l": 8,
+        "w": 14,
+        "l": 6,
         "settled": 20,
-        "pnl": 11021.39,
-        "dots": "LLWWLLWWWWWWLWWLLWLW",
+        "pnl": 20264.99,
+        "dots": "WWWWLLWWWWWWLWWLLWLW",
         "bets": [
-          {
-            "t": "KXNCAAMBTOTAL-26NOV24QUCWOF-173",
-            "y": "Y",
-            "ts": 1795550400,
-            "p": -2000.0
-          },
-          {
-            "t": "KXNCAAMBSPREAD-26NOV24KENTWYO-WYO9",
-            "y": "Y",
-            "ts": 1795550400,
-            "p": -1999.99
-          },
           {
             "t": "KXNCAAMBTOTAL-26NOV24SLUGC-166",
             "y": "Y",
@@ -42829,6 +42828,18 @@
             "y": "Y",
             "ts": 1795550400,
             "p": 1711.77
+          },
+          {
+            "t": "KXNCAAMBSPREAD-26NOV24PITTOKLA-PITT3",
+            "y": "Y",
+            "ts": 1795550400,
+            "p": 3440.66
+          },
+          {
+            "t": "KXNCAAMBSPREAD-26NOV24UMBCIOWA-IOWA27",
+            "y": "Y",
+            "ts": 1795550400,
+            "p": 1802.95
           },
           {
             "t": "KXMVECROSSCATEGORY-S2026ANMGPACOXCILMRJO-4COZOLXZR",
@@ -42944,7 +42955,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "middle.trout3142",
@@ -43725,7 +43737,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Elpichunga",
@@ -46083,7 +46096,8 @@
       "openPositions": 0,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "kvm27",
@@ -50623,35 +50637,35 @@
       "addedAt": "2026-11-24",
       "form20": {
         "n": 20,
-        "w": 9,
-        "l": 11,
+        "w": 10,
+        "l": 10,
         "settled": 20,
-        "pnl": -40.06,
-        "dots": "LLLWLLLLWWWWLLWWWWLL",
+        "pnl": 3.11,
+        "dots": "WLWLLLLLWWWWLLWWWWLL",
         "bets": [
           {
-            "t": "KXEPLGAME-26NOV28IPSAVL-AVL",
+            "t": "KXLALIGAGAME-26NOV28ELCATM-ATM",
             "y": "Y",
             "ts": 1795896000,
-            "p": -30.0
+            "p": 13.76
           },
           {
-            "t": "KXLALIGAGAME-26NOV28MCFATH-MCF",
+            "t": "KXLALIGAGAME-26NOV28RMAALA-RMA",
             "y": "Y",
             "ts": 1795896000,
             "p": -10.0
           },
           {
-            "t": "KXEPLGAME-26NOV28MUNBRE-MUN",
+            "t": "KXLIGUE1GAME-26NOV28PSGFCL-PSG",
             "y": "Y",
             "ts": 1795896000,
-            "p": -20.0
+            "p": 3.81
           },
           {
-            "t": "KXEPLGAME-26NOV28LEECOV-LEE",
+            "t": "KXBUNDESLIGAGAME-26NOV28HSVBMU-BMU",
             "y": "Y",
             "ts": 1795896000,
-            "p": 14.4
+            "p": -10.0
           },
           {
             "t": "KXEPLGAME-26NOV29EVELFC-LFC",
@@ -50764,7 +50778,8 @@
       "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "breezey.wav",
@@ -58524,20 +58539,20 @@
         "w": 16,
         "l": 4,
         "settled": 20,
-        "pnl": 289.24,
+        "pnl": 275.64,
         "dots": "WWWWWWWLLWLLWWWWWWWW",
         "bets": [
           {
-            "t": "KXNFLTEAMTOTAL-26NOV08HOULAC-HOU18",
-            "y": "Y",
-            "ts": 1794168000,
-            "p": 26.93
-          },
-          {
-            "t": "KXNFLGAME-26NOV08HOULAC-HOU",
+            "t": "KXNFLTEAMTOTAL-26NOV08HOULAC-LAC15",
             "y": "",
             "ts": 1794168000,
-            "p": 63.22
+            "p": 33.22
+          },
+          {
+            "t": "KXNFLTOTAL-26NOV08HOULAC-43",
+            "y": "",
+            "ts": 1794168000,
+            "p": 43.33
           },
           {
             "t": "KXMIDTERMVOTETURN-SCSEN-1850000",
@@ -58670,7 +58685,8 @@
       "openPositions": 107,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "airnalaniz",
@@ -60314,7 +60330,8 @@
       "openPositions": 0,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Twompski",
@@ -74798,23 +74815,23 @@
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
-        "w": 13,
-        "l": 7,
+        "w": 14,
+        "l": 6,
         "settled": 20,
-        "pnl": -260.95,
-        "dots": "WLLLWWWLWWWLWWWWWWLL",
+        "pnl": -26.3,
+        "dots": "WWLLWWWLWWWLWWWWWWLL",
         "bets": [
           {
-            "t": "KXNFLGAME-26NOV26PHIDAL-DAL",
-            "y": "",
-            "ts": 1795723200,
-            "p": 12.78
-          },
-          {
-            "t": "KXNFLGAME-26NOV26KCBUF-KC",
+            "t": "KXNFLGAME-26NOV26KCBUF-BUF",
             "y": "Y",
             "ts": 1795723200,
-            "p": -100.0
+            "p": 64.76
+          },
+          {
+            "t": "KXNFLGAME-26NOV26CHIDET-CHI",
+            "y": "Y",
+            "ts": 1795723200,
+            "p": 82.67
           },
           {
             "t": "KXNFLGAME-26NOV27DENPIT-DEN",
@@ -74940,7 +74957,8 @@
       "openPositions": 15,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "clintmyers",
@@ -75007,29 +75025,29 @@
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
-        "w": 12,
-        "l": 8,
+        "w": 11,
+        "l": 9,
         "settled": 20,
-        "pnl": 1012.86,
-        "dots": "LWWLWWWLLLLWWWWLWLWW",
+        "pnl": -59.14,
+        "dots": "WLLLWWWLLLLWWWWLWLWW",
         "bets": [
-          {
-            "t": "KXNHLGAME-26NOV25CGYPIT-PIT",
-            "y": "Y",
-            "ts": 1795636800,
-            "p": -499.99
-          },
-          {
-            "t": "KXNHLGAME-26NOV25SJANA-ANA",
-            "y": "Y",
-            "ts": 1795636800,
-            "p": 571.99
-          },
           {
             "t": "KXNHLGAME-26NOV25OTTFLA-FLA",
             "y": "Y",
             "ts": 1795636800,
             "p": 430.27
+          },
+          {
+            "t": "KXNFLGAME-26NOV25GBLAR-GB",
+            "y": "Y",
+            "ts": 1795636800,
+            "p": -500.0
+          },
+          {
+            "t": "KXNHLGAME-26NOV25CHISEA-SEA",
+            "y": "Y",
+            "ts": 1795636800,
+            "p": -500.0
           },
           {
             "t": "KXMVECROSSCATEGORY0-S2026NC4AJDRJJD63JOA5-EFFH5OECD",
@@ -75149,7 +75167,8 @@
       "openPositions": 8,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "confident.rocket0345",
@@ -93190,7 +93209,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "yoshiyodle",
@@ -116475,15 +116495,9 @@
         "w": 9,
         "l": 11,
         "settled": 20,
-        "pnl": -299.96,
-        "dots": "WLWLWWWWLLWLLLWLLLLW",
+        "pnl": -281.9,
+        "dots": "LWLWWWWLLWLLWLWLLLLW",
         "bets": [
-          {
-            "t": "KXNBAPTS-26DEC01INDCLE-CLESMERRILL5-10",
-            "y": "",
-            "ts": 1796155200,
-            "p": 0.91
-          },
           {
             "t": "KXNBAPTS-26DEC01TORHOU-HOURSHEPPARD15-15",
             "y": "",
@@ -116557,6 +116571,12 @@
             "p": -17.81
           },
           {
+            "t": "KXNBAPTS-26DEC01INDCLE-CLEMTHOMAS15-10",
+            "y": "",
+            "ts": 1796155200,
+            "p": 18.97
+          },
+          {
             "t": "KXNEXTTEAMMLB-27JDURAN-BOS",
             "y": "Y",
             "ts": 1796224466,
@@ -116614,7 +116634,8 @@
       "openPositions": 101,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "crude.chipmunk9622",
@@ -118763,27 +118784,9 @@
         "w": 14,
         "l": 6,
         "settled": 20,
-        "pnl": 10100.39,
-        "dots": "WWLWWLWWWWWWWLWWLWLL",
+        "pnl": 10113.58,
+        "dots": "WWLWWWWWWWLWWLWWLWLL",
         "bets": [
-          {
-            "t": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE4",
-            "y": "",
-            "ts": 1795896000,
-            "p": 275.33
-          },
-          {
-            "t": "KXNCAAFSPREAD-26NOV28NDSYR-ND36",
-            "y": "",
-            "ts": 1795896000,
-            "p": 295.46
-          },
-          {
-            "t": "KXNBASPREAD-26NOV28BKNCHA-CHA2",
-            "y": "Y",
-            "ts": 1795896000,
-            "p": -324.9
-          },
           {
             "t": "KXNCAAFSPREAD-26NOV28OKLAMIZZ-OKLA7",
             "y": "",
@@ -118831,6 +118834,24 @@
             "y": "",
             "ts": 1795896000,
             "p": 412.06
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28WASHORE-WASH",
+            "y": "",
+            "ts": 1795896000,
+            "p": 325.09
+          },
+          {
+            "t": "KXNCAAFSPREAD-26NOV28BAYHOU-BAY2",
+            "y": "",
+            "ts": 1795896000,
+            "p": 21.57
+          },
+          {
+            "t": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE21",
+            "y": "",
+            "ts": 1795896000,
+            "p": -87.58
           },
           {
             "t": "KXMVECROSSCATEGORY-S20264GZCPR22VAWO2CMC-GJXR4EOU6",
@@ -118905,7 +118926,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "goopyguess",
@@ -142488,7 +142510,8 @@
       "openPositions": 0,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "entitled.roadrunner4042",
@@ -146897,29 +146920,29 @@
       "addedAt": "2026-11-27",
       "form20": {
         "n": 20,
-        "w": 14,
-        "l": 6,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 1479.17,
-        "dots": "LLWLWWLWWWWWWWLLWWWW",
+        "pnl": 2626.28,
+        "dots": "WWLLWWLWWWWWWWLLWWWW",
         "bets": [
-          {
-            "t": "KXNCAAMBGAME-26NOV27CREIGONZ-GONZ",
-            "y": "Y",
-            "ts": 1795809600,
-            "p": -181.0
-          },
-          {
-            "t": "KXNFLGAME-26NOV27DENPIT-DEN",
-            "y": "Y",
-            "ts": 1795809600,
-            "p": -469.0
-          },
           {
             "t": "KXNFLSPREAD-26NOV27DENPIT-PIT15",
             "y": "Y",
             "ts": 1795809600,
             "p": 194.55
+          },
+          {
+            "t": "KXNBAGAME-26NOV27LALSAS-SAS",
+            "y": "Y",
+            "ts": 1795809600,
+            "p": 686.11
+          },
+          {
+            "t": "KXNCAAFSPREAD-26NOV27FLAFSU-FLA10",
+            "y": "N",
+            "ts": 1795809600,
+            "p": -189.0
           },
           {
             "t": "KXMVECROSSCATEGORY-S2026EMU7Z7AWPMBWJOJ4-QMZPUNSHX",
@@ -147040,7 +147063,8 @@
       "openPositions": 0,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "prophetsoothsayer",
@@ -156631,65 +156655,65 @@
       "addedAt": "2026-11-27",
       "form20": {
         "n": 20,
-        "w": 18,
-        "l": 2,
+        "w": 19,
+        "l": 1,
         "settled": 20,
-        "pnl": 110.63,
-        "dots": "WWWWWWLWWWWWWWWLWWWW",
+        "pnl": 511.34,
+        "dots": "WWWWWWWWWWWWWWWLWWWW",
         "bets": [
           {
-            "t": "KXGRECUPTOTAL-26DEC02AEKAST-6",
+            "t": "KXAPFDDHTOTAL-26DEC02RECLUQ-6",
             "y": "N",
             "ts": 1796241600,
-            "p": 7.19
+            "p": 45.36
           },
           {
-            "t": "KXCOPADELREYGAME-26DEC02ARORCC-ARO",
+            "t": "KXCOPPAITALIATOTAL-26DEC02COMCRE-4",
+            "y": "N",
+            "ts": 1796241600,
+            "p": 27.67
+          },
+          {
+            "t": "KXLALIGA1HTOTAL-26DEC02RSORMA-4",
+            "y": "N",
+            "ts": 1796241600,
+            "p": 40.6
+          },
+          {
+            "t": "KXGRECUPTOTAL-26DEC02OFIVOL-5",
+            "y": "N",
+            "ts": 1796241600,
+            "p": 39.11
+          },
+          {
+            "t": "KXBOLPDIVGAME-26DEC02ORPBOL-BOL",
             "y": "Y",
             "ts": 1796241600,
-            "p": 20.2
+            "p": 23.94
           },
           {
-            "t": "KXARGNACBGAME-26DEC02DMAATL-DMA",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": 12.14
-          },
-          {
-            "t": "KXLIGAMX1HTOTAL-26DEC02TOLCRA-4",
+            "t": "KXGRECUPTOTAL-26DEC02AEKAST-4",
             "y": "N",
             "ts": 1796241600,
-            "p": 10.5
+            "p": 46.6
           },
           {
-            "t": "KXLALIGA1HTOTAL-26DEC02RSORMA-3",
+            "t": "KXGRECUPTOTAL-26DEC02NVOMAR-6",
             "y": "N",
             "ts": 1796241600,
-            "p": 8.91
+            "p": 28.58
           },
           {
-            "t": "KXLIGAMX1HTOTAL-26DEC02TOLCRA-3",
+            "t": "KXCZEFLTOTAL-26DEC02SLOBAN-5",
             "y": "N",
             "ts": 1796241600,
-            "p": 7.34
+            "p": 66.93
           },
           {
-            "t": "KXISRPLTOTAL-26DEC02MAHBEI-4",
+            "t": "KXCOPADELREYTOTAL-26DEC02CEUCAD-4",
             "y": "N",
             "ts": 1796241600,
-            "p": -124.99
-          },
-          {
-            "t": "KXBRASILEIRO1HTOTAL-26DEC02CRCOR-2",
-            "y": "N",
-            "ts": 1796241600,
-            "p": 8.82
-          },
-          {
-            "t": "KXMLSTOTAL-26DEC02NEPHI-5",
-            "y": "N",
-            "ts": 1796241600,
-            "p": 7.0
+            "p": 39.03
           },
           {
             "t": "KXMVECROSSCATEGORY-S202622VLIDRP3AT2ORGU-VPA3AZJTV",
@@ -156771,11 +156795,11 @@
         ],
         "partial": true
       },
-      "closedPnl30": 26578.03,
+      "closedPnl30": 13775.86,
       "hedge": {
-        "events": 2376,
-        "ladder": 444,
-        "twoSided": 2,
+        "events": 360,
+        "ladder": 35,
+        "twoSided": 0,
         "flag": false
       },
       "followingPicks": [],
@@ -156784,7 +156808,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Beeenis",
@@ -215757,26 +215782,26 @@
         "w": 16,
         "l": 4,
         "settled": 20,
-        "pnl": 602.53,
-        "dots": "WWLWWWWWWWWWLWWWWLLW",
+        "pnl": 623.21,
+        "dots": "LWWWWWWWWWWWLWWWWLLW",
         "bets": [
-          {
-            "t": "KXNFLRSHYDS-26NOV22BALCAR-BALDHENRY22-40",
-            "y": "Y",
-            "ts": 1795377600,
-            "p": 39.7
-          },
-          {
-            "t": "KXNFLRECYDS-26NOV22TENDAL-DALGPICKENS3-50",
-            "y": "Y",
-            "ts": 1795377600,
-            "p": 62.77
-          },
           {
             "t": "KXNFLSPREAD-26NOV22JACNYG-JAC3",
             "y": "Y",
             "ts": 1795377600,
             "p": -150.0
+          },
+          {
+            "t": "KXNFLRECYDS-26NOV22TENDAL-DALCLAMB88-70",
+            "y": "Y",
+            "ts": 1795377600,
+            "p": 54.33
+          },
+          {
+            "t": "KXNFLRECYDS-26NOV22TBDET-DETSLAPORTA87-25",
+            "y": "Y",
+            "ts": 1795377600,
+            "p": 68.82
           },
           {
             "t": "KXNCAAMBTOTAL-26NOV24DSUCHAT-152",
@@ -215895,7 +215920,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "hoopfan",
@@ -261039,7 +261065,8 @@
       "openPositions": 3,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 1
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "Hammy001",
@@ -263916,19 +263943,19 @@
       "tape30d": 718.02,
       "ageDays": 339,
       "graded": {
-        "n": 118,
-        "w": 107,
-        "l": 11,
+        "n": 119,
+        "w": 109,
+        "l": 10,
         "roi": null,
-        "profit": 44444.25,
+        "profit": 44968.74,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 118,
-        "w": 107,
-        "l": 11,
+        "n": 119,
+        "w": 109,
+        "l": 10,
         "roi": null,
-        "profit": 44444.25,
+        "profit": 44968.74,
         "sample": "positions"
       },
       "sports": {
@@ -263941,63 +263968,51 @@
         }
       },
       "bestAt": "Tennis",
-      "recordLine": "unknown.address \u00b7 107-11 \u00b7 Best at Tennis \u00b7 +$188.5k all",
+      "recordLine": "unknown.address \u00b7 109-10 \u00b7 Best at Tennis \u00b7 +$188.5k all",
       "addedAt": "2026-11-29",
       "form20": {
         "n": 20,
-        "w": 18,
-        "l": 2,
+        "w": 20,
+        "l": 0,
         "settled": 20,
-        "pnl": 80.35,
-        "dots": "LLWWWWWWWWWWWWWWWWWW",
+        "pnl": 8596.98,
+        "dots": "WWWWWWWWWWWWWWWWWWWW",
         "bets": [
           {
-            "t": "KXATPCHALLENGERMATCH-26DEC01VASMAR-MAR",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": -1796.24
-          },
-          {
-            "t": "KXATPCHALLENGERMATCH-26DEC01VASMAR-VAS",
+            "t": "KXITFMATCH-26DEC01GAVGUS-GAV",
             "y": "N",
             "ts": 1796155200,
-            "p": -1398.59
+            "p": 2664.81
           },
           {
-            "t": "KXITFMATCH-26DEC01GOMLOP-GOM",
-            "y": "N",
-            "ts": 1796155200,
-            "p": 197.7
-          },
-          {
-            "t": "KXITFMATCH-26DEC01GOMLOP-LOP",
+            "t": "KXITFMATCH-26DEC01GAVGUS-GUS",
             "y": "Y",
             "ts": 1796155200,
-            "p": 197.7
+            "p": 2737.73
           },
           {
-            "t": "KXITFMATCH-26DEC01STEABD-ABD",
-            "y": "N",
-            "ts": 1796155200,
-            "p": 384.04
-          },
-          {
-            "t": "KXITFMATCH-26DEC01STEABD-STE",
+            "t": "KXITFMATCH-26DEC01QABSEL-QAB",
             "y": "Y",
             "ts": 1796155200,
-            "p": 457.06
+            "p": 48.34
           },
           {
-            "t": "KXITFMATCH-26DEC01IUTSHI-IUT",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": 65.8
-          },
-          {
-            "t": "KXITFMATCH-26DEC01IUTSHI-SHI",
+            "t": "KXITFMATCH-26DEC01QABSEL-SEL",
             "y": "N",
             "ts": 1796155200,
-            "p": 50.19
+            "p": 47.0
+          },
+          {
+            "t": "KXITFMATCH-26DEC01SHITOS-SHI",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 445.11
+          },
+          {
+            "t": "KXITFMATCH-26DEC01SHITOS-TOS",
+            "y": "N",
+            "ts": 1796155200,
+            "p": 405.94
           },
           {
             "t": "KXITFMATCH-26DEC02AJDNEI-AJD",
@@ -264070,12 +264085,24 @@
             "y": "Y",
             "ts": 1796241600,
             "p": 16.46
+          },
+          {
+            "t": "KXITFMATCH-26DEC03PLUCAS-CAS",
+            "y": "N",
+            "ts": 1796328000,
+            "p": 104.49
+          },
+          {
+            "t": "KXITFMATCH-26DEC03PLUCAS-PLU",
+            "y": "Y",
+            "ts": 1796328000,
+            "p": 220.87
           }
         ]
       },
-      "closedPnl30": 18253.69,
+      "closedPnl30": 18579.05,
       "hedge": {
-        "events": 59,
+        "events": 60,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -264086,7 +264113,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "steinydancer",
@@ -269407,138 +269435,138 @@
       "recordLine": "chosen.bovid \u00b7 466-155 \u00b7 Best at Soccer \u00b7 +$27.4k all",
       "addedAt": "2026-11-30",
       "form20": {
-        "n": 19,
-        "w": 19,
-        "l": 0,
+        "n": 18,
+        "w": 1,
+        "l": 17,
         "settled": 20,
-        "pnl": 406.01,
-        "dots": "WWWWWWPWWWWWWWWWWWWW",
+        "pnl": -522.57,
+        "dots": "LLLLLLLLLLPLLLLWLLLP",
         "bets": [
           {
-            "t": "KXESOCCERGAME-26DEC021736ROONPEDR-PEDR",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021320MEIANNI-ANNI",
+            "y": "N",
             "ts": 1796241600,
-            "p": 15.44
+            "p": -54.74
           },
           {
-            "t": "KXESOCCERGAME-26DEC021740MORDNINJ-NINJ",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021511MEIANNI-TIE",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 11.02
+            "p": -43.71
           },
           {
-            "t": "KXESOCCERGAME-26DEC021740MORDNINJ-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021830LEXINICO-LEXI",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 7.43
+            "p": -54.5
           },
           {
-            "t": "KXESOCCERGAME-26DEC021749LEXINICO-LEXI",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021954LEXINICO-NICO",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 12.76
+            "p": -67.57
           },
           {
-            "t": "KXESOCCERGAME-26DEC021817DECLFREN-FREN",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC022030MAVININJ-TIE",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 11.42
+            "p": -34.55
           },
           {
-            "t": "KXESOCCERGAME-26DEC021830LEXINICO-NICO",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC020040ADRIROSE-ADRI",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 26.04
+            "p": -46.82
           },
           {
-            "t": "KXESOCCERGAME-26DEC021832JULYLUCY-LUCY",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC020204NAZAFRAN-FRAN",
+            "y": "N",
             "ts": 1796241600,
-            "p": 0.03
+            "p": -27.06
           },
           {
-            "t": "KXESOCCERGAME-26DEC021836MAVININJ-NINJ",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC020642NAZAFRAN-FRAN",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 31.69
+            "p": -36.29
           },
           {
-            "t": "KXESOCCERGAME-26DEC021844NICOALIC-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021113OLIVFLOR-FLOR",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 7.43
+            "p": -29.36
           },
           {
-            "t": "KXESOCCERGAME-26DEC021859DECLFREN-FREN",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021128FROSOUSM-OUSM",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 21.85
+            "p": -44.1
           },
           {
-            "t": "KXESOCCERGAME-26DEC021904MORDNINJ-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC020854OLIVMIA-OLIV",
+            "y": "N",
             "ts": 1796241600,
-            "p": 11.0
+            "p": 0.37
           },
           {
-            "t": "KXESOCCERGAME-26DEC021912LEXINICO-LEXI",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021238RENDELAS-ELAS",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 19.11
+            "p": -25.17
           },
           {
-            "t": "KXESOCCERGAME-26DEC021918MAVININJ-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021132KROCARKO-ARKO",
+            "y": "N",
             "ts": 1796241600,
-            "p": 58.95
+            "p": -13.92
           },
           {
-            "t": "KXESOCCERGAME-26DEC021927DANNROON-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021524FROSOUSM-TIE",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 34.26
+            "p": -17.84
           },
           {
-            "t": "KXESOCCERGAME-26DEC021932MAVIMORD-MAVI",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021346OLIVFLOR-FLOR",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 65.51
+            "p": -12.17
           },
           {
-            "t": "KXESOCCERGAME-26DEC021940LEXIALIC-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC020113BRONTHAL-THAL",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 2.5
+            "p": 1.94
           },
           {
-            "t": "KXESOCCERGAME-26DEC021954LEXINICO-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021230KROCNYVE-TIE",
+            "y": "N",
             "ts": 1796241600,
-            "p": 37.35
+            "p": -12.74
           },
           {
-            "t": "KXESOCCERGAME-26DEC022008NICOALIC-ALIC",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC020707ADRIROSE-ROSE",
+            "y": "N",
             "ts": 1796241600,
-            "p": 14.34
+            "p": -2.46
           },
           {
-            "t": "KXESOCCERGAME-26DEC022009DANNROON-TIE",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021413OLIVMIA-MIA",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 17.02
+            "p": -2.03
           },
           {
-            "t": "KXESOCCERGAME-26DEC022022LEXIALIC-ALIC",
-            "y": "",
+            "t": "KXESOCCERGAME-26DEC021008KROCARKO-KROC",
+            "y": "Y",
             "ts": 1796241600,
-            "p": 0.86
+            "p": 0.15
           }
         ]
       },
-      "closedPnl30": 2437.36,
+      "closedPnl30": -1623.33,
       "hedge": {
-        "events": 524,
+        "events": 300,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -269549,7 +269577,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Runitup25",
@@ -275386,7 +275415,8 @@
       "openPositions": 42,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "cute.grouse8744",
@@ -277212,35 +277242,35 @@
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
-        "w": 13,
-        "l": 7,
+        "w": 10,
+        "l": 10,
         "settled": 20,
-        "pnl": 243.32,
-        "dots": "LWWWWWWWLWWLLLLWLWWW",
+        "pnl": 95.83,
+        "dots": "LLLLWWWWLWWLLLLWLWWW",
         "bets": [
           {
-            "t": "KXNFLGAME-26NOV26CHIDET-DET",
-            "y": "Y",
+            "t": "KXNFLREC-26NOV26KCBUF-KCXWORTHY1-3",
+            "y": "",
             "ts": 1795723200,
-            "p": -59.32
+            "p": -25.65
           },
           {
-            "t": "KXNFLSPREAD-26NOV26KCBUF-BUF4",
-            "y": "N",
+            "t": "KXNFLRECYDS-26NOV26KCBUF-KCJDOWNS2-30",
+            "y": "",
             "ts": 1795723200,
-            "p": 49.02
+            "p": -11.51
           },
           {
-            "t": "KXNFLPASSCOMP-26NOV26PHIDAL-PHIJMILTON10-19",
-            "y": "Y",
+            "t": "KXNFLTD-26NOV26KCBUF-KCRRICE4-1",
+            "y": "",
             "ts": 1795723200,
-            "p": 43.2
+            "p": -16.65
           },
           {
-            "t": "KXNFLTD-26NOV26PHIDAL-PHIDSMITH6-1",
-            "y": "Y",
+            "t": "KXNFLTOTAL-26NOV26KCBUF-42",
+            "y": "",
             "ts": 1795723200,
-            "p": 33.24
+            "p": -27.54
           },
           {
             "t": "KXNFLTOTAL-26NOV27DENPIT-62",
@@ -277353,7 +277383,8 @@
       "openPositions": 23,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "round.brain",
@@ -277868,21 +277899,9 @@
         "w": 16,
         "l": 4,
         "settled": 20,
-        "pnl": 1930.02,
-        "dots": "WWLWWWWLWWWWWWWWWWLL",
+        "pnl": 1624.98,
+        "dots": "LWWWWWWLWWWWWWWWWWLL",
         "bets": [
-          {
-            "t": "KXCOPADELREYTOTAL-26DEC01REUSAN-6",
-            "y": "N",
-            "ts": 1796155200,
-            "p": 686.83
-          },
-          {
-            "t": "KXATPCHALLENGERMATCH-26DEC01SZYBOR-BOR",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": 184.2
-          },
           {
             "t": "KXATPCHALLENGERMATCH-26DEC01PALIVA-IVA",
             "y": "",
@@ -277912,6 +277931,18 @@
             "y": "Y",
             "ts": 1796155200,
             "p": 885.17
+          },
+          {
+            "t": "KXEPLTOTAL-26DEC01COVIPS-5",
+            "y": "N",
+            "ts": 1796155200,
+            "p": 352.51
+          },
+          {
+            "t": "KXCOPADELREYTOTAL-26DEC01HUEGIR-6",
+            "y": "N",
+            "ts": 1796155200,
+            "p": 213.48
           },
           {
             "t": "KXMVECROSSCATEGORY-S20267BJ4MD3W3XDFZLXF-3YX5UWY3Y",
@@ -277996,9 +278027,9 @@
           }
         ]
       },
-      "closedPnl30": 8538.44,
+      "closedPnl30": 19778.64,
       "hedge": {
-        "events": 450,
+        "events": 371,
         "ladder": 7,
         "twoSided": 0,
         "flag": false
@@ -278006,10 +278037,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 1,
+      "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "accountant",
@@ -285582,7 +285614,8 @@
       "pickSource": "posts",
       "rejectNote": null,
       "lastChecked": 1796309014,
-      "pickCount": 3
+      "pickCount": 3,
+      "followCount": 3
     },
     {
       "nickname": "chedbeans",
@@ -299733,11 +299766,11 @@
           }
         ]
       },
-      "closedPnl30": 97650.12,
+      "closedPnl30": 61121.71,
       "hedge": {
-        "events": 649,
-        "ladder": 24,
-        "twoSided": 5,
+        "events": 353,
+        "ladder": 3,
+        "twoSided": 0,
         "flag": false
       },
       "followingPicks": [],
@@ -299746,7 +299779,8 @@
       "openPositions": 0,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Xxkrizkrozxx",
@@ -319461,17 +319495,17 @@
       "addedAt": "2026-12-01",
       "form20": {
         "n": 20,
-        "w": 14,
-        "l": 6,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 6081.77,
-        "dots": "LWWWLWWLWLWWWLWWLWWW",
+        "pnl": 7581.29,
+        "dots": "WWWWLWWLWLWWWLWWLWWW",
         "bets": [
           {
-            "t": "KXATPCHALLENGERMATCH-26NOV23BARPER-BAR",
+            "t": "KXATPCHALLENGERMATCH-26NOV23IANSMI-SMI",
             "y": "",
             "ts": 1795464000,
-            "p": -1345.06
+            "p": 154.46
           },
           {
             "t": "KXATPCHALLENGERMATCH-26NOV24SAMMIL-MIL",
@@ -319602,7 +319636,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "shark23",
@@ -331836,52 +331871,33 @@
       "tape30d": -45.4,
       "ageDays": 305,
       "graded": {
-        "n": 59,
-        "w": 53,
-        "l": 6,
+        "n": 62,
+        "w": 55,
+        "l": 7,
         "roi": null,
-        "profit": 9401.1,
+        "profit": 9418.63,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 59,
-        "w": 53,
-        "l": 6,
+        "n": 62,
+        "w": 55,
+        "l": 7,
         "roi": null,
-        "profit": 9401.1,
+        "profit": 9418.63,
         "sample": "positions"
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "sgmb49 \u00b7 53-6 \u00b7 +$9.82k all",
+      "recordLine": "sgmb49 \u00b7 55-7 \u00b7 +$9.82k all",
       "addedAt": "2026-12-01",
       "form20": {
         "n": 20,
-        "w": 20,
-        "l": 0,
+        "w": 19,
+        "l": 1,
         "settled": 20,
-        "pnl": 2411.93,
-        "dots": "WWWWWWWWWWWWWWWWWWWW",
+        "pnl": 1154.31,
+        "dots": "WWWWWWWWWWWWWWWWWLWW",
         "bets": [
-          {
-            "t": "SENATEAK-26-R",
-            "y": "N",
-            "ts": 1794974354,
-            "p": 469.28,
-            "ti": "Will Republicans win the Senate race in Alaska?"
-          },
-          {
-            "t": "KXDEMVICECHAIR120-26NOV19-LUND",
-            "y": "Y",
-            "ts": 1795118400,
-            "p": 292.69
-          },
-          {
-            "t": "KXDEMVICECHAIR120-26NOV19-SJAC",
-            "y": "N",
-            "ts": 1795118400,
-            "p": 513.18
-          },
           {
             "t": "KXMINLEAD120-26NOV30-JJOR",
             "y": "Y",
@@ -331980,6 +331996,24 @@
             "p": 4.23
           },
           {
+            "t": "KXVANHOLLENBACKERS-27JAN03-SCOL",
+            "y": "N",
+            "ts": 1799006400,
+            "p": 22.98
+          },
+          {
+            "t": "KXVANHOLLENBACKERS-27JAN03-JSTR",
+            "y": "",
+            "ts": 1799006400,
+            "p": -13.59
+          },
+          {
+            "t": "KXSCHUMERBACKERS-27JAN03-CMUR",
+            "y": "N",
+            "ts": 1799006400,
+            "p": 8.14
+          },
+          {
             "t": "KXLEADERSALL-27JAN15",
             "y": "Y",
             "ts": 1800043200,
@@ -331987,7 +332021,7 @@
           }
         ]
       },
-      "closedPnl30": 1859.01,
+      "closedPnl30": 1876.54,
       "hedge": {
         "events": 47,
         "ladder": 4,
@@ -331997,10 +332031,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 16,
+      "openPositions": 13,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Sheldogg83",
@@ -333198,17 +333233,17 @@
       "addedAt": "2026-12-01",
       "form20": {
         "n": 8,
-        "w": 4,
-        "l": 4,
+        "w": 5,
+        "l": 3,
         "settled": 20,
-        "pnl": 30.45,
-        "dots": "LPPPPPLPPLWLPWWPPPPW",
+        "pnl": 1484.4,
+        "dots": "WPPPPPLPPLWLPWWPPPPW",
         "bets": [
           {
-            "t": "KXNBAGAME-26NOV22DETATL-DET",
+            "t": "KXNFLGAME-26NOV22MINSF-SF",
             "y": "",
             "ts": 1795377600,
-            "p": -2.97
+            "p": 1450.98
           },
           {
             "t": "KXITFMATCH-26NOV23LAKNAK-LAK",
@@ -333329,7 +333364,7 @@
       },
       "closedPnl30": 5373.58,
       "hedge": {
-        "events": 215,
+        "events": 216,
         "ladder": 0,
         "twoSided": 1,
         "flag": false
@@ -333337,10 +333372,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "ab2fresh",
@@ -341730,7 +341766,8 @@
       "openPositions": 7,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "TheFireNextTime",
@@ -342695,44 +342732,44 @@
         "w": 10,
         "l": 8,
         "settled": 20,
-        "pnl": 843.3,
-        "dots": "WLWWWLLLWWLLWLWPLWPW",
+        "pnl": 859.07,
+        "dots": "WLWLWWLLWWLLWLWPLWPW",
         "bets": [
           {
-            "t": "KXNHLTEAMTOTAL-26DEC01CGYDET-CGY2",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": 0.96
-          },
-          {
-            "t": "KXNHLTEAMTOTAL-26DEC01CGYDET-CGY4",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": -2.58
-          },
-          {
-            "t": "KXNHLGAME-26DEC01CGYDET-DET",
+            "t": "KXNHLGAME-26DEC01SJNJ-SJ",
             "y": "N",
             "ts": 1796155200,
-            "p": 1.84
+            "p": 3.82
           },
           {
-            "t": "KXNHLGAME-26DEC01VANWSH-WSH",
+            "t": "KXNHLGAME-26DEC01BUFEDM-BUF",
             "y": "Y",
             "ts": 1796155200,
-            "p": 0.66
+            "p": -8.39
           },
           {
-            "t": "KXNHLTEAMTOTAL-26DEC01DALSEA-SEA3",
+            "t": "KXNHLGAME-26DEC01VGKLA-LA",
             "y": "N",
             "ts": 1796155200,
-            "p": 0.6
+            "p": 4.41
           },
           {
-            "t": "KXNHLTEAMTOTAL-26DEC01FLANYI-FLA6",
+            "t": "KXNHLSPREAD-26DEC01CGYDET-CGY3",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": -3.96
+          },
+          {
+            "t": "KXNHLSPREAD-26DEC01COLBOS-COL3",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 14.77
+          },
+          {
+            "t": "KXNHLSPREAD-26DEC01SJNJ-NJ4",
             "y": "N",
             "ts": 1796155200,
-            "p": -2.35
+            "p": 4.25
           },
           {
             "t": "KXNHLGAME-26DEC02WPGUTA-WPG",
@@ -342820,11 +342857,11 @@
           }
         ]
       },
-      "closedPnl30": -329.41,
+      "closedPnl30": -40.55,
       "hedge": {
-        "events": 636,
-        "ladder": 99,
-        "twoSided": 19,
+        "events": 300,
+        "ladder": 34,
+        "twoSided": 4,
         "flag": false
       },
       "followingPicks": [
@@ -342862,7 +342899,8 @@
       "openPositions": 9,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 1
     },
     {
       "nickname": "ideomotor.effect",
@@ -445103,7 +445141,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Burgerly",
@@ -456982,7 +457021,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "ceds11",
@@ -472780,17 +472820,17 @@
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
-        "w": 16,
-        "l": 4,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 619.02,
-        "dots": "WLWWWLLWWWWWLWWWWWWW",
+        "pnl": 421.98,
+        "dots": "LLWWWLLWWWWWLWWWWWWW",
         "bets": [
           {
-            "t": "KXNFLGAME-26OCT05ATLNO-ATL",
+            "t": "KXMLBGAME-26OCT051700CWSCLE-CLE",
             "y": "Y",
             "ts": 1791230400,
-            "p": 97.04
+            "p": -100.0
           },
           {
             "t": "KXMLBGAME-26OCT061800LADATL-ATL",
@@ -472950,7 +472990,8 @@
       "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 1
     },
     {
       "nickname": "noedgefound",
@@ -523835,7 +523876,8 @@
       "openPositions": 39,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "minimal.trout4697",
@@ -534169,7 +534211,8 @@
       "openPositions": 9,
       "pickSource": "positions+posts",
       "lastChecked": 1796309014,
-      "pickCount": 3
+      "pickCount": 3,
+      "followCount": 3
     },
     {
       "nickname": "seannyboy",
@@ -554410,18 +554453,142 @@
         "l": 9,
         "settled": 20,
         "pnl": 366.3,
-        "dots": "LWWWWLLLLWLWLLWWLWWP"
+        "dots": "LWWWWLLLLWLWLLWWLWWP",
+        "bets": [
+          {
+            "t": "KXNCAAFGAME-26NOV28LSUARK-ARK",
+            "y": "Y",
+            "ts": 1795896000,
+            "p": -11.3
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28KUOKST-OKST",
+            "y": "Y",
+            "ts": 1795896000,
+            "p": 49.39
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28BAYHOU-HOU",
+            "y": "",
+            "ts": 1795896000,
+            "p": 81.5
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28SACHAW-HAW",
+            "y": "",
+            "ts": 1795896000,
+            "p": 63.14
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM",
+            "y": "",
+            "ts": 1795896000,
+            "p": 55.24
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026TJIWKPSKLF5H66RR-Y3FCR746X",
+            "y": "Y",
+            "ts": 1795978575,
+            "p": -0.71,
+            "ti": "yes UIC,yes Appalachian St.,yes Wyoming,yes American,yes Tulsa,yes Oregon St.,yes East Tennessee St.,yes Boise"
+          },
+          {
+            "t": "KXNCAAMBGAME-26NOV29MEMDAY-MEM",
+            "y": "Y",
+            "ts": 1795982400,
+            "p": -29.62
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026JIE2DOQ32HFUN3EN-RQQYSAHJF",
+            "y": "Y",
+            "ts": 1795987587,
+            "p": -1.0,
+            "ti": "yes C.J. Stroud: 175+,yes Justice Hill: 2+,yes David Montgomery: 2+,yes Justice Hill: 40+,yes David Montgomery"
+          },
+          {
+            "t": "KXNBAGAME-26NOV30NOPSAC-SAC",
+            "y": "Y",
+            "ts": 1796068800,
+            "p": -50.0
+          },
+          {
+            "t": "KXNFLGAME-26NOV30CARTB-CAR",
+            "y": "",
+            "ts": 1796068800,
+            "p": 70.19
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC01DUKEFLA-FLA",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": -56.0
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC01ARKUNC-ARK",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 17.43
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC02GTMSST-GT",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -18.99
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC02ALAMIA-ALA",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -15.33
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC02WASHUSC-USC",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 20.3
+          },
+          {
+            "t": "KXNBAGAME-26DEC02LALNOP-LAL",
+            "y": "",
+            "ts": 1796241600,
+            "p": 49.99
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC02CALUTAH-UTAH",
+            "y": "",
+            "ts": 1796241600,
+            "p": -5.12
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC02UKUVA-UK",
+            "y": "",
+            "ts": 1796241600,
+            "p": 140.01
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC02UNLVSF-UNLV",
+            "y": "",
+            "ts": 1796241600,
+            "p": 7.5
+          },
+          {
+            "t": "KXDWTSTOP3-26DEC31-HSHU",
+            "y": "",
+            "ts": 1798747200,
+            "p": -0.32
+          }
+        ]
       },
       "closedPnl30": 1749.3,
       "hedge": {
-        "events": 77,
+        "events": 79,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
       },
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 3,
       "pickSource": "positions",
       "lastChecked": 1796309014,
       "pickCount": 0,
@@ -562194,7 +562361,142 @@
         "l": 8,
         "settled": 20,
         "pnl": 818.97,
-        "dots": "LPLPLPLPWLWWWWWLLWPL"
+        "dots": "LPLPLPLPWLWWWWWLLWPL",
+        "bets": [
+          {
+            "t": "KXMVECROSSCATEGORY-S20265ADE5KEL7F62E7WP-6UCDDNUYM",
+            "y": "Y",
+            "ts": 1792548277,
+            "p": -0.96,
+            "ti": "yes Oklahoma City,yes New York,yes Orlando,yes Brooklyn,yes Toronto,yes Houston,yes Los Angeles L,yes Indiana,"
+          },
+          {
+            "t": "KXNBA1HTOTAL-26OCT21MINMIA-117",
+            "y": "",
+            "ts": 1792612800,
+            "p": -0.48
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026T2LOHIR4SEGHWHQR-ZHEKWCXMT",
+            "y": "Y",
+            "ts": 1792633607,
+            "p": -9.94,
+            "ti": "no Over 233.5 points,no Over 219.5 points,no Over 239.5 points,no Over 239.5 points,no Over 238.5 points,no Ov"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026JG3G46SEGW6WA4PZ-GYFKD43K4",
+            "y": "Y",
+            "ts": 1792634692,
+            "p": -0.07,
+            "ti": "yes Houston,yes Orlando wins by over 2.5 points,yes Brooklyn wins by over 3.5 points,yes Toronto wins by over "
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026Q6NLBLJYLPEMX2W5-ETETPEGZA",
+            "y": "Y",
+            "ts": 1792721813,
+            "p": -9.97,
+            "ti": "yes Donovan Mitchell: 2+,yes James Harden: 1+,yes Jared McCain: 2+,yes Shai Gilgeous-Alexander: 1+,yes Donovan"
+          },
+          {
+            "t": "KXNFLGAME-26NOV01LVNYJ-LV",
+            "y": "Y",
+            "ts": 1793563200,
+            "p": 0.01
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026DZHSWTK6RUGWFPKU-VFNFGWDC6",
+            "y": "Y",
+            "ts": 1793567293,
+            "p": -9.7,
+            "ti": "yes Trey McBride: 1+,yes CeeDee Lamb: 1+,yes Bijan Robinson: 1+,yes Derrick Henry: 1+,yes Josh Allen: 1+,yes Q"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026YKLLQAPHIV4XSISB-WLIQQONND",
+            "y": "Y",
+            "ts": 1793568193,
+            "p": -0.01,
+            "ti": "yes CeeDee Lamb: 1+,yes Javonte Williams: 1+,yes Bucky Irving: 1+,yes James Cook III: 1+,yes Quinshon Judkins:"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S20264DNYSBFDJ2J7E6K4-PSUT35T26",
+            "y": "",
+            "ts": 1793569728,
+            "p": 1.26,
+            "ti": "yes Dallas,yes Buffalo,yes Pittsburgh,yes Jacksonville,yes Los Angeles R,yes New England,yes Washington,yes Ci"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026X33FF5G7KC2MPGKM-BS4P7QEL6",
+            "y": "Y",
+            "ts": 1793594343,
+            "p": -1.58,
+            "ti": "yes Jayden Daniels: 200+,yes Dallas Goedert: 5+,no Dallas Goedert: 70+,yes Rachaad White: 60+"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY0-S2026S6HWXMDENTOV7277-SXXITJGXI",
+            "y": "Y",
+            "ts": 1794199632,
+            "p": 539.47,
+            "ti": "yes Jacksonville,yes Seattle,yes Cincinnati,yes Dallas,yes Denver,yes Detroit,yes Houston,yes Los Angeles R,ye"
+          },
+          {
+            "t": "KXNFLGAME-26NOV09BUFMIN-BUF",
+            "y": "Y",
+            "ts": 1794254400,
+            "p": 313.54
+          },
+          {
+            "t": "KXATPCHALLENGERMATCH-26NOV10ANDPIE-AND",
+            "y": "Y",
+            "ts": 1794340800,
+            "p": 6.88
+          },
+          {
+            "t": "KXT20MATCH-26NOV100615JBOSRO-SRO",
+            "y": "Y",
+            "ts": 1794340800,
+            "p": 4.89
+          },
+          {
+            "t": "KXNCAAMBGAME-26NOV11FDUETAM-FDU",
+            "y": "Y",
+            "ts": 1794427200,
+            "p": 2.09
+          },
+          {
+            "t": "KXATPCHALLENGERMATCH-26NOV11MARGAS-GAS",
+            "y": "",
+            "ts": 1794427200,
+            "p": -6.56
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026H3UCWH4F7CWBXRKG-3DFIAJ5WQ",
+            "y": "Y",
+            "ts": 1794450616,
+            "p": -1.0,
+            "ti": "yes Brooklyn,yes Boston,yes New York,yes Memphis,yes Houston,yes Los Angeles L,yes Oklahoma City,yes Orlando,y"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY-S2026URCK6MJMULKCSVLZ-QGO3N6I6M",
+            "y": "Y",
+            "ts": 1794454591,
+            "p": 1.22,
+            "ti": "yes Los Angeles L,yes San Antonio"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY0-S2026C46UI3PZRT7AZS6U-TUHV3JMZ4",
+            "y": "",
+            "ts": 1794544160,
+            "p": -0.15,
+            "ti": "yes New York G,yes Buffalo,yes Jacksonville,yes Kansas City,yes Los Angeles R,yes Detroit,yes Cincinnati,yes S"
+          },
+          {
+            "t": "KXMVECROSSCATEGORY0-S2026755AWD7JKSZT5WEG-NAOKCMQ2A",
+            "y": "Y",
+            "ts": 1795382110,
+            "p": -9.97,
+            "ti": "yes Houston,yes Kansas City,yes Carolina,yes Jacksonville,yes Denver,yes Buffalo,yes San Francisco,yes Chicago"
+          }
+        ]
       },
       "closedPnl30": 320.84,
       "hedge": {
