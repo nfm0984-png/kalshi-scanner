@@ -213,7 +213,7 @@ SCAN_WORKERS = 6  # parallel inspect on the full scan so 200 pins + 200 rotates 
 MIN_FOLLOW_PNL_EARNER = 100000.0  # unused for follows; no-trade earners are Watching
 FOLLOW_HORIZON_DAYS = 30  # Best Cappers keeps near-term sports only, not months-out futures
 FOLLOW_HORIZON_SECS = FOLLOW_HORIZON_DAYS * 86400
-NEW_PER_SCAN_DEFAULT = 160  # each full scan: new official-board + tape names get first claim on the candidate batch
+NEW_PER_SCAN_DEFAULT = 250  # each full scan: new official-board + tape names get first claim on the candidate batch
 HOURLY_CANDIDATE_BATCH_DEFAULT = 400  # new/unreviewed + rotating actives (Best Cappers are always refreshed on top of this)
 
 
@@ -228,7 +228,7 @@ def _env_int(name, default, lo=0, hi=200):
 
 
 FOLLOW_LIGHT = os.environ.get("FOLLOW_LIGHT", "").strip().lower() in ("1", "true", "yes")
-NEW_PER_SCAN = _env_int("NEW_PER_SCAN", _env_int("NEW_NAMES", NEW_PER_SCAN_DEFAULT))
+NEW_PER_SCAN = _env_int("NEW_PER_SCAN", _env_int("NEW_NAMES", NEW_PER_SCAN_DEFAULT, hi=400), hi=400)
 HOURLY_CANDIDATE_BATCH = _env_int("HOURLY_CANDIDATE_BATCH", HOURLY_CANDIDATE_BATCH_DEFAULT, lo=20, hi=500)
 REVIEW_NEW = os.environ.get("REVIEW_NEW", "").strip().lower() in ("1", "true", "yes")
 SCAN_MODE = os.environ.get("KALSHI_SCAN_MODE", "scan").strip().lower()  # "scan" | "follow"
@@ -914,43 +914,109 @@ TAPE_SERIES = [
     # Dec 2 2026: wider discovery (each verified to return named traders)
     "KXNHLSPREAD", "KXNHLTOTAL", "KXMLBSPREAD", "KXMLBTOTAL",
     "KXWNBAGAME", "KXLALIGAGAME", "KXBUNDESLIGAGAME",
+    # Dec 3 2026: combos/parlays (where $1k+ combo bettors live), props and extra leagues.
+    # KXNCAABGAME above returns nothing; KXNCAAMBGAME is the live college-hoops series.
+    "KXMVECROSSCATEGORY", "KXMVECROSSCATEGORY0", "KXMVESPORTSMULTIGAMEEXTENDED",
+    "KXMVENFLMULTIGAME", "KXMVENFLSINGLEGAME", "KXNCAAMBGAME", "KXNCAAWBGAME",
+    "KXNFLANYTD", "KXNFLRECYDS", "KXNBA1HSPREAD", "KXATPCHALLENGERMATCH", "KXWTACHALLENGERMATCH",
 ]
-TAPE_PAGES_PER_SERIES = 2
+TAPE_PAGES_PER_SERIES = 5
+TAPE_WORKERS = 6
+
+
+def _tape_rows(series, pages):
+    """Read up to `pages` pages of one series tape with its own HTTP client (thread-safe)."""
+    http = lib.Http()
+    out, cursor = [], None
+    for _ in range(max(1, pages)):
+        params = {"limit": 100, "series_ticker": series}
+        if cursor:
+            params["cursor"] = cursor
+        data = http.get(f"{lib.SOCIAL}/trades", params) or {}
+        rows = data.get("trades") or []
+        out.extend(rows)
+        cursor = data.get("cursor")
+        if not cursor or not rows:
+            break
+    return series, out, http.calls
+
+
+def _trade_usd(tr):
+    """(taker_usd, maker_usd) notional of one tape print."""
+    try:
+        cnt = float(tr.get("count_fp") or tr.get("count") or 0)
+        px = float(tr.get("price_dollars") if tr.get("price_dollars") is not None else (float(tr.get("price") or 0) / 100.0))
+    except (TypeError, ValueError):
+        return 0.0, 0.0
+    yes_cost, no_cost = cnt * px, cnt * (1.0 - px)
+    if (tr.get("taker_side") or "").lower() == "yes":
+        return yes_cost, no_cost
+    return no_cost, yes_cost
 
 
 def fetch_sports_tape_names(http, people, log=print, pages_per_series=1):
-    """Add nicknames seen as maker/taker on public sports series tapes."""
+    """Add nicknames seen as maker/taker on public sports series tapes.
+
+    Series are read in parallel (own HTTP client each). Each name also records the
+    largest single print it was seen on (tapeUsd) so big bettors are reviewed first.
+    """
     added = 0
     pages = 0
-    for series in TAPE_SERIES:
-        cursor = None
-        for _ in range(max(1, pages_per_series)):
-            params = {"limit": 100, "series_ticker": series}
-            if cursor:
-                params["cursor"] = cursor
-            data = http.get(f"{lib.SOCIAL}/trades", params) or {}
-            pages += 1
-            rows = data.get("trades") or []
-            for tr in rows:
-                tk = tr.get("ticker") or ""
-                if tk and not lib.is_sports_ticker(tk):
+    results = []
+    with ThreadPoolExecutor(max_workers=TAPE_WORKERS) as pool:
+        for fut in [pool.submit(_tape_rows, series, pages_per_series) for series in TAPE_SERIES]:
+            try:
+                results.append(fut.result())
+            except Exception as e:
+                log("sports tape series failed: %s" % e)
+    for series, rows, _calls in results:
+        pages += max(1, (len(rows) + 99) // 100)
+        for tr in rows:
+            tk = tr.get("ticker") or ""
+            if tk and not lib.is_sports_ticker(tk):
+                continue
+            tk_usd, mk_usd = _trade_usd(tr)
+            for key, usd in (("maker_nickname", mk_usd), ("taker_nickname", tk_usd)):
+                nick = nick_key(tr.get(key) or "")
+                if not nick:
                     continue
-                for key in ("maker_nickname", "taker_nickname"):
-                    nick = nick_key(tr.get(key) or "")
-                    if not nick:
-                        continue
-                    rec = people.setdefault(nick, {"nickname": nick, "ranks": {}, "pnl": {}, "sources": []})
-                    was_new = not rec.get("sources")
-                    src = "sports tape %s" % series
-                    if src not in (rec.get("sources") or []):
-                        rec.setdefault("sources", []).append(src)
-                    if was_new:
-                        added += 1
-            cursor = data.get("cursor")
-            if not cursor or not rows:
-                break
+                rec = people.setdefault(nick, {"nickname": nick, "ranks": {}, "pnl": {}, "sources": []})
+                was_new = not rec.get("sources")
+                src = "sports tape %s" % series
+                if src not in (rec.get("sources") or []):
+                    rec.setdefault("sources", []).append(src)
+                if usd > (rec.get("tapeUsd") or 0):
+                    rec["tapeUsd"] = round(usd, 2)
+                if was_new:
+                    added += 1
     log("sports tape: %d new names from %d pages across %d series (pool now %d)" % (
         added, pages, len(TAPE_SERIES), len(people)))
+    return added
+
+
+def fetch_combo_board_names(http, people, log=print):
+    """Discovery only: names on the official Combos leaderboards (100 per window).
+
+    They are added like tape names (no board ranks, no profit ranks), so no follow gate
+    treats a Combos-board spot as a profit-board spot; every existing gate still decides.
+    """
+    added = 0
+    for period in BOARD_PERIODS:
+        for metric in BOARD_METRICS:
+            data = http.get(f"{lib.SOCIAL}/leaderboard", {"metric_name": metric, "category": "Combos", "time_period": period, "limit": 100}) or {}
+            for row in data.get("rank_list") or []:
+                nick = nick_key(row.get("nickname") or "")
+                if not nick:
+                    continue
+                rec = people.setdefault(nick, {"nickname": nick, "ranks": {}, "pnl": {}, "sources": []})
+                was_new = not rec.get("sources")
+                src = "combos board %s" % period
+                if src not in (rec.get("sources") or []):
+                    rec.setdefault("sources", []).append(src)
+                rec["comboBoard"] = True
+                if was_new:
+                    added += 1
+    log("combos boards: %d new names (pool now %d)" % (added, len(people)))
     return added
 
 
@@ -2128,6 +2194,61 @@ def merge_picks(*groups):
     return list(by.values())
 
 
+import threading
+SETTLE_CACHE_PATH = os.path.join(DATA_DIR, "settle_cache.json")
+SETTLE_CACHE_MAX = 20000
+CLOSED_DEEP_PAGES = 30     # closed-position pages (100 each) for a full last-20 on followed cappers
+CLOSED_SHALLOW_PAGES = 4
+_SETTLE = None
+_SETTLE_LOCK = threading.Lock()
+_SETTLE_DIRTY = False
+
+
+def _settle_cache():
+    global _SETTLE
+    with _SETTLE_LOCK:
+        if _SETTLE is None:
+            try:
+                _SETTLE = load_json(SETTLE_CACHE_PATH, {}) or {}
+            except Exception:
+                _SETTLE = {}
+        return _SETTLE
+
+
+def settle_lookup(http, ticker):
+    """(settle_ts, title) for a settled market; cached on disk because settled markets never change."""
+    global _SETTLE_DIRTY
+    cache = _settle_cache()
+    hit = cache.get(ticker)
+    if hit:
+        return hit[0], hit[1]
+    m = lib.market_quote(http, ticker, {}) or {}
+    ts = lib.iso_ts(m.get("settlement_ts")) or lib.iso_ts(m.get("settled_time"))
+    if not ts:
+        return None
+    title = (m.get("title") or m.get("yes_sub_title") or "")[:110]
+    with _SETTLE_LOCK:
+        cache[ticker] = [ts, title]
+        _SETTLE_DIRTY = True
+    return ts, title
+
+
+def save_settle_cache():
+    global _SETTLE_DIRTY
+    if _SETTLE is None or not _SETTLE_DIRTY:
+        return
+    with _SETTLE_LOCK:
+        items = _SETTLE
+        if len(items) > SETTLE_CACHE_MAX:
+            keep = sorted(items.items(), key=lambda kv: kv[1][0], reverse=True)[:SETTLE_CACHE_MAX]
+            items = dict(keep)
+        os.makedirs(DATA_DIR, exist_ok=True)
+        with open(SETTLE_CACHE_PATH, "w") as f:
+            json.dump(items, f, separators=(",", ":"))
+            f.write("\n")
+        _SETTLE_DIRTY = False
+
+
 def inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=80, old=None, need_tickers=None):
     """Return ('active', row) or ('rejected', reason, detail).
 
@@ -2146,6 +2267,8 @@ def inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=8
     prof = (http.get(f"{lib.SOCIAL}/profile", {"nickname": nick}) or {}).get("social_profile") or {}
     metrics = (http.get(f"{lib.SOCIAL}/profile/metrics", {"nickname": nick}) or {}).get("metrics") or {}
     holdings, trades, closed_holdings = [], [], []
+    _deep = False
+    _closed_more = False
     if not positions_hidden:
         vis2, holdings = lib.paginate_holdings(http, nick)
         if vis2 == "hidden":
@@ -2170,8 +2293,15 @@ def inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=8
             vis3, trades = lib.paginate_trades(http, nick, now, stop_ts, max_pages=trades_pages, need_tickers=auto_need)
             if vis3 == "hidden":
                 trades = []
-            # Closed positions for W-L / form (cheap extra pages).
-            _cv, closed_holdings = lib.paginate_holdings(http, nick, closed=True, max_pages=4)
+            # Closed positions for W-L / form. Kalshi returns them in NO chronological order,
+            # so a true last-20 needs the whole history for followed cappers (Dec 3 2026);
+            # light follow passes and rotating names keep 4 pages and merge with stored bets.
+            _have_bets = bool(((old or {}).get("form20") or {}).get("bets"))
+            _deep = is_pinned(nick) and (trades_pages is None or trades_pages > 20 or not _have_bets)
+            closed_pages = CLOSED_DEEP_PAGES if _deep else CLOSED_SHALLOW_PAGES
+            _cinfo = {}
+            _cv, closed_holdings = lib.paginate_holdings(http, nick, closed=True, max_pages=closed_pages, info=_cinfo)
+            _closed_more = bool(_cinfo.get("more"))
             if _cv == "hidden":
                 closed_holdings = []
     # Profile posts always — this is how hidden books like falcon999 publish picks.
@@ -2229,14 +2359,31 @@ def inspect_visible(http, nick, now, mcache, ecache, people, log, trades_pages=8
             extra = "%s%.0f%%" % ("+" if chosen["roi"] >= 0 else "", chosen["roi"])
         row["recordLine"] = rec_line(nick, chosen, row.get("pnl"), None, extra, row.get("bestAt"))
     try:
-        fm = fsc.form_from_closed_holdings(closed_holdings, open_tks, now)
+        _keep = bool(pin or picks or follow)
+        if _keep and closed_holdings and not _deep and len(closed_holdings) >= CLOSED_SHALLOW_PAGES * 90 \
+                and not ((old or {}).get("form20") or {}).get("bets"):
+            # a non-followed book that has a live pick: fetch its full history once so the dots are real
+            _cinfo = {}
+            _cv2, closed_holdings = lib.paginate_holdings(http, nick, closed=True, max_pages=CLOSED_DEEP_PAGES, info=_cinfo)
+            _closed_more = bool(_cinfo.get("more"))
+        old_bets = ((old or {}).get("form20") or {}).get("bets")
+        fm = fsc.form_from_closed_holdings(closed_holdings, open_tks, now, lookup=lambda tk: settle_lookup(http, tk), old_bets=old_bets, keep_bets=_keep)
         if fm:
             if fm.get("form20"):
                 row["form20"] = fm["form20"]
+                # history longer than the page cap: the 20 shown are the newest of what we could read
+                if _closed_more and (_deep or not old_bets):
+                    row["form20"]["partial"] = True
+                elif ((old or {}).get("form20") or {}).get("partial"):
+                    row["form20"]["partial"] = True
             if fm.get("closedPnl30") is not None:
                 row["closedPnl30"] = fm["closedPnl30"]
             if not row.get("sports") and fm.get("sports"):
                 row["sports"] = fm["sports"]
+        if not row.get("form20") and posts:
+            pf = fsc.form_from_posts(posts, old_bets=old_bets, keep_bets=_keep)
+            if pf:
+                row["form20"] = pf
         if holdings or closed_holdings:
             row["hedge"] = fsc.hedge_profile(holdings, closed_holdings)
     except Exception as e:
@@ -2652,7 +2799,8 @@ def enqueue_new(queue, people, known, n, now, log=print, front=False):
         r = sports_ranks(people, nick)
         sports = 0 if r else 1
         best = min([r.get(p) or 9999 for p in BOARD_PERIODS] or [9999])
-        return (profit, sports, best, nick.lower())
+        # tape/combos names: biggest single print first (was alphabetical), so $1k+ bettors are reviewed first
+        return (profit, sports, best, 0 if rec.get("comboBoard") else 1, -float(rec.get("tapeUsd") or 0), nick.lower())
     added, items = [], []
     for nick in sorted(people.keys(), key=sort_key):
         if len(added) >= n:
@@ -3373,6 +3521,7 @@ def build(now=None, log=print):
     save_dbs(active, queue, rejected, now)
     people, board_cov = fetch_all_boards(http, log)
     tape_new = fetch_sports_tape_names(http, people, log, pages_per_series=TAPE_PAGES_PER_SERIES)
+    tape_new += fetch_combo_board_names(http, people, log)
     mcache, ecache = {}, {}
     cov = {
         "boards": {k: v for k, v in board_cov.items() if v},
@@ -4103,6 +4252,7 @@ def main():
     except Exception as e:
         print("added-times skipped: %s" % e)
     try:
+        save_settle_cache()
         lib.save_milestone_starts()
     except Exception as e:
         print("milestone cache save skipped: %s" % e)

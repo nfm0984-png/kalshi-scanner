@@ -425,8 +425,9 @@ def holdings_visible(http, nick, limit=20):
     return vis, data
 
 
-def paginate_holdings(http, nick, closed=False, max_pages=8):
-    """Public positions. closed=True sends closed_positions=true (open+closed)."""
+def paginate_holdings(http, nick, closed=False, max_pages=8, info=None):
+    """Public positions. closed=True sends closed_positions=true (open+closed).
+    info (optional dict) gets info["more"]=True when pages remained beyond max_pages."""
     holdings, cursor, vis = [], None, None
     for _ in range(max_pages):
         params = {"nickname": nick, "limit": 100}
@@ -442,7 +443,10 @@ def paginate_holdings(http, nick, closed=False, max_pages=8):
         holdings.extend(batch)
         cursor = data.get("cursor")
         if not cursor or not batch:
+            cursor = None
             break
+    if info is not None:
+        info["more"] = bool(cursor)
     return vis or "visible", holdings
 
 

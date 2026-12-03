@@ -12,6 +12,8 @@ const GREEN = "#15803D";
 const RED = "#B91C1C";
 const AMBER = "#B45309";
 const TARGET_FOLLOW = 200;
+interface Bet { t: string; y?: string; ts: number; p: number; ti?: string }
+interface Form20 { n: number; w: number; l: number; settled?: number; pnl?: number; dots?: string; bets?: Bet[]; partial?: boolean; src?: string }
 interface Last20 { dots: string; w: number; l: number; n: number; pnl: number }
 function capperDatabase(): CapperDatabase {
   const fol = DATA.following || {};
@@ -53,7 +55,7 @@ interface SizeInfo { tag: "high" | "normal" | "fun" | "thin"; mult: number | nul
 interface Backer { name: string; cost: number; avg?: number | null; line: string; rec?: WL | null; sportRec?: WL | null; bestAt?: string | null; pnl?: number | null; pinned?: boolean; lastTs?: number | null; lastSeen?: string; lastSeenTs?: number | null; tier?: string; addedTs?: number | null; addedLastTs?: number | null; size?: SizeInfo }
 interface Pick { key: string; ticker: string; eventTicker?: string; mid: string; bt: string; big: string; sub: string; view: KalshiView; backers: Backer[]; total: number; tags: string[]; slip?: number | null; startTs: number; state: string; status?: string; result?: string | null; closeTs?: number; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; entry?: number | null; cashout?: CashoutInfo; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; sizeTag?: "big" | "fun" | null; dg?: DGInfo }
 interface Game { id: string; game: string; league: string; startTs: number; start: string; live: boolean; state: string; picks: Pick[]; closeTs?: number }
-interface Capper { nickname: string; profileUrl?: string; tier: string; pinned?: boolean; tag?: string; ranks?: Record<string, number>; profitRanks?: Record<string, any>; onProfitBoard?: boolean; pnl?: number | null; pnlSource?: string | null; weeklyPnl?: number | null; monthlyPnl?: number | null; yearlyPnl?: number | null; tape7d?: number | null; tape30d?: number | null; volumeUsd?: number | null; ageDays?: number | null; graded?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string; formW?: number; formL?: number } | null; gradedAll?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string } | null; sports?: Record<string, SportRec>; bestAt?: string | null; recordLine: string; pickCount: number; followCount?: number; rejectNote?: string; positionsVisible?: boolean; postsVisible?: boolean; pickSource?: string; openPositions?: number; lastTs?: number | null; form20?: { n: number; w: number; l: number; pnl?: number; dots?: string } | null; closedPnl30?: number | null; hedge?: { events: number; ladder: number; twoSided: number; flag: boolean } | null }
+interface Capper { nickname: string; profileUrl?: string; tier: string; pinned?: boolean; tag?: string; ranks?: Record<string, number>; profitRanks?: Record<string, any>; onProfitBoard?: boolean; pnl?: number | null; pnlSource?: string | null; weeklyPnl?: number | null; monthlyPnl?: number | null; yearlyPnl?: number | null; tape7d?: number | null; tape30d?: number | null; volumeUsd?: number | null; ageDays?: number | null; graded?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string; formW?: number; formL?: number } | null; gradedAll?: { n: number; w: number; l: number; roi: number | null; profit: number; sample?: string } | null; sports?: Record<string, SportRec>; bestAt?: string | null; recordLine: string; pickCount: number; followCount?: number; rejectNote?: string; positionsVisible?: boolean; postsVisible?: boolean; pickSource?: string; openPositions?: number; lastTs?: number | null; form20?: Form20 | null; closedPnl30?: number | null; hedge?: { events: number; ladder: number; twoSided: number; flag: boolean } | null }
 interface SideCmp { verdict: "this" | "other" | null; thisBest: WL; oppBest: WL; thisName: string; oppName: string }
 interface FollowPick { ticker: string; eventTicker?: string; game: string; backing?: string; label?: string; yesNo: "Yes" | "No" | string; entry?: number | null; price?: number | null; yesAsk?: number | null; noAsk?: number | null; yesBid?: number | null; noBid?: number | null; cashout?: CashoutInfo; cost?: number | null; contracts?: number | null; startTs: number; closeTs?: number; state?: string; status?: string; result?: string | null; league?: string; bt?: string; nickname: string; recordLine?: string; tier?: string; marketTitle?: string; contractTitle?: string; lastTs?: number | null; slip?: number | null; lastSeen?: string; lastSeenTs?: number | null; addedTs?: number | null; addedLastTs?: number | null; source?: string; isCombo?: boolean; legs?: ComboLeg[]; comboUrl?: string | null; payout?: number | null; size?: SizeInfo }
 interface FollowCapper { nickname: string; w: number; l: number; p?: number; n: number; hitPct: number | null; open: number; hidden?: boolean; pnl?: number | null; roi?: number | null; pickSource?: string; positionsVisible?: boolean; postsVisible?: boolean; openPositions?: number; closedW?: number; closedL?: number; closedN?: number; formW?: number; formL?: number; recordLine?: string; profileUrl?: string; rank?: number; manual?: boolean }
@@ -1651,18 +1653,91 @@ function last20Of(name: string): Last20 | null {
   const hit = Object.keys(baked).find((x: string) => x.toLowerCase() === lk);
   return hit && baked[hit] && baked[hit].n ? baked[hit] : null;
 }
+// Last-20 settled bets (Noel, Dec 2 8:53 PM PT): real per-bet results from the capper's public
+// closed positions (or settled idea posts for hidden books). Green win, red loss, grey push.
+// Oldest left, newest right (ringed). Tap or hover a dot for the market, side, date and result.
+const DOT_GREEN = "#16A34A";
+const DOT_RED = "#DC2626";
+const DOT_GREY = "#94A3B8";
+function betMarketText(b: Bet): string {
+  if (b.ti) return b.ti;
+  const t = b.t || "";
+  if (/^KXMVE/i.test(t)) return "Combo";
+  const parts = t.split("-");
+  const series = (parts[0] || "").replace(/^KX/i, "").replace(/(GAME|MATCH|FIGHT)$/i, " game").replace(/SPREAD$/i, " spread").replace(/TOTAL$/i, " total");
+  const teams = (parts[1] || "").replace(/^\d{2}[A-Z]{3}\d{2}(T\d{4})?/i, "");
+  const pick = parts.slice(2).join("-");
+  return [series.trim(), teams, pick].filter(Boolean).join(" · ");
+}
+function betDateText(ts: number): string {
+  try { return new Date(ts * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/Los_Angeles" }); } catch (e) { return ""; }
+}
+function betResult(p: number): "W" | "L" | "P" { return p > 0.5 ? "W" : p < -0.5 ? "L" : "P"; }
+function betDetailText(b: Bet): string {
+  const r = betResult(b.p);
+  const side = b.y === "Y" ? " · Yes" : b.y === "N" ? " · No" : "";
+  return betMarketText(b) + side + " · " + betDateText(b.ts) + " · " + (r === "W" ? "Win " : r === "L" ? "Loss " : "Push ") + (b.p >= 0 ? "+" : "-") + kMoney(Math.abs(b.p)).replace(/^[-+]/, "");
+}
 function Last20Dots(props: { name: string }): React.ReactElement | null {
+  const [sel, setSel] = useState<number | null>(null);
+  const cap = capperOf(props.name);
+  const f = cap && cap.form20;
+  if (f && f.dots && f.dots.length) {
+    const dots = f.dots.split("");
+    const bets = f.bets && f.bets.length === dots.length ? f.bets : null;
+    const settled = f.settled || dots.length;
+    const empty = Math.max(0, 20 - dots.length);
+    const pnl = f.pnl != null ? ((f.pnl >= 0 ? "+" : "-") + kMoney(Math.abs(f.pnl)).replace(/^[-+]/, "")) : "";
+    const pushes = dots.filter((d) => d === "P").length;
+    const hot = formHot(cap), cold = isFormCold(cap);
+    const label = (settled >= 20 ? "Last 20 settled" : "Last " + settled + " of 20 settled") + ": " + f.w + "W-" + f.l + "L" + (pushes ? " · " + pushes + " push" : "") + (pnl ? " · " + pnl : "");
+    return (
+      <div data-last20="1" data-last20-src="positions" style={{ marginTop: 6, maxWidth: 300 }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(20, 1fr)", gap: 2, alignItems: "center" }}>
+          {Array.from({ length: empty }).map((_, i) => (
+            <span key={"e" + i} title="No settled bet yet" style={{ width: "100%", maxWidth: 14, aspectRatio: "1 / 1", borderRadius: 999, border: "1.5px dashed #CBD5E1", boxSizing: "border-box", display: "inline-block" }} />
+          ))}
+          {dots.map((d, i) => {
+            const newest = i === dots.length - 1;
+            const b = bets ? bets[i] : null;
+            const bg = d === "W" ? DOT_GREEN : d === "L" ? DOT_RED : DOT_GREY;
+            return (
+              <span key={i} data-dot={d} role={b ? "button" : undefined} onClick={b ? () => setSel(sel === i ? null : i) : undefined}
+                title={b ? betDetailText(b) : (d === "W" ? "Win" : d === "L" ? "Loss" : "Push") + (newest ? " (newest)" : "")}
+                style={{ width: "100%", maxWidth: 14, aspectRatio: "1 / 1", borderRadius: 999, background: bg, boxSizing: "border-box", display: "inline-block", cursor: b ? "pointer" : "default",
+                  outline: sel === i ? "2px solid " + NAVY : (newest ? "2px solid #1B1233" : "none"), outlineOffset: newest || sel === i ? 1 : 0 }} />
+            );
+          })}
+        </div>
+        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 9, lineHeight: "12px", fontWeight: 800, letterSpacing: "0.06em", color: "#64748B", marginTop: 2, textTransform: "uppercase" }}>
+          <span>{"◂ oldest"}</span><span>{"newest ▸"}</span>
+        </div>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center", marginTop: 2 }}>
+          <span style={{ fontSize: 11, lineHeight: "15px", fontWeight: 800, color: (f.pnl || 0) >= 0 ? GREEN : RED, fontVariantNumeric: "tabular-nums" }}>{label}</span>
+          {hot === true ? <Chip bg="#DCFCE7" color={GREEN}>Hot</Chip> : null}
+          {cold ? <Chip bg="#FEE2E2" color={RED}>Cold</Chip> : null}
+        </div>
+        {f.partial ? <div style={{ fontSize: 10, lineHeight: "13px", fontWeight: 700, color: "#64748B" }}>Very long history: newest 20 of the part we could read</div> : null}
+        {f.src === "posts" ? <div style={{ fontSize: 10, lineHeight: "13px", fontWeight: 700, color: "#64748B" }}>From settled profile posts (book is hidden)</div> : null}
+        {sel != null && bets && bets[sel] ? (
+          <div data-last20-detail="1" style={{ marginTop: 4, fontSize: 12, lineHeight: "16px", fontWeight: 750, color: NAVY, background: "#F5F3FF", borderRadius: 8, padding: "4px 8px", overflowWrap: "anywhere" }}>{betDetailText(bets[sel])}</div>
+        ) : null}
+      </div>
+    );
+  }
   const r = last20Of(props.name);
-  if (!r || !r.n || !r.dots) return null;
+  if (!r || !r.n || !r.dots) {
+    return <div data-last20="0" style={{ marginTop: 4, fontSize: 11, lineHeight: "15px", fontWeight: 700, color: "#94A3B8" }}>Last 20: no public settled bets yet</div>;
+  }
   const pnl = (r.pnl >= 0 ? "+" : "") + kMoney(r.pnl);
   return (
-    <div data-last20="1" title="Oldest left, newest right · flat $1 at first shown price" style={{ marginTop: 4, maxWidth: "100%" }}>
+    <div data-last20="1" data-last20-src="scanner" title="Oldest left, newest right · scanner-tracked picks only, flat $1 at first shown price" style={{ marginTop: 4, maxWidth: "100%" }}>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 3, alignItems: "center" }}>
         {r.dots.split("").map((d, i) => (
-          <span key={i} title={d === "W" ? "Hit" : "Miss"} style={{ width: 7, height: 7, borderRadius: 999, background: d === "W" ? GREEN : RED, flex: "none", display: "inline-block" }} />
+          <span key={i} title={d === "W" ? "Hit" : "Miss"} style={{ width: 9, height: 9, borderRadius: 999, background: d === "W" ? DOT_GREEN : DOT_RED, flex: "none", display: "inline-block" }} />
         ))}
       </div>
-      <div style={{ fontSize: 11, lineHeight: "15px", fontWeight: 750, color: r.pnl >= 0 ? GREEN : RED, marginTop: 3, fontVariantNumeric: "tabular-nums" }}>{"Last " + r.n + " settled: " + r.w + "W-" + r.l + "L · " + pnl}</div>
+      <div style={{ fontSize: 11, lineHeight: "15px", fontWeight: 750, color: r.pnl >= 0 ? GREEN : RED, marginTop: 3, fontVariantNumeric: "tabular-nums" }}>{"Scanner picks, last " + r.n + ": " + r.w + "W-" + r.l + "L · " + pnl}</div>
     </div>
   );
 }

@@ -26,7 +26,7 @@ on:
       new_names:
         description: "How many new names to inspect (full scans only; 0 = review the queue only)"
         required: false
-        default: "160"
+        default: "250"
         type: string
       review_new:
         description: "Also inspect the newly queued names in this same full scan"
@@ -106,10 +106,12 @@ jobs:
           # Another scan run still going? Wait briefly (a chained scan starts just as its
           # parent ends), then skip if one is still running. Never two scans at once.
           OTHERS=0
-          for i in 1 2 3 4 5 6; do
+          TRIES=6
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then TRIES=1; fi   # cron fires never wait
+          for i in $(seq 1 $TRIES); do
             OTHERS=$(gh run list -R "$GITHUB_REPOSITORY" --workflow scanner.yml --status in_progress --json databaseId --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID)] | length" 2>/dev/null || echo 0)
             [ "${OTHERS:-0}" = "0" ] && break
-            [ "$i" = "6" ] && break
+            [ "$i" = "$TRIES" ] && break
             sleep 15
           done
           export OTHER_SCANS="${OTHERS:-0}"
@@ -151,8 +153,8 @@ jobs:
       - name: Scan or followed-check
         if: github.event_name != 'push' && (github.event_name != 'schedule' || steps.quiet.outputs.skip != '1') && steps.recent.outputs.skip != '1'
         env:
-          NEW_NAMES: ${{ github.event.inputs.new_names || '160' }}
-          NEW_PER_SCAN: ${{ github.event.inputs.new_names || '160' }}
+          NEW_NAMES: ${{ github.event.inputs.new_names || '250' }}
+          NEW_PER_SCAN: ${{ github.event.inputs.new_names || '250' }}
           HOURLY_CANDIDATE_BATCH: "400"
           REVIEW_NEW: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.mode != 'follow-check' && github.event.inputs.review_new) && '1' || '' }}
           KALSHI_SCAN_MODE: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'follow-check') && 'follow' || (github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *') && 'follow' || 'scan' }}
