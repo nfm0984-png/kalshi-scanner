@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 6:07 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:02 PM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -39,7 +39,7 @@
         "w": 343,
         "l": 57,
         "roi": null,
-        "profit": 133341.19,
+        "profit": 135168.18,
         "sample": "positions"
       },
       "gradedAll": {
@@ -47,7 +47,7 @@
         "w": 343,
         "l": 57,
         "roi": null,
-        "profit": 133341.19,
+        "profit": 135168.18,
         "sample": "positions"
       },
       "sports": {
@@ -73,12 +73,12 @@
         "n": 20,
         "w": 17,
         "l": 3,
-        "pnl": 18084.28,
-        "dots": "WWWWWLLLWWWWWWWWWWWW"
+        "pnl": 14843.59,
+        "dots": "WWWWLLLWWWWWWWWWWWWW"
       },
-      "closedPnl30": 89559.55,
+      "closedPnl30": 91411.37,
       "hedge": {
-        "events": 370,
+        "events": 368,
         "ladder": 25,
         "twoSided": 0,
         "flag": false
@@ -86,10 +86,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 4,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "BWmarkets",
@@ -173,7 +174,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 468055.54,
+      "pnl": 476466.24,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": 14207.37,
       "monthlyPnl": 14207.37,
@@ -184,18 +185,18 @@
       "ageDays": 56,
       "graded": {
         "n": 400,
-        "w": 293,
-        "l": 107,
+        "w": 294,
+        "l": 106,
         "roi": null,
-        "profit": 353042.14,
+        "profit": 372940.34,
         "sample": "positions"
       },
       "gradedAll": {
         "n": 400,
-        "w": 293,
-        "l": 107,
+        "w": 294,
+        "l": 106,
         "roi": null,
-        "profit": 353042.14,
+        "profit": 372940.34,
         "sample": "positions"
       },
       "sports": {
@@ -208,18 +209,18 @@
         }
       },
       "bestAt": "Soccer",
-      "recordLine": "reluctant.fox5394 \u00b7 293-107 \u00b7 Best at Soccer \u00b7 +$468.1k all",
+      "recordLine": "reluctant.fox5394 \u00b7 294-106 \u00b7 Best at Soccer \u00b7 +$476.5k all",
       "addedAt": "2026-11-20",
       "form20": {
         "n": 20,
         "w": 18,
         "l": 2,
-        "pnl": 28354.1,
-        "dots": "WWLWWWWLWWWWWWWWWWWW"
+        "pnl": 50908.18,
+        "dots": "LWWWWLWWWWWWWWWWWWWW"
       },
-      "closedPnl30": 134104.93,
+      "closedPnl30": 161571.27,
       "hedge": {
-        "events": 386,
+        "events": 384,
         "ladder": 1,
         "twoSided": 2,
         "flag": false
@@ -227,10 +228,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 2,
+      "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "iluminado",
@@ -308,7 +310,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "autofade",
@@ -1016,7 +1019,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 1
     },
     {
       "nickname": "TheGrinder",
@@ -1639,7 +1643,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 4738.15,
+      "pnl": 2431.57,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -1649,19 +1653,19 @@
       "tape30d": null,
       "ageDays": 258,
       "graded": {
-        "n": 76,
-        "w": 54,
-        "l": 21,
+        "n": 78,
+        "w": 55,
+        "l": 22,
         "roi": null,
-        "profit": 20442.37,
+        "profit": 16700.79,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 76,
-        "w": 54,
-        "l": 21,
+        "n": 78,
+        "w": 55,
+        "l": 22,
         "roi": null,
-        "profit": 20442.37,
+        "profit": 16700.79,
         "sample": "positions"
       },
       "sports": {
@@ -1695,18 +1699,18 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Muffat00 \u00b7 54-21 \u00b7 +$4.74k all",
+      "recordLine": "Muffat00 \u00b7 55-22 \u00b7 +$2.43k all",
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
-        "w": 14,
-        "l": 6,
-        "pnl": -6692.6,
-        "dots": "WWLWWWWLLWLLWLWWWWWW"
+        "w": 13,
+        "l": 7,
+        "pnl": -11348.38,
+        "dots": "LWWWWLLWLLWLLWWWWWWW"
       },
-      "closedPnl30": 19760.79,
+      "closedPnl30": 16019.21,
       "hedge": {
-        "events": 76,
+        "events": 77,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -1746,7 +1750,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "reach.draft",
@@ -3073,7 +3078,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "bospredicts",
@@ -14797,7 +14803,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 171648.77,
+      "pnl": 171748.88,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -14824,7 +14830,7 @@
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "jackivouce \u00b7 390-10 \u00b7 +$171.6k all",
+      "recordLine": "jackivouce \u00b7 390-10 \u00b7 +$171.7k all",
       "addedAt": "2026-11-21",
       "form20": {
         "n": 1,
@@ -14846,7 +14852,8 @@
       "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "jacosta",
@@ -15775,7 +15782,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 38248.9,
+      "pnl": 37243.79,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -15786,18 +15793,18 @@
       "ageDays": 443,
       "graded": {
         "n": 400,
-        "w": 115,
-        "l": 285,
+        "w": 114,
+        "l": 286,
         "roi": null,
-        "profit": 77150.62,
+        "profit": 73765.95,
         "sample": "positions"
       },
       "gradedAll": {
         "n": 400,
-        "w": 115,
-        "l": 285,
+        "w": 114,
+        "l": 286,
         "roi": null,
-        "profit": 77150.62,
+        "profit": 73765.95,
         "sample": "positions"
       },
       "sports": {
@@ -15845,7 +15852,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "falcon999 \u00b7 115-285 \u00b7 +$38.2k all",
+      "recordLine": "falcon999 \u00b7 114-286 \u00b7 +$37.2k all",
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
@@ -15856,7 +15863,7 @@
       },
       "closedPnl30": 4486.45,
       "hedge": {
-        "events": 401,
+        "events": 398,
         "ladder": 1,
         "twoSided": 0,
         "flag": false
@@ -15929,10 +15936,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 6,
+      "openPositions": 3,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 2
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "truewonder",
@@ -16003,7 +16011,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Freshprincemari249",
@@ -16571,7 +16580,8 @@
       "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "lack.house",
@@ -19419,7 +19429,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 11612.59,
+      "pnl": 11530.24,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -19482,7 +19492,8 @@
       "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "sum.skull",
@@ -21166,7 +21177,8 @@
       "openPositions": 0,
       "pickSource": "hidden",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "usual.hummingbird1606",
@@ -21292,7 +21304,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Vanilla.Warsh",
@@ -22529,7 +22542,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 257121.94,
+      "pnl": 257439.09,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -22556,7 +22569,7 @@
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "YoungGriff \u00b7 84-38 \u00b7 +$257.1k all",
+      "recordLine": "YoungGriff \u00b7 84-38 \u00b7 +$257.4k all",
       "addedAt": "2026-11-22",
       "form20": {
         "n": 3,
@@ -22578,7 +22591,8 @@
       "openPositions": 41,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "yunktrader",
@@ -33837,7 +33851,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 37946.8,
+      "pnl": 36399.91,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -33893,7 +33907,7 @@
         }
       },
       "bestAt": "MLB",
-      "recordLine": "DTWD \u00b7 212-188 \u00b7 Best at MLB \u00b7 +$37.9k all",
+      "recordLine": "DTWD \u00b7 212-188 \u00b7 Best at MLB \u00b7 +$36.4k all",
       "addedAt": "2026-11-23",
       "form20": {
         "n": 20,
@@ -33915,7 +33929,8 @@
       "openPositions": 7,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 2
+      "pickCount": 3,
+      "followCount": 0
     },
     {
       "nickname": "eager.chinchilla",
@@ -37931,7 +37946,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "middle.trout3142",
@@ -38712,7 +38728,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Elpichunga",
@@ -39372,7 +39389,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 31587.15,
+      "pnl": 33078.65,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -39382,19 +39399,19 @@
       "tape30d": null,
       "ageDays": 400,
       "graded": {
-        "n": 39,
-        "w": 22,
+        "n": 40,
+        "w": 23,
         "l": 17,
         "roi": null,
-        "profit": 34239.67,
+        "profit": 38205.69,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 39,
-        "w": 22,
+        "n": 40,
+        "w": 23,
         "l": 17,
         "roi": null,
-        "profit": 34239.67,
+        "profit": 38205.69,
         "sample": "positions"
       },
       "sports": {
@@ -39435,16 +39452,16 @@
         }
       },
       "bestAt": null,
-      "recordLine": "benfranklin \u00b7 22-17 \u00b7 +$31.6k all",
+      "recordLine": "benfranklin \u00b7 23-17 \u00b7 +$33.1k all",
       "addedAt": "2026-11-23",
       "form20": {
         "n": 20,
         "w": 11,
         "l": 9,
-        "pnl": 29205.89,
-        "dots": "WLLWLLWWLLLWLWLWWWWW"
+        "pnl": 31920.96,
+        "dots": "LLWLLWWLLLWLWLWWWWWW"
       },
-      "closedPnl30": 34670.3,
+      "closedPnl30": 38636.32,
       "hedge": {
         "events": 40,
         "ladder": 0,
@@ -39483,10 +39500,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "government",
@@ -40759,7 +40777,8 @@
       "openPositions": 0,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "kvm27",
@@ -44970,7 +44989,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2557.6,
+      "pnl": 2551.08,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -45023,12 +45042,12 @@
       "addedAt": "2026-11-24",
       "form20": {
         "n": 20,
-        "w": 11,
-        "l": 9,
-        "pnl": 51.09,
-        "dots": "WWLLLWLWWWWLLLLWLWWW"
+        "w": 10,
+        "l": 10,
+        "pnl": 27.33,
+        "dots": "WLLLWLWWWWLLLLWLLWWW"
       },
-      "closedPnl30": -357.81,
+      "closedPnl30": -367.81,
       "hedge": {
         "events": 216,
         "ladder": 0,
@@ -45038,10 +45057,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 6,
+      "openPositions": 5,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "breezey.wav",
@@ -52492,7 +52512,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 11716.16,
+      "pnl": 11717.43,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -52570,7 +52590,8 @@
       "openPositions": 107,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "airnalaniz",
@@ -53880,7 +53901,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 27786.07,
+      "pnl": 27027.77,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -53994,7 +54015,8 @@
       "openPositions": 1,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "Twompski",
@@ -54067,7 +54089,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 21228.0,
+      "pnl": 21541.81,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -54081,7 +54103,7 @@
         "w": 286,
         "l": 114,
         "roi": null,
-        "profit": 25030.35,
+        "profit": 25013.82,
         "sample": "positions"
       },
       "gradedAll": {
@@ -54089,12 +54111,12 @@
         "w": 286,
         "l": 114,
         "roi": null,
-        "profit": 25030.35,
+        "profit": 25013.82,
         "sample": "positions"
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "FRANKCASH \u00b7 286-114 \u00b7 +$21.2k all",
+      "recordLine": "FRANKCASH \u00b7 286-114 \u00b7 +$21.5k all",
       "addedAt": "2026-11-24",
       "form20": {
         "n": 6,
@@ -54116,7 +54138,8 @@
       "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "KingMystic",
@@ -56573,7 +56596,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 86527.72,
+      "pnl": 149110.61,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -56622,7 +56645,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "spot.ship \u00b7 16-11 \u00b7 +$86.5k all",
+      "recordLine": "spot.ship \u00b7 16-11 \u00b7 +$149.1k all",
       "addedAt": "2026-11-24",
       "form20": {
         "n": 15,
@@ -56644,7 +56667,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 1,
+      "followCount": 0
     },
     {
       "nickname": "Brokedickroughneck",
@@ -59809,7 +59833,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 558.22,
+      "pnl": 570.47,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -59820,18 +59844,18 @@
       "ageDays": 402,
       "graded": {
         "n": 400,
-        "w": 328,
-        "l": 72,
+        "w": 327,
+        "l": 73,
         "roi": null,
-        "profit": 6348.02,
+        "profit": 5894.77,
         "sample": "positions"
       },
       "gradedAll": {
         "n": 400,
-        "w": 328,
-        "l": 72,
+        "w": 327,
+        "l": 73,
         "roi": null,
-        "profit": 6348.02,
+        "profit": 5894.77,
         "sample": "positions"
       },
       "sports": {
@@ -59879,18 +59903,18 @@
         }
       },
       "bestAt": null,
-      "recordLine": "basquetipster \u00b7 328-72 \u00b7 +$558 all",
+      "recordLine": "basquetipster \u00b7 327-73 \u00b7 +$570 all",
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
-        "w": 15,
-        "l": 5,
-        "pnl": -786.42,
-        "dots": "WLWWLWWLWWWWWWLWLWWW"
+        "w": 14,
+        "l": 6,
+        "pnl": -1260.61,
+        "dots": "LWWLWWLWWWWWWLLWLWWW"
       },
-      "closedPnl30": 2722.45,
+      "closedPnl30": 2273.96,
       "hedge": {
-        "events": 373,
+        "events": 375,
         "ladder": 3,
         "twoSided": 1,
         "flag": false
@@ -59898,10 +59922,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 34,
+      "openPositions": 36,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "capsfan843",
@@ -67673,7 +67698,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 1726.81,
+      "pnl": 1689.21,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -67722,7 +67747,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "classic.toucan \u00b7 68-30 \u00b7 +$1.73k all",
+      "recordLine": "classic.toucan \u00b7 68-30 \u00b7 +$1.69k all",
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
@@ -67744,7 +67769,8 @@
       "openPositions": 15,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "clintmyers",
@@ -67829,7 +67855,8 @@
       "openPositions": 8,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "confident.rocket0345",
@@ -84675,7 +84702,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "yoshiyodle",
@@ -106793,7 +106821,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 15398.65,
+      "pnl": 15388.72,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -106892,7 +106920,8 @@
       "openPositions": 110,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "crude.chipmunk9622",
@@ -109037,7 +109066,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "goopyguess",
@@ -131747,7 +131777,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 11205.43,
+      "pnl": 11278.07,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -131804,7 +131834,8 @@
       "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "entitled.roadrunner4042",
@@ -145453,7 +145484,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 15037.55,
+      "pnl": 15186.44,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -145467,7 +145498,7 @@
         "w": 392,
         "l": 8,
         "roi": null,
-        "profit": 15480.08,
+        "profit": 15481.02,
         "sample": "positions"
       },
       "gradedAll": {
@@ -145475,7 +145506,7 @@
         "w": 392,
         "l": 8,
         "roi": null,
-        "profit": 15480.08,
+        "profit": 15481.02,
         "sample": "positions"
       },
       "sports": {
@@ -145502,29 +145533,30 @@
         }
       },
       "bestAt": null,
-      "recordLine": "ascoges \u00b7 392-8 \u00b7 +$15.0k all",
+      "recordLine": "ascoges \u00b7 392-8 \u00b7 +$15.2k all",
       "addedAt": "2026-11-27",
       "form20": {
         "n": 20,
         "w": 20,
         "l": 0,
-        "pnl": 2118.45,
+        "pnl": 2069.77,
         "dots": "WWWWWWWWWWWWWWWWWWWW"
       },
-      "closedPnl30": 13173.68,
+      "closedPnl30": 13174.62,
       "hedge": {
-        "events": 370,
-        "ladder": 36,
+        "events": 364,
+        "ladder": 35,
         "twoSided": 0,
         "flag": false
       },
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 11,
+      "openPositions": 3,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Beeenis",
@@ -202120,7 +202152,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2622.69,
+      "pnl": 2623.56,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -202219,7 +202251,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "hoopfan",
@@ -220258,7 +220291,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 7724.47,
+      "pnl": 7828.27,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -220328,7 +220361,7 @@
         }
       },
       "bestAt": "NBA",
-      "recordLine": "dddbbb \u00b7 365-35 \u00b7 Best at NBA \u00b7 +$7.72k all",
+      "recordLine": "dddbbb \u00b7 365-35 \u00b7 Best at NBA \u00b7 +$7.83k all",
       "addedAt": "2026-11-29",
       "form20": {
         "n": 20,
@@ -220339,7 +220372,7 @@
       },
       "closedPnl30": 26392.29,
       "hedge": {
-        "events": 355,
+        "events": 352,
         "ladder": 6,
         "twoSided": 5,
         "flag": false
@@ -220347,10 +220380,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 7,
+      "openPositions": 3,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "eldest.terrier5003",
@@ -243745,7 +243779,8 @@
       "openPositions": 4,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "Hammy001",
@@ -246163,7 +246198,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 49813.28,
+      "pnl": 50581.76,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": 14179.17,
       "monthlyPnl": null,
@@ -246261,7 +246296,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "worthwhile.platypus1457 \u00b7 231-168 \u00b7 +$49.8k all",
+      "recordLine": "worthwhile.platypus1457 \u00b7 231-168 \u00b7 +$50.6k all",
       "addedAt": "2026-11-29",
       "form20": {
         "n": 20,
@@ -246340,7 +246375,8 @@
       "openPositions": 3,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 2
+      "pickCount": 2,
+      "followCount": 2
     },
     {
       "nickname": "Yogibear18",
@@ -246708,7 +246744,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "steinydancer",
@@ -251325,7 +251362,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 27533.52,
+      "pnl": 27443.86,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -251374,7 +251411,7 @@
         }
       },
       "bestAt": "Soccer",
-      "recordLine": "chosen.bovid \u00b7 205-140 \u00b7 Best at Soccer \u00b7 +$27.5k all",
+      "recordLine": "chosen.bovid \u00b7 205-140 \u00b7 Best at Soccer \u00b7 +$27.4k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -251396,7 +251433,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Runitup25",
@@ -256667,7 +256705,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 874.03,
+      "pnl": 862.15,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -256723,7 +256761,7 @@
         }
       },
       "bestAt": "NCAAB",
-      "recordLine": "crack.stand \u00b7 63-23 \u00b7 Best at NCAAB \u00b7 +$874 all",
+      "recordLine": "crack.stand \u00b7 63-23 \u00b7 Best at NCAAB \u00b7 +$862 all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -256745,7 +256783,8 @@
       "openPositions": 44,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "cute.grouse8744",
@@ -258337,7 +258376,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2018.9,
+      "pnl": 2040.57,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -258393,7 +258432,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Rich426 \u00b7 80-40 \u00b7 +$2.02k all",
+      "recordLine": "Rich426 \u00b7 80-40 \u00b7 +$2.04k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -258415,7 +258454,8 @@
       "openPositions": 23,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "round.brain",
@@ -258839,7 +258879,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 7685.71,
+      "pnl": 8336.92,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -258923,7 +258963,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "CarlCarl \u00b7 261-23 \u00b7 +$7.69k all",
+      "recordLine": "CarlCarl \u00b7 261-23 \u00b7 +$8.34k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
@@ -258934,7 +258974,7 @@
       },
       "closedPnl30": 18710.82,
       "hedge": {
-        "events": 370,
+        "events": 371,
         "ladder": 7,
         "twoSided": 0,
         "flag": false
@@ -258942,10 +258982,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 1,
+      "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "accountant",
@@ -265627,7 +265668,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 58942.96,
+      "pnl": 58791.64,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -265658,7 +265699,7 @@
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "new.jackal9072 \u00b7 46-0 \u00b7 +226% \u00b7 +$58.9k all \u00b7 +226%",
+      "recordLine": "new.jackal9072 \u00b7 46-0 \u00b7 +226% \u00b7 +$58.8k all \u00b7 +226%",
       "addedAt": "2026-11-30",
       "followingPicks": [
         {
@@ -265755,7 +265796,8 @@
       "pickSource": "posts",
       "rejectNote": null,
       "lastChecked": 1796263658,
-      "pickCount": 3
+      "pickCount": 3,
+      "followCount": 3
     },
     {
       "nickname": "chedbeans",
@@ -279362,7 +279404,7 @@
         }
       },
       "onProfitBoard": true,
-      "pnl": 15331.86,
+      "pnl": 15336.56,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": 11789.25,
       "monthlyPnl": null,
@@ -279376,7 +279418,7 @@
         "w": 388,
         "l": 12,
         "roi": null,
-        "profit": 67383.54,
+        "profit": 67880.02,
         "sample": "positions"
       },
       "gradedAll": {
@@ -279384,7 +279426,7 @@
         "w": 388,
         "l": 12,
         "roi": null,
-        "profit": 67383.54,
+        "profit": 67880.02,
         "sample": "positions"
       },
       "sports": {
@@ -279403,12 +279445,12 @@
         "n": 20,
         "w": 20,
         "l": 0,
-        "pnl": 20690.6,
+        "pnl": 21098.03,
         "dots": "WWWWWWWWWWWWWWWWWWWW"
       },
-      "closedPnl30": 60332.76,
+      "closedPnl30": 60801.82,
       "hedge": {
-        "events": 355,
+        "events": 354,
         "ladder": 3,
         "twoSided": 0,
         "flag": false
@@ -279416,10 +279458,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 2,
+      "openPositions": 1,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Xxkrizkrozxx",
@@ -296229,7 +296272,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 15197.91,
+      "pnl": 15931.14,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -296243,7 +296286,7 @@
         "w": 236,
         "l": 164,
         "roi": null,
-        "profit": 46759.94,
+        "profit": 46389.37,
         "sample": "positions"
       },
       "gradedAll": {
@@ -296251,7 +296294,7 @@
         "w": 236,
         "l": 164,
         "roi": null,
-        "profit": 46759.94,
+        "profit": 46389.37,
         "sample": "positions"
       },
       "sports": {
@@ -296306,19 +296349,19 @@
         }
       },
       "bestAt": null,
-      "recordLine": "PrettyFlacko42 \u00b7 236-164 \u00b7 +$15.2k all",
+      "recordLine": "PrettyFlacko42 \u00b7 236-164 \u00b7 +$15.9k all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
         "w": 14,
         "l": 6,
-        "pnl": 2381.52,
-        "dots": "WWWWWWWLWLWLLWWWWLWL"
+        "pnl": 1922.22,
+        "dots": "WWWWLWLWLLWWWWLWWWWL"
       },
-      "closedPnl30": 28415.31,
+      "closedPnl30": 27984.46,
       "hedge": {
-        "events": 416,
-        "ladder": 15,
+        "events": 414,
+        "ladder": 16,
         "twoSided": 0,
         "flag": false
       },
@@ -296404,10 +296447,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 55,
+      "openPositions": 53,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 2,
+      "followCount": 2
     },
     {
       "nickname": "poll.hold",
@@ -298431,7 +298475,8 @@
       "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "shark23",
@@ -309870,7 +309915,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 9797.76,
+      "pnl": 9862.6,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -309897,7 +309942,7 @@
       },
       "sports": {},
       "bestAt": null,
-      "recordLine": "sgmb49 \u00b7 53-6 \u00b7 +$9.80k all",
+      "recordLine": "sgmb49 \u00b7 53-6 \u00b7 +$9.86k all",
       "addedAt": "2026-12-01",
       "form20": {
         "n": 20,
@@ -309919,7 +309964,8 @@
       "openPositions": 16,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Sheldogg83",
@@ -310993,7 +311039,7 @@
       },
       "closedPnl30": 5044.39,
       "hedge": {
-        "events": 215,
+        "events": 216,
         "ladder": 0,
         "twoSided": 1,
         "flag": false
@@ -311001,10 +311047,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "ab2fresh",
@@ -316576,7 +316623,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 13399.35,
+      "pnl": 13382.14,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -316587,18 +316634,18 @@
       "ageDays": 669,
       "graded": {
         "n": 400,
-        "w": 267,
-        "l": 133,
+        "w": 266,
+        "l": 134,
         "roi": null,
-        "profit": 5162.68,
+        "profit": 5142.06,
         "sample": "positions"
       },
       "gradedAll": {
         "n": 400,
-        "w": 267,
-        "l": 133,
+        "w": 266,
+        "l": 134,
         "roi": null,
-        "profit": 5162.68,
+        "profit": 5142.06,
         "sample": "positions"
       },
       "sports": {
@@ -316674,29 +316721,30 @@
         }
       },
       "bestAt": null,
-      "recordLine": "JT9999 \u00b7 267-133 \u00b7 +$13.4k all",
+      "recordLine": "JT9999 \u00b7 266-134 \u00b7 +$13.4k all",
       "addedAt": "2026-12-01",
       "form20": {
         "n": 20,
         "w": 12,
         "l": 8,
-        "pnl": -1016.75,
-        "dots": "LLWLWWLWWWLWWWWLLWWL"
+        "pnl": -1071.75,
+        "dots": "LWLWWLWWWLWWWWLLLWWL"
       },
-      "closedPnl30": 3791.91,
+      "closedPnl30": 3771.29,
       "hedge": {
-        "events": 393,
-        "ladder": 5,
+        "events": 392,
+        "ladder": 6,
         "twoSided": 20,
         "flag": false
       },
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 20,
+      "openPositions": 21,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "jumpingbones",
@@ -318905,7 +318953,8 @@
       "openPositions": 7,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "TheFireNextTime",
@@ -319786,7 +319835,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 6198.4,
+      "pnl": 6196.62,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -319874,8 +319923,8 @@
       },
       "closedPnl30": 12.49,
       "hedge": {
-        "events": 304,
-        "ladder": 32,
+        "events": 307,
+        "ladder": 33,
         "twoSided": 4,
         "flag": false
       },
@@ -319911,10 +319960,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 11,
+      "openPositions": 18,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 1
     },
     {
       "nickname": "ideomotor.effect",
@@ -334696,7 +334746,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 5463.62,
+      "pnl": 5486.98,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -334766,7 +334816,7 @@
         }
       },
       "bestAt": "NFL",
-      "recordLine": "MaxriskCPA \u00b7 223-157 \u00b7 Best at NFL \u00b7 +$5.46k all",
+      "recordLine": "MaxriskCPA \u00b7 223-157 \u00b7 Best at NFL \u00b7 +$5.49k all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
@@ -334788,7 +334838,8 @@
       "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "mellow.tiger0727",
@@ -376108,7 +376159,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 1330.83,
+      "pnl": 1333.86,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -376172,7 +376223,8 @@
       "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "sparkpluggg",
@@ -414818,7 +414870,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 302.37,
+      "pnl": 312.23,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -414832,7 +414884,7 @@
         "w": 374,
         "l": 26,
         "roi": null,
-        "profit": 4642.65,
+        "profit": 4644.76,
         "sample": "positions"
       },
       "gradedAll": {
@@ -414840,7 +414892,7 @@
         "w": 374,
         "l": 26,
         "roi": null,
-        "profit": 4642.65,
+        "profit": 4644.76,
         "sample": "positions"
       },
       "sports": {
@@ -414853,16 +414905,16 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Soccer.enjoy \u00b7 374-26 \u00b7 +$302 all",
+      "recordLine": "Soccer.enjoy \u00b7 374-26 \u00b7 +$312 all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
         "w": 19,
         "l": 1,
-        "pnl": -393.04,
-        "dots": "WLWWWWWWWWWWWWWWWWWW"
+        "pnl": -404.46,
+        "dots": "LWWWWWWWWWWWWWWWWWWW"
       },
-      "closedPnl30": 4071.44,
+      "closedPnl30": 4078.45,
       "hedge": {
         "events": 395,
         "ladder": 0,
@@ -414872,10 +414924,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 2,
+      "openPositions": 1,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "strictly.dirty",
@@ -416650,7 +416703,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 12877.24,
+      "pnl": 13889.57,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -416720,7 +416773,7 @@
         }
       },
       "bestAt": null,
-      "recordLine": "blank.cry \u00b7 72-13 \u00b7 +$12.9k all",
+      "recordLine": "blank.cry \u00b7 72-13 \u00b7 +$13.9k all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
@@ -416742,7 +416795,8 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1
+      "pickCount": 1,
+      "followCount": 0
     },
     {
       "nickname": "Burgerly",
@@ -427736,7 +427790,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 970.86,
+      "pnl": 227.88,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -427746,19 +427800,19 @@
       "tape30d": null,
       "ageDays": 768,
       "graded": {
-        "n": 233,
+        "n": 236,
         "w": 140,
-        "l": 93,
+        "l": 96,
         "roi": null,
-        "profit": 6202.33,
+        "profit": 5788.51,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 233,
+        "n": 236,
         "w": 140,
-        "l": 93,
+        "l": 96,
         "roi": null,
-        "profit": 6202.33,
+        "profit": 5788.51,
         "sample": "positions"
       },
       "sports": {
@@ -427827,18 +427881,18 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Buckeyeguy24 \u00b7 140-93 \u00b7 +$971 all",
+      "recordLine": "Buckeyeguy24 \u00b7 140-96 \u00b7 +$228 all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
-        "w": 11,
-        "l": 9,
-        "pnl": -945.54,
-        "dots": "LWWWLLWLLWWLLWWLWWWL"
+        "w": 9,
+        "l": 11,
+        "pnl": -1512.1,
+        "dots": "WLLWLLWWLLWWLWWWLLLL"
       },
-      "closedPnl30": 1791.48,
+      "closedPnl30": 1339.75,
       "hedge": {
-        "events": 235,
+        "events": 236,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -427846,10 +427900,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 6,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "ceds11",
@@ -443101,7 +443156,8 @@
       "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 0,
+      "followCount": 1
     },
     {
       "nickname": "noedgefound",
@@ -451743,7 +451799,7 @@
       "ranks": {},
       "profitRanks": {},
       "onProfitBoard": false,
-      "pnl": 2248.49,
+      "pnl": 2517.72,
       "pnlSource": "kalshi_profile_metrics",
       "weeklyPnl": null,
       "monthlyPnl": null,
@@ -451753,19 +451809,19 @@
       "tape30d": 4878.8,
       "ageDays": 333,
       "graded": {
-        "n": 135,
-        "w": 100,
-        "l": 33,
+        "n": 137,
+        "w": 103,
+        "l": 32,
         "roi": null,
-        "profit": 2484.4,
+        "profit": 3316.03,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 135,
-        "w": 100,
-        "l": 33,
+        "n": 137,
+        "w": 103,
+        "l": 32,
         "roi": null,
-        "profit": 2484.4,
+        "profit": 3316.03,
         "sample": "positions"
       },
       "sports": {
@@ -451820,18 +451876,18 @@
         }
       },
       "bestAt": "NBA",
-      "recordLine": "chuckles254 \u00b7 100-33 \u00b7 Best at NBA \u00b7 +$2.25k all",
+      "recordLine": "chuckles254 \u00b7 103-32 \u00b7 Best at NBA \u00b7 +$2.52k all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
         "w": 16,
         "l": 4,
-        "pnl": 955.59,
-        "dots": "WWWLWLWWWLWWLWWWWWWW"
+        "pnl": 1444.85,
+        "dots": "WLWLWWWLWWLWWWWWWWWW"
       },
-      "closedPnl30": 2416.71,
+      "closedPnl30": 3248.34,
       "hedge": {
-        "events": 135,
+        "events": 136,
         "ladder": 0,
         "twoSided": 0,
         "flag": false
@@ -451839,10 +451895,11 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 2,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0
+      "pickCount": 1,
+      "followCount": 1
     },
     {
       "nickname": "clear.skull",

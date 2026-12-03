@@ -4255,10 +4255,11 @@
       "startTs": 1796256487,
       "firstTs": 1796250920,
       "combo": false,
-      "status": "open",
+      "status": "win",
       "game": "El Jardi vs Bohrer Martins",
       "label": "Carolina Bohrer Martins",
-      "league": "Tennis"
+      "league": "Tennis",
+      "gradedTs": 1796266961
     },
     "blank.cry|KXNHLTOTAL-26DEC02PITSTL-5|Yes": {
       "capper": "blank.cry",
@@ -4313,5 +4314,5 @@
       "league": "NFL"
     }
   },
-  "updatedTs": 1796263658
+  "updatedTs": 1796266961
 }
