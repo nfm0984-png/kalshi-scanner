@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 3:35 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 4:02 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -11024,6 +11024,27 @@
       "bt": "Totals",
       "recordedAt": "Wed Dec 2 \u00b7 2:35 PM PT",
       "recordedTs": 1796250920,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "PrettyFlacko42|KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7|Yes",
+      "nickname": "PrettyFlacko42",
+      "ticker": "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7-UGZXYHTG7",
+      "eventTicker": "KXMVECROSSCATEGORY-S2026YEZ6623R66DST4S7",
+      "game": "Memphis vs Detroit",
+      "backing": "yes Daniss Jenkins: 20+,no Kel'el Ware: 30+,no Precious Achiuwa: 20+",
+      "yesNo": "Yes",
+      "entry": 0.44,
+      "price": 0.452,
+      "cost": 1010.27,
+      "contracts": 2296.0,
+      "startTs": 1796256000,
+      "league": "NBA",
+      "bt": "Combo",
+      "recordedAt": "Wed Dec 2 \u00b7 4:02 PM PT",
+      "recordedTs": 1796256166,
       "status": "open",
       "result": null,
       "settledAt": null
