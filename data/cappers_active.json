@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 9:57 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 10:08 PM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -538,23 +538,23 @@
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
-        "w": 9,
-        "l": 11,
+        "w": 11,
+        "l": 9,
         "settled": 20,
-        "pnl": -5602.76,
-        "dots": "LLWWWLWWWWWLWLLLLLLL",
+        "pnl": 2345.33,
+        "dots": "WWWWWLWWWWWLWLLLLLLL",
         "bets": [
           {
-            "t": "KXATPCHALLENGERMATCH-26DEC01VASMAR-VAS",
+            "t": "KXATPCHALLENGERMATCH-26DEC01SZYBOR-BOR",
             "y": "Y",
             "ts": 1796155200,
-            "p": -7806.73
+            "p": 94.72
           },
           {
-            "t": "KXATPCHALLENGERMATCH-26DEC01WEHWES-WES",
+            "t": "KXWTACHALLENGERMATCH-26DEC01AKLCHE-CHE",
             "y": "Y",
             "ts": 1796155200,
-            "p": -6.06
+            "p": 40.58
           },
           {
             "t": "KXATPCHALLENGERMATCH-26DEC02CANIVA-IVA",
@@ -1344,15 +1344,9 @@
         "w": 15,
         "l": 5,
         "settled": 20,
-        "pnl": 38337.42,
-        "dots": "LLWWWWWWLWLWWWLWWWWW",
+        "pnl": 39326.15,
+        "dots": "LWLWWWWWLWLWWWLWWWWW",
         "bets": [
-          {
-            "t": "KXUCLGAME-26NOV25SPOMUN-MUN",
-            "y": "Y",
-            "ts": 1795636800,
-            "p": -1992.6
-          },
           {
             "t": "KXNFL1HTEAMTOTAL-26NOV25GBLAR-LAR11",
             "y": "N",
@@ -1364,6 +1358,12 @@
             "y": "N",
             "ts": 1795636800,
             "p": 4162.75
+          },
+          {
+            "t": "KXUCLSPREAD-26NOV25SPOMUN-MUN2",
+            "y": "Y",
+            "ts": 1795636800,
+            "p": -1003.87
           },
           {
             "t": "KXNFLSPREAD-26NOV26KCBUF-BUF3",
@@ -3552,29 +3552,29 @@
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
-        "w": 9,
-        "l": 11,
+        "w": 11,
+        "l": 9,
         "settled": 20,
-        "pnl": 15005.7,
-        "dots": "LLLWWLLWWLWWLLLWWWLL",
+        "pnl": 20166.79,
+        "dots": "LWWWWLLWWLWWLLLWWWLL",
         "bets": [
-          {
-            "t": "KXT20MATCH-26NOV220930ADKRDUB-DUB",
-            "y": "",
-            "ts": 1795377600,
-            "p": -2556.22
-          },
-          {
-            "t": "KXODIMATCH-26NOV220500PAKINA-INA",
-            "y": "Y",
-            "ts": 1795377600,
-            "p": -17.16
-          },
           {
             "t": "KXT20MATCH-26NOV220500GULSW-SW",
             "y": "N",
             "ts": 1795377600,
             "p": -197.84
+          },
+          {
+            "t": "KXT20MATCH-26NOV220500GULSW-GUL",
+            "y": "",
+            "ts": 1795377600,
+            "p": 2311.59
+          },
+          {
+            "t": "KXT20MATCH-26NOV220930ADKRDUB-ADKR",
+            "y": "",
+            "ts": 1795377600,
+            "p": 276.12
           },
           {
             "t": "KXT20MATCH-26NOV230930DESSW-DES",
@@ -39342,24 +39342,12 @@
       "addedAt": "2026-11-23",
       "form20": {
         "n": 20,
-        "w": 12,
-        "l": 8,
+        "w": 14,
+        "l": 6,
         "settled": 20,
-        "pnl": 11021.39,
-        "dots": "LLWWLLWWWWWWLWWLLWLW",
+        "pnl": 20264.99,
+        "dots": "WWWWLLWWWWWWLWWLLWLW",
         "bets": [
-          {
-            "t": "KXNCAAMBTOTAL-26NOV24QUCWOF-173",
-            "y": "Y",
-            "ts": 1795550400,
-            "p": -2000.0
-          },
-          {
-            "t": "KXNCAAMBSPREAD-26NOV24KENTWYO-WYO9",
-            "y": "Y",
-            "ts": 1795550400,
-            "p": -1999.99
-          },
           {
             "t": "KXNCAAMBTOTAL-26NOV24SLUGC-166",
             "y": "Y",
@@ -39371,6 +39359,18 @@
             "y": "Y",
             "ts": 1795550400,
             "p": 1711.77
+          },
+          {
+            "t": "KXNCAAMBSPREAD-26NOV24PITTOKLA-PITT3",
+            "y": "Y",
+            "ts": 1795550400,
+            "p": 3440.66
+          },
+          {
+            "t": "KXNCAAMBSPREAD-26NOV24UMBCIOWA-IOWA27",
+            "y": "Y",
+            "ts": 1795550400,
+            "p": 1802.95
           },
           {
             "t": "KXMVECROSSCATEGORY-S2026ANMGPACOXCILMRJO-4COZOLXZR",
@@ -46605,35 +46605,35 @@
       "addedAt": "2026-11-24",
       "form20": {
         "n": 20,
-        "w": 9,
-        "l": 11,
+        "w": 10,
+        "l": 10,
         "settled": 20,
-        "pnl": -40.06,
-        "dots": "LLLWLLLLWWWWLLWWWWLL",
+        "pnl": 3.11,
+        "dots": "WLWLLLLLWWWWLLWWWWLL",
         "bets": [
           {
-            "t": "KXEPLGAME-26NOV28IPSAVL-AVL",
+            "t": "KXLALIGAGAME-26NOV28ELCATM-ATM",
             "y": "Y",
             "ts": 1795896000,
-            "p": -30.0
+            "p": 13.76
           },
           {
-            "t": "KXLALIGAGAME-26NOV28MCFATH-MCF",
+            "t": "KXLALIGAGAME-26NOV28RMAALA-RMA",
             "y": "Y",
             "ts": 1795896000,
             "p": -10.0
           },
           {
-            "t": "KXEPLGAME-26NOV28MUNBRE-MUN",
+            "t": "KXLIGUE1GAME-26NOV28PSGFCL-PSG",
             "y": "Y",
             "ts": 1795896000,
-            "p": -20.0
+            "p": 3.81
           },
           {
-            "t": "KXEPLGAME-26NOV28LEECOV-LEE",
+            "t": "KXBUNDESLIGAGAME-26NOV28HSVBMU-BMU",
             "y": "Y",
             "ts": 1795896000,
-            "p": 14.4
+            "p": -10.0
           },
           {
             "t": "KXEPLGAME-26NOV29EVELFC-LFC",
@@ -54261,20 +54261,20 @@
         "w": 16,
         "l": 4,
         "settled": 20,
-        "pnl": 289.24,
+        "pnl": 275.64,
         "dots": "WWWWWWWLLWLLWWWWWWWW",
         "bets": [
           {
-            "t": "KXNFLTEAMTOTAL-26NOV08HOULAC-HOU18",
-            "y": "Y",
-            "ts": 1794168000,
-            "p": 26.93
-          },
-          {
-            "t": "KXNFLGAME-26NOV08HOULAC-HOU",
+            "t": "KXNFLTEAMTOTAL-26NOV08HOULAC-LAC15",
             "y": "",
             "ts": 1794168000,
-            "p": 63.22
+            "p": 33.22
+          },
+          {
+            "t": "KXNFLTOTAL-26NOV08HOULAC-43",
+            "y": "",
+            "ts": 1794168000,
+            "p": 43.33
           },
           {
             "t": "KXMIDTERMVOTETURN-SCSEN-1850000",
@@ -69919,23 +69919,23 @@
       "addedAt": "2026-11-25",
       "form20": {
         "n": 20,
-        "w": 13,
-        "l": 7,
+        "w": 14,
+        "l": 6,
         "settled": 20,
-        "pnl": -260.95,
-        "dots": "WLLLWWWLWWWLWWWWWWLL",
+        "pnl": -26.3,
+        "dots": "WWLLWWWLWWWLWWWWWWLL",
         "bets": [
           {
-            "t": "KXNFLGAME-26NOV26PHIDAL-DAL",
-            "y": "",
-            "ts": 1795723200,
-            "p": 12.78
-          },
-          {
-            "t": "KXNFLGAME-26NOV26KCBUF-KC",
+            "t": "KXNFLGAME-26NOV26KCBUF-BUF",
             "y": "Y",
             "ts": 1795723200,
-            "p": -100.0
+            "p": 64.76
+          },
+          {
+            "t": "KXNFLGAME-26NOV26CHIDET-CHI",
+            "y": "Y",
+            "ts": 1795723200,
+            "p": 82.67
           },
           {
             "t": "KXNFLGAME-26NOV27DENPIT-DEN",
@@ -70132,23 +70132,23 @@
         "w": 11,
         "l": 9,
         "settled": 20,
-        "pnl": 82.59,
+        "pnl": -59.14,
         "dots": "LWLLWWWLLLLWWWWLWLWW",
         "bets": [
           {
-            "t": "KXNHLGAME-26NOV25CGYPIT-PIT",
-            "y": "Y",
-            "ts": 1795636800,
-            "p": -499.99
-          },
-          {
-            "t": "KXNHLGAME-26NOV25SJANA-ANA",
-            "y": "Y",
-            "ts": 1795636800,
-            "p": 571.99
-          },
-          {
             "t": "KXNFLGAME-26NOV25GBLAR-GB",
+            "y": "Y",
+            "ts": 1795636800,
+            "p": -500.0
+          },
+          {
+            "t": "KXNHLGAME-26NOV25OTTFLA-FLA",
+            "y": "Y",
+            "ts": 1795636800,
+            "p": 430.27
+          },
+          {
+            "t": "KXNHLGAME-26NOV25CHISEA-SEA",
             "y": "Y",
             "ts": 1795636800,
             "p": -500.0
@@ -109299,19 +109299,19 @@
       "tape30d": -8626.51,
       "ageDays": 364,
       "graded": {
-        "n": 286,
-        "w": 183,
-        "l": 98,
+        "n": 288,
+        "w": 184,
+        "l": 99,
         "roi": null,
-        "profit": 12368.89,
+        "profit": 12504.65,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 286,
-        "w": 183,
-        "l": 98,
+        "n": 288,
+        "w": 184,
+        "l": 99,
         "roi": null,
-        "profit": 12368.89,
+        "profit": 12504.65,
         "sample": "positions"
       },
       "sports": {
@@ -109366,22 +109366,16 @@
         }
       },
       "bestAt": "MLB",
-      "recordLine": "brope6 \u00b7 183-98 \u00b7 Best at MLB \u00b7 +$15.4k all",
+      "recordLine": "brope6 \u00b7 184-99 \u00b7 Best at MLB \u00b7 +$15.4k all",
       "addedAt": "2026-11-26",
       "form20": {
         "n": 20,
-        "w": 9,
-        "l": 11,
+        "w": 10,
+        "l": 10,
         "settled": 20,
-        "pnl": -281.93,
-        "dots": "LLWLLWWLWLWWWLWLLLLW",
+        "pnl": -229.91,
+        "dots": "LWLLWWLWLWWWWLWLLLLW",
         "bets": [
-          {
-            "t": "KXNFLTRADE-26DEC01-JTAYLOR28",
-            "y": "",
-            "ts": 1796155200,
-            "p": -51.08
-          },
           {
             "t": "KXNBA3PT-26DEC01INDCLE-CLESMERRILL5-2",
             "y": "",
@@ -109455,6 +109449,12 @@
             "p": 32.34
           },
           {
+            "t": "KXNFLTRADE-26DEC01-CRIDLEY0",
+            "y": "N",
+            "ts": 1796155200,
+            "p": 0.94
+          },
+          {
             "t": "KXNEXTTEAMMLB-27JDURAN-BOS",
             "y": "Y",
             "ts": 1796224466,
@@ -109499,7 +109499,7 @@
           }
         ]
       },
-      "closedPnl30": 10385.36,
+      "closedPnl30": 10351.93,
       "hedge": {
         "events": 269,
         "ladder": 6,
@@ -109509,7 +109509,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 103,
+      "openPositions": 101,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -111643,27 +111643,9 @@
         "w": 13,
         "l": 7,
         "settled": 20,
-        "pnl": 2538.61,
-        "dots": "WWWLWWWWLLWWWLWWLWLL",
+        "pnl": 9600.75,
+        "dots": "LWWWWLLWWWWWWLWWLWLL",
         "bets": [
-          {
-            "t": "KXNCAAFGAME-26NOV28SMUSTAN-STAN",
-            "y": "",
-            "ts": 1795896000,
-            "p": 412.06
-          },
-          {
-            "t": "KXNCAAFGAME-26NOV28WASHORE-WASH",
-            "y": "",
-            "ts": 1795896000,
-            "p": 325.09
-          },
-          {
-            "t": "KXNCAAFSPREAD-26NOV28BAYHOU-BAY2",
-            "y": "",
-            "ts": 1795896000,
-            "p": 21.57
-          },
           {
             "t": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE21",
             "y": "",
@@ -111711,6 +111693,24 @@
             "y": "",
             "ts": 1795896000,
             "p": 8.0
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28AUBALA-AUB",
+            "y": "",
+            "ts": 1795896000,
+            "p": 7163.59
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28BAYHOU-HOU",
+            "y": "",
+            "ts": 1795896000,
+            "p": 370.15
+          },
+          {
+            "t": "KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA",
+            "y": "",
+            "ts": 1795896000,
+            "p": 287.12
           },
           {
             "t": "KXMVECROSSCATEGORY-S20264GZCPR22VAWO2CMC-GJXR4EOU6",
@@ -148390,62 +148390,62 @@
         "w": 19,
         "l": 1,
         "settled": 20,
-        "pnl": 511.34,
+        "pnl": 1235.43,
         "dots": "WWWWWWWWWWWWWWWLWWWW",
         "bets": [
           {
-            "t": "KXAPFDDHTOTAL-26DEC02RECLUQ-6",
+            "t": "KXMLS1HTOTAL-26DEC02NEPHI-4",
             "y": "N",
             "ts": 1796241600,
-            "p": 45.36
+            "p": 164.54
           },
           {
-            "t": "KXCOPPAITALIATOTAL-26DEC02COMCRE-4",
+            "t": "KXARGNACBTOTAL-26DEC02DMAATL-5",
             "y": "N",
             "ts": 1796241600,
-            "p": 27.67
+            "p": 251.53
           },
           {
-            "t": "KXLALIGA1HTOTAL-26DEC02RSORMA-4",
+            "t": "KXDIMAYORTOTAL-26DEC02OCDIM-6",
             "y": "N",
             "ts": 1796241600,
-            "p": 40.6
+            "p": 57.82
           },
           {
-            "t": "KXGRECUPTOTAL-26DEC02OFIVOL-5",
+            "t": "KXCZEFLTOTAL-26DEC02SLOBAN-6",
             "y": "N",
             "ts": 1796241600,
-            "p": 39.11
+            "p": 190.37
           },
           {
-            "t": "KXBOLPDIVGAME-26DEC02ORPBOL-BOL",
+            "t": "KXCZEFLGAME-26DEC02SLOBAN-SLO",
             "y": "Y",
             "ts": 1796241600,
-            "p": 23.94
+            "p": 42.25
           },
           {
-            "t": "KXGRECUPTOTAL-26DEC02AEKAST-4",
+            "t": "KXMLS1HTOTAL-26DEC02SJHOU-4",
             "y": "N",
             "ts": 1796241600,
-            "p": 46.6
+            "p": 71.96
           },
           {
-            "t": "KXGRECUPTOTAL-26DEC02NVOMAR-6",
+            "t": "KXISRPLTOTAL-26DEC02MAHBEI-5",
             "y": "N",
             "ts": 1796241600,
-            "p": 28.58
+            "p": 151.33
           },
           {
-            "t": "KXCZEFLTOTAL-26DEC02SLOBAN-5",
+            "t": "KXDIMAYORTOTAL-26DEC02CANSFE-6",
             "y": "N",
             "ts": 1796241600,
-            "p": 66.93
+            "p": 106.26
           },
           {
-            "t": "KXCOPADELREYTOTAL-26DEC02CEUCAD-4",
+            "t": "KXDIMAYORTOTAL-26DEC02CANSFE-4",
             "y": "N",
             "ts": 1796241600,
-            "p": 39.03
+            "p": 45.85
           },
           {
             "t": "KXMVECROSSCATEGORY-S202622VLIDRP3AT2ORGU-VPA3AZJTV",
@@ -205218,29 +205218,29 @@
       "addedAt": "2026-11-29",
       "form20": {
         "n": 20,
-        "w": 17,
-        "l": 3,
+        "w": 16,
+        "l": 4,
         "settled": 20,
-        "pnl": 806.86,
-        "dots": "WWWWWWWWWWWWLWWWWLLW",
+        "pnl": 623.21,
+        "dots": "WLWWWWWWWWWWLWWWWLLW",
         "bets": [
-          {
-            "t": "KXNFLRSHYDS-26NOV22BALCAR-BALDHENRY22-40",
-            "y": "Y",
-            "ts": 1795377600,
-            "p": 39.7
-          },
-          {
-            "t": "KXNFLRECYDS-26NOV22TENDAL-DALGPICKENS3-50",
-            "y": "Y",
-            "ts": 1795377600,
-            "p": 62.77
-          },
           {
             "t": "KXNFLRECYDS-26NOV22TENDAL-DALCLAMB88-70",
             "y": "Y",
             "ts": 1795377600,
             "p": 54.33
+          },
+          {
+            "t": "KXNFLSPREAD-26NOV22JACNYG-JAC3",
+            "y": "Y",
+            "ts": 1795377600,
+            "p": -150.0
+          },
+          {
+            "t": "KXNFLRECYDS-26NOV22TBDET-DETSLAPORTA87-25",
+            "y": "Y",
+            "ts": 1795377600,
+            "p": 68.82
           },
           {
             "t": "KXNCAAMBTOTAL-26NOV24DSUCHAT-152",
@@ -250211,59 +250211,59 @@
       "addedAt": "2026-11-29",
       "form20": {
         "n": 20,
-        "w": 18,
-        "l": 2,
+        "w": 20,
+        "l": 0,
         "settled": 20,
-        "pnl": 80.35,
-        "dots": "LLWWWWWWWWWWWWWWWWWW",
+        "pnl": 8998.41,
+        "dots": "WWWWWWWWWWWWWWWWWWWW",
         "bets": [
           {
-            "t": "KXATPCHALLENGERMATCH-26DEC01VASMAR-MAR",
+            "t": "KXITFMATCH-26DEC01GIOTOD-TOD",
             "y": "Y",
             "ts": 1796155200,
-            "p": -1796.24
+            "p": 518.14
           },
           {
-            "t": "KXATPCHALLENGERMATCH-26DEC01VASMAR-VAS",
+            "t": "KXITFMATCH-26DEC01GIOTOD-GIO",
             "y": "N",
             "ts": 1796155200,
-            "p": -1398.59
+            "p": 208.65
           },
           {
-            "t": "KXITFMATCH-26DEC01GOMLOP-GOM",
+            "t": "KXITFMATCH-26DEC01GAVGUS-GAV",
             "y": "N",
             "ts": 1796155200,
-            "p": 197.7
+            "p": 2664.81
           },
           {
-            "t": "KXITFMATCH-26DEC01GOMLOP-LOP",
+            "t": "KXITFMATCH-26DEC01GAVGUS-GUS",
             "y": "Y",
             "ts": 1796155200,
-            "p": 197.7
+            "p": 2737.73
           },
           {
-            "t": "KXITFMATCH-26DEC01STEABD-ABD",
-            "y": "N",
-            "ts": 1796155200,
-            "p": 384.04
-          },
-          {
-            "t": "KXITFMATCH-26DEC01STEABD-STE",
+            "t": "KXITFMATCH-26DEC01QABSEL-QAB",
             "y": "Y",
             "ts": 1796155200,
-            "p": 457.06
+            "p": 48.34
           },
           {
-            "t": "KXITFMATCH-26DEC01IUTSHI-IUT",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": 65.8
-          },
-          {
-            "t": "KXITFMATCH-26DEC01IUTSHI-SHI",
+            "t": "KXITFMATCH-26DEC01QABSEL-SEL",
             "y": "N",
             "ts": 1796155200,
-            "p": 50.19
+            "p": 47.0
+          },
+          {
+            "t": "KXITFMATCH-26DEC01SHITOS-SHI",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 445.11
+          },
+          {
+            "t": "KXITFMATCH-26DEC01SHITOS-TOS",
+            "y": "N",
+            "ts": 1796155200,
+            "p": 405.94
           },
           {
             "t": "KXITFMATCH-26DEC02AJDNEI-AJD",
@@ -255022,79 +255022,13 @@
       "recordLine": "chosen.bovid \u00b7 466-155 \u00b7 Best at Soccer \u00b7 +$27.4k all",
       "addedAt": "2026-11-30",
       "form20": {
-        "n": 18,
-        "w": 1,
+        "n": 19,
+        "w": 2,
         "l": 17,
         "settled": 20,
-        "pnl": -522.57,
-        "dots": "LLLLLLLLLLPLLLLWLLLP",
+        "pnl": -1498.19,
+        "dots": "LLLLWLLLPLLLWLLLLLLL",
         "bets": [
-          {
-            "t": "KXESOCCERGAME-26DEC021320MEIANNI-ANNI",
-            "y": "N",
-            "ts": 1796241600,
-            "p": -54.74
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC021511MEIANNI-TIE",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -43.71
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC021830LEXINICO-LEXI",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -54.5
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC021954LEXINICO-NICO",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -67.57
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC022030MAVININJ-TIE",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -34.55
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC020040ADRIROSE-ADRI",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -46.82
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC020204NAZAFRAN-FRAN",
-            "y": "N",
-            "ts": 1796241600,
-            "p": -27.06
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC020642NAZAFRAN-FRAN",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -36.29
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC021113OLIVFLOR-FLOR",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -29.36
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC021128FROSOUSM-OUSM",
-            "y": "Y",
-            "ts": 1796241600,
-            "p": -44.1
-          },
-          {
-            "t": "KXESOCCERGAME-26DEC020854OLIVMIA-OLIV",
-            "y": "N",
-            "ts": 1796241600,
-            "p": 0.37
-          },
           {
             "t": "KXESOCCERGAME-26DEC021238RENDELAS-ELAS",
             "y": "Y",
@@ -255148,6 +255082,72 @@
             "y": "Y",
             "ts": 1796241600,
             "p": 0.15
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021859DECLFREN-DECL",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -212.78
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021940LEXIALIC-LEXI",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -170.4
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021427OLIVFLOR-FLOR",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -124.37
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021446KROCARKO-KROC",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": 2.57
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021551OLIVFLOR-FLOR",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -141.55
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021932MAVIMORD-TIE",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -162.23
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021927DANNROON-ROON",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -174.4
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC021413OLIVMIA-OLIV",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -150.27
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC022036KYLIFREN-FREN",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -87.33
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC020834RICATHOM-TIE",
+            "y": "N",
+            "ts": 1796241600,
+            "p": -99.55
+          },
+          {
+            "t": "KXESOCCERGAME-26DEC020907OLIVFLOR-TIE",
+            "y": "Y",
+            "ts": 1796241600,
+            "p": -93.64
           }
         ]
       },
@@ -262293,35 +262293,35 @@
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
-        "w": 13,
-        "l": 7,
+        "w": 10,
+        "l": 10,
         "settled": 20,
-        "pnl": 243.32,
-        "dots": "LWWWWWWWLWWLLLLWLWWW",
+        "pnl": 95.83,
+        "dots": "LLLLWWWWLWWLLLLWLWWW",
         "bets": [
           {
-            "t": "KXNFLGAME-26NOV26CHIDET-DET",
-            "y": "Y",
+            "t": "KXNFLREC-26NOV26KCBUF-KCXWORTHY1-3",
+            "y": "",
             "ts": 1795723200,
-            "p": -59.32
+            "p": -25.65
           },
           {
-            "t": "KXNFLSPREAD-26NOV26KCBUF-BUF4",
-            "y": "N",
+            "t": "KXNFLRECYDS-26NOV26KCBUF-KCJDOWNS2-30",
+            "y": "",
             "ts": 1795723200,
-            "p": 49.02
+            "p": -11.51
           },
           {
-            "t": "KXNFLPASSCOMP-26NOV26PHIDAL-PHIJMILTON10-19",
-            "y": "Y",
+            "t": "KXNFLTD-26NOV26KCBUF-KCRRICE4-1",
+            "y": "",
             "ts": 1795723200,
-            "p": 43.2
+            "p": -16.65
           },
           {
-            "t": "KXNFLTD-26NOV26PHIDAL-PHIDSMITH6-1",
-            "y": "Y",
+            "t": "KXNFLTOTAL-26NOV26KCBUF-42",
+            "y": "",
             "ts": 1795723200,
-            "p": 33.24
+            "p": -27.54
           },
           {
             "t": "KXNFLTOTAL-26NOV27DENPIT-62",
@@ -262950,21 +262950,9 @@
         "w": 16,
         "l": 4,
         "settled": 20,
-        "pnl": 1707.66,
-        "dots": "WWWWLWWLWWWWWWWWWWLL",
+        "pnl": 1258.33,
+        "dots": "WWLWWWWLWWWWWWWWWWLL",
         "bets": [
-          {
-            "t": "KXNCAAMBGAME-26DEC01TEXLOU-TEX",
-            "y": "Y",
-            "ts": 1796155200,
-            "p": 885.17
-          },
-          {
-            "t": "KXEPLTOTAL-26DEC01COVIPS-5",
-            "y": "N",
-            "ts": 1796155200,
-            "p": 352.51
-          },
           {
             "t": "KXCOPADELREYTOTAL-26DEC01HUEGIR-6",
             "y": "N",
@@ -262994,6 +262982,18 @@
             "y": "Y",
             "ts": 1796155200,
             "p": 258.81
+          },
+          {
+            "t": "KXNHLGAME-26DEC01DALSEA-DAL",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 169.66
+          },
+          {
+            "t": "KXNCAAMBGAME-26DEC01DUKEFLA-DUKE",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 618.69
           },
           {
             "t": "KXMVECROSSCATEGORY-S20267BJ4MD3W3XDFZLXF-3YX5UWY3Y",
@@ -302941,17 +302941,17 @@
       "addedAt": "2026-12-01",
       "form20": {
         "n": 20,
-        "w": 14,
-        "l": 6,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 6081.77,
-        "dots": "LWWWLWWLWLWWWLWWLWWW",
+        "pnl": 7581.29,
+        "dots": "WWWWLWWLWLWWWLWWLWWW",
         "bets": [
           {
-            "t": "KXATPCHALLENGERMATCH-26NOV23BARPER-BAR",
+            "t": "KXATPCHALLENGERMATCH-26NOV23IANSMI-SMI",
             "y": "",
             "ts": 1795464000,
-            "p": -1345.06
+            "p": 154.46
           },
           {
             "t": "KXATPCHALLENGERMATCH-26NOV24SAMMIL-MIL",
@@ -315764,17 +315764,17 @@
       "addedAt": "2026-12-01",
       "form20": {
         "n": 8,
-        "w": 4,
-        "l": 4,
+        "w": 5,
+        "l": 3,
         "settled": 20,
-        "pnl": 30.45,
-        "dots": "LPPPPPLPPLWLPWWPPPPW",
+        "pnl": 1484.4,
+        "dots": "WPPPPPLPPLWLPWWPPPPW",
         "bets": [
           {
-            "t": "KXNBAGAME-26NOV22DETATL-DET",
+            "t": "KXNFLGAME-26NOV22MINSF-SF",
             "y": "",
             "ts": 1795377600,
-            "p": -2.97
+            "p": 1450.98
           },
           {
             "t": "KXITFMATCH-26NOV23LAKNAK-LAK",
@@ -325008,48 +325008,48 @@
       "recordLine": "hftspread \u00b7 534-319 \u00b7 Best at MMA \u00b7 +$6.20k all",
       "addedAt": "2026-12-01",
       "form20": {
-        "n": 18,
+        "n": 17,
         "w": 10,
-        "l": 8,
+        "l": 7,
         "settled": 20,
-        "pnl": 859.07,
-        "dots": "WLWLWWLLWWLLWLWPLWPW",
+        "pnl": 873.62,
+        "dots": "WWLPWWLLWWLLWLWPLWPW",
         "bets": [
           {
-            "t": "KXNHLGAME-26DEC01SJNJ-SJ",
-            "y": "N",
-            "ts": 1796155200,
-            "p": 3.82
-          },
-          {
-            "t": "KXNHLGAME-26DEC01BUFEDM-BUF",
+            "t": "KXNHLGAME-26DEC01FLANYI-FLA",
             "y": "Y",
             "ts": 1796155200,
-            "p": -8.39
+            "p": 6.24
           },
           {
-            "t": "KXNHLGAME-26DEC01VGKLA-LA",
+            "t": "KXNHLGAME-26DEC01COLBOS-BOS",
             "y": "N",
             "ts": 1796155200,
-            "p": 4.41
+            "p": 4.74
           },
           {
-            "t": "KXNHLSPREAD-26DEC01CGYDET-CGY3",
+            "t": "KXNHLGAME-26DEC01VGKLA-VGK",
             "y": "Y",
             "ts": 1796155200,
-            "p": -3.96
+            "p": -1.84
           },
           {
-            "t": "KXNHLSPREAD-26DEC01COLBOS-COL3",
+            "t": "KXNHLGAME-26DEC01BUFEDM-EDM",
             "y": "Y",
             "ts": 1796155200,
-            "p": 14.77
+            "p": 0.5
           },
           {
-            "t": "KXNHLSPREAD-26DEC01SJNJ-NJ4",
-            "y": "N",
+            "t": "KXNHLSPREAD-26DEC01VANWSH-WSH2",
+            "y": "Y",
             "ts": 1796155200,
-            "p": 4.25
+            "p": 7.66
+          },
+          {
+            "t": "KXNHLSPREAD-26DEC01VANWSH-WSH3",
+            "y": "Y",
+            "ts": 1796155200,
+            "p": 12.15
           },
           {
             "t": "KXNHLGAME-26DEC02WPGUTA-WPG",
@@ -448818,17 +448818,17 @@
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
-        "w": 16,
-        "l": 4,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 619.02,
-        "dots": "WLWWWLLWWWWWLWWWWWWW",
+        "pnl": 421.98,
+        "dots": "LLWWWLLWWWWWLWWWWWWW",
         "bets": [
           {
-            "t": "KXNFLGAME-26OCT05ATLNO-ATL",
+            "t": "KXMLBGAME-26OCT051700CWSCLE-CLE",
             "y": "Y",
             "ts": 1791230400,
-            "p": 97.04
+            "p": -100.0
           },
           {
             "t": "KXMLBGAME-26OCT061800LADATL-ATL",
@@ -457641,19 +457641,19 @@
       "tape30d": 4878.8,
       "ageDays": 333,
       "graded": {
-        "n": 138,
+        "n": 140,
         "w": 103,
-        "l": 33,
+        "l": 35,
         "roi": null,
-        "profit": 3544.82,
+        "profit": 1628.89,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 138,
+        "n": 140,
         "w": 103,
-        "l": 33,
+        "l": 35,
         "roi": null,
-        "profit": 3544.82,
+        "profit": 1628.89,
         "sample": "positions"
       },
       "sports": {
@@ -457708,28 +457708,16 @@
         }
       },
       "bestAt": "NBA",
-      "recordLine": "chuckles254 \u00b7 103-33 \u00b7 Best at NBA \u00b7 +$2.44k all",
+      "recordLine": "chuckles254 \u00b7 103-35 \u00b7 Best at NBA \u00b7 +$2.44k all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
-        "w": 17,
-        "l": 3,
+        "w": 15,
+        "l": 5,
         "settled": 20,
-        "pnl": 1881.04,
-        "dots": "WWWWLWWLWWLWWWWWWWWW",
+        "pnl": -179.23,
+        "dots": "WWLWWLWWLWWWWWWWWWLL",
         "bets": [
-          {
-            "t": "KXNCAAWBGAME-26NOV29JKSTULL-JKST",
-            "y": "",
-            "ts": 1795982400,
-            "p": 74.75
-          },
-          {
-            "t": "KXFIBAGAME-26NOV301330POLDEU-POL",
-            "y": "Y",
-            "ts": 1796068800,
-            "p": 69.6
-          },
           {
             "t": "KXFIBAGAME-26NOV301230LVAISR-LVA",
             "y": "",
@@ -457837,10 +457825,22 @@
             "y": "",
             "ts": 1796241600,
             "p": 25.62
+          },
+          {
+            "t": "KXNBAGAME-26DEC02MINLAC-LAC",
+            "y": "",
+            "ts": 1796241600,
+            "p": -1579.4
+          },
+          {
+            "t": "KXNBAGAME-26DEC02MINLAC-MIN",
+            "y": "",
+            "ts": 1796241600,
+            "p": -336.52
           }
         ]
       },
-      "closedPnl30": 3477.13,
+      "closedPnl30": 1561.21,
       "hedge": {
         "events": 137,
         "ladder": 0,
@@ -457850,7 +457850,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 2,
+      "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,

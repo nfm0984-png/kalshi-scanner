@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 9:57 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 10:08 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -10646,9 +10646,9 @@
       "bt": "Other",
       "recordedAt": "Tue Dec 1 \u00b7 7:49 PM PT",
       "recordedTs": 1796183384,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 10:08 PM PT"
     },
     {
       "id": "djcheecake|KXNBAGAME-26DEC01MINPOR-POR|Yes",
@@ -11255,9 +11255,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 7:42 PM PT",
       "recordedTs": 1796269360,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 10:08 PM PT"
     }
   ],
   "note": "Copy-trial ledger for My 40. Each followed pick is recorded once (nickname|ticker|Yes/No) and graded from Kalshi\u2019s official market result after settlement. Do not delete settled rows."
