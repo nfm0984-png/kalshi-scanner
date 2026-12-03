@@ -239,7 +239,8 @@ def _load_json(path, default=None):
 
 DATA_DIR = os.path.join(ROOT, "data")
 HIST_PATH = os.path.join(DATA_DIR, "bet_size_history.json")
-MAX_STORED = 400
+MAX_STORED = 80  # GitHub hard-caps blobs at 100 MB; 400/capper blew past it (Dec 2 10:05 PM PT scan could not push)
+MAX_FILE_BYTES = 90 * 1024 * 1024
 _REMEMBERED = {}  # nickname -> list of rows, filled during a scan
 
 
@@ -456,11 +457,32 @@ def save_store(hist, path=None, now=None):
                 seen.add(rid)
             cleaned.append({"id": row.get("id"), "cost": round(row["cost"], 2), "avg": (round(row["avg"], 4) if row.get("avg") is not None else None), "ts": int(row.get("ts") or 0)})
         caps[nick] = cleaned[-MAX_STORED:]
+    def _dump(c):
+        return json.dumps({"updatedTs": int(now or 0), "cappers": c}, separators=(",", ":")) + "\n"
+    blob = _dump(caps)
+    # If still over the GitHub blob cap, drop the oldest rows across cappers (keep at least 15 each).
+    min_keep = 15
+    while len(blob.encode("utf-8")) > MAX_FILE_BYTES:
+        changed = False
+        for nick in list(caps):
+            if len(caps[nick]) > min_keep:
+                caps[nick] = caps[nick][1:]
+                changed = True
+        if not changed:
+            # last resort: drop the cappers with the oldest last bet first
+            by_old = sorted(caps, key=lambda n: (caps[n][-1]["ts"] if caps[n] else 0))
+            for nick in by_old:
+                if caps.get(nick):
+                    caps.pop(nick, None)
+                    changed = True
+                    break
+        if not changed:
+            break
+        blob = _dump(caps)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump({"updatedTs": int(now or 0), "cappers": caps}, f, separators=(",", ":"))
-        f.write("\n")
+        f.write(blob)
     os.replace(tmp, path)
     return path
 

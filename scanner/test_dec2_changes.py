@@ -225,5 +225,16 @@ class Wiring(unittest.TestCase):
         self.assertIn("ELITE_MIN_PROFIT_PER_BET = 10", self.app)
 
 
+    def test_bet_size_history_stays_under_github_cap(self):
+        import bet_size as bs, tempfile, os, json
+        self.assertLessEqual(bs.MAX_STORED, 80)
+        self.assertLessEqual(bs.MAX_FILE_BYTES, 90 * 1024 * 1024)
+        hist = {"n%d" % i: [{"id": "t%d-%d" % (i, j), "cost": 12.34, "avg": 0.4, "ts": 1000 + j} for j in range(400)] for i in range(30)}
+        path = os.path.join(tempfile.mkdtemp(), "h.json")
+        bs.save_store(hist, path=path, now=1)
+        d = json.load(open(path))
+        self.assertTrue(all(len(v) <= bs.MAX_STORED for v in d["cappers"].values()))
+        self.assertLess(os.path.getsize(path), bs.MAX_FILE_BYTES)
+
 if __name__ == "__main__":
     unittest.main()
