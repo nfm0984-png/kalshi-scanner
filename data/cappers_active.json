@@ -1,5 +1,5 @@
 {
-  "updatedAt": "Wed Dec 2 \u00b7 7:22 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
   "cappers": [
     {
       "nickname": "WorkerTrader",
@@ -78,7 +78,7 @@
       },
       "closedPnl30": 91411.37,
       "hedge": {
-        "events": 368,
+        "events": 369,
         "ladder": 25,
         "twoSided": 0,
         "flag": false
@@ -86,7 +86,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -222,17 +222,17 @@
       "hedge": {
         "events": 386,
         "ladder": 1,
-        "twoSided": 2,
+        "twoSided": 3,
         "flag": false
       },
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 2,
+      "openPositions": 4,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 0,
-      "followCount": 0
+      "pickCount": 1,
+      "followCount": 2
     },
     {
       "nickname": "iluminado",
@@ -1653,19 +1653,19 @@
       "tape30d": null,
       "ageDays": 258,
       "graded": {
-        "n": 78,
+        "n": 79,
         "w": 55,
-        "l": 22,
+        "l": 23,
         "roi": null,
-        "profit": 16700.79,
+        "profit": 15379.24,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 78,
+        "n": 79,
         "w": 55,
-        "l": 22,
+        "l": 23,
         "roi": null,
-        "profit": 16700.79,
+        "profit": 15379.24,
         "sample": "positions"
       },
       "sports": {
@@ -1699,16 +1699,16 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Muffat00 \u00b7 55-22 \u00b7 +$988 all",
+      "recordLine": "Muffat00 \u00b7 55-23 \u00b7 +$988 all",
       "addedAt": "2026-11-21",
       "form20": {
         "n": 20,
         "w": 13,
         "l": 7,
-        "pnl": -11348.38,
-        "dots": "LWWWWLLWLLWLLWWWWWWW"
+        "pnl": -10098.47,
+        "dots": "WWWWLLWLLWLLWLWWWWWW"
       },
-      "closedPnl30": 16019.21,
+      "closedPnl30": 14697.66,
       "hedge": {
         "events": 78,
         "ladder": 0,
@@ -1747,7 +1747,7 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 2,
+      "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -15863,7 +15863,7 @@
       },
       "closedPnl30": 4486.45,
       "hedge": {
-        "events": 398,
+        "events": 397,
         "ladder": 1,
         "twoSided": 0,
         "flag": false
@@ -15936,11 +15936,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 3,
+      "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 1,
-      "followCount": 1
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "truewonder",
@@ -54015,8 +54015,8 @@
       "openPositions": 1,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
-      "pickCount": 1,
-      "followCount": 1
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "Twompski",
@@ -56667,7 +56667,7 @@
       "openPositions": 1,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1,
+      "pickCount": 0,
       "followCount": 0
     },
     {
@@ -59922,7 +59922,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 36,
+      "openPositions": 38,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -246376,7 +246376,7 @@
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 2,
-      "followCount": 2
+      "followCount": 1
     },
     {
       "nickname": "Yogibear18",
@@ -256715,19 +256715,19 @@
       "tape30d": 64.91,
       "ageDays": 775,
       "graded": {
-        "n": 90,
+        "n": 91,
         "w": 63,
-        "l": 23,
+        "l": 24,
         "roi": null,
-        "profit": 1308.85,
+        "profit": 1281.62,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 90,
+        "n": 91,
         "w": 63,
-        "l": 23,
+        "l": 24,
         "roi": null,
-        "profit": 1308.85,
+        "profit": 1281.62,
         "sample": "positions"
       },
       "sports": {
@@ -256761,16 +256761,16 @@
         }
       },
       "bestAt": "NCAAB",
-      "recordLine": "crack.stand \u00b7 63-23 \u00b7 Best at NCAAB \u00b7 +$849 all",
+      "recordLine": "crack.stand \u00b7 63-24 \u00b7 Best at NCAAB \u00b7 +$849 all",
       "addedAt": "2026-11-30",
       "form20": {
         "n": 20,
         "w": 17,
         "l": 3,
-        "pnl": 172.87,
-        "dots": "LWWWWWWWWWLWWWLWWWWW"
+        "pnl": 158.85,
+        "dots": "WWWWWWWWWLWWWLWWWWLW"
       },
-      "closedPnl30": 164.51,
+      "closedPnl30": 137.28,
       "hedge": {
         "events": 92,
         "ladder": 8,
@@ -256780,7 +256780,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 44,
+      "openPositions": 43,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -258893,7 +258893,7 @@
         "w": 263,
         "l": 23,
         "roi": null,
-        "profit": 19745.74,
+        "profit": 19865.04,
         "sample": "positions"
       },
       "gradedAll": {
@@ -258901,7 +258901,7 @@
         "w": 263,
         "l": 23,
         "roi": null,
-        "profit": 19745.74,
+        "profit": 19865.04,
         "sample": "positions"
       },
       "sports": {
@@ -258969,12 +258969,12 @@
         "n": 20,
         "w": 19,
         "l": 1,
-        "pnl": 6977.8,
-        "dots": "WWWWWWWWWWWWWLWWWWWW"
+        "pnl": 6862.8,
+        "dots": "WWWWWWWWWWWWLWWWWWWW"
       },
-      "closedPnl30": 19283.11,
+      "closedPnl30": 19378.42,
       "hedge": {
-        "events": 372,
+        "events": 371,
         "ladder": 7,
         "twoSided": 0,
         "flag": false
@@ -258982,7 +258982,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 3,
+      "openPositions": 2,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -296286,7 +296286,7 @@
         "w": 236,
         "l": 164,
         "roi": null,
-        "profit": 46389.37,
+        "profit": 46925.27,
         "sample": "positions"
       },
       "gradedAll": {
@@ -296294,7 +296294,7 @@
         "w": 236,
         "l": 164,
         "roi": null,
-        "profit": 46389.37,
+        "profit": 46925.27,
         "sample": "positions"
       },
       "sports": {
@@ -296355,13 +296355,13 @@
         "n": 20,
         "w": 14,
         "l": 6,
-        "pnl": 1922.22,
-        "dots": "WWWWLWLWLLWWWWLWWWWL"
+        "pnl": 2171.71,
+        "dots": "WWWLWLWLLWWWWLWWWWWL"
       },
-      "closedPnl30": 27984.46,
+      "closedPnl30": 28961.75,
       "hedge": {
-        "events": 414,
-        "ladder": 16,
+        "events": 413,
+        "ladder": 15,
         "twoSided": 0,
         "flag": false
       },
@@ -296447,11 +296447,11 @@
       ],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 53,
+      "openPositions": 51,
       "pickSource": "positions",
       "lastChecked": 1796263658,
-      "pickCount": 1,
-      "followCount": 1
+      "pickCount": 0,
+      "followCount": 0
     },
     {
       "nickname": "poll.hold",
@@ -316732,7 +316732,7 @@
       },
       "closedPnl30": 3771.29,
       "hedge": {
-        "events": 388,
+        "events": 387,
         "ladder": 5,
         "twoSided": 20,
         "flag": false
@@ -316740,7 +316740,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 16,
+      "openPositions": 15,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -319923,7 +319923,7 @@
       },
       "closedPnl30": 12.49,
       "hedge": {
-        "events": 307,
+        "events": 308,
         "ladder": 32,
         "twoSided": 4,
         "flag": false
@@ -319960,7 +319960,7 @@
       ],
       "positionsVisible": true,
       "postsVisible": true,
-      "openPositions": 17,
+      "openPositions": 19,
       "pickSource": "positions+posts",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -427800,19 +427800,19 @@
       "tape30d": null,
       "ageDays": 768,
       "graded": {
-        "n": 236,
-        "w": 140,
-        "l": 96,
+        "n": 238,
+        "w": 138,
+        "l": 100,
         "roi": null,
-        "profit": 5788.51,
+        "profit": 4454.5,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 236,
-        "w": 140,
-        "l": 96,
+        "n": 238,
+        "w": 138,
+        "l": 100,
         "roi": null,
-        "profit": 5788.51,
+        "profit": 4454.5,
         "sample": "positions"
       },
       "sports": {
@@ -427881,16 +427881,16 @@
         }
       },
       "bestAt": null,
-      "recordLine": "Buckeyeguy24 \u00b7 140-96 \u00b7 +$21 all",
+      "recordLine": "Buckeyeguy24 \u00b7 138-100 \u00b7 +$21 all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
-        "w": 9,
-        "l": 11,
-        "pnl": -1512.1,
-        "dots": "WLLWLLWWLLWWLWWWLLLL"
+        "w": 8,
+        "l": 12,
+        "pnl": -1730.52,
+        "dots": "LWLLWWLLWWLWWWLLLLLL"
       },
-      "closedPnl30": 1339.75,
+      "closedPnl30": 695.51,
       "hedge": {
         "events": 236,
         "ladder": 0,
@@ -427900,7 +427900,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 4,
+      "openPositions": 2,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,
@@ -451809,28 +451809,28 @@
       "tape30d": 4878.8,
       "ageDays": 333,
       "graded": {
-        "n": 137,
+        "n": 138,
         "w": 103,
-        "l": 32,
+        "l": 33,
         "roi": null,
-        "profit": 3316.03,
+        "profit": 3544.82,
         "sample": "positions"
       },
       "gradedAll": {
-        "n": 137,
+        "n": 138,
         "w": 103,
-        "l": 32,
+        "l": 33,
         "roi": null,
-        "profit": 3316.03,
+        "profit": 3544.82,
         "sample": "positions"
       },
       "sports": {
         "NBA": {
-          "n": 24,
-          "w": 24,
+          "n": 25,
+          "w": 25,
           "l": 0,
-          "roi": 24.8,
-          "profit": 2233.98
+          "roi": 22.9,
+          "profit": 2481.31
         },
         "NCAAB": {
           "n": 14,
@@ -451876,16 +451876,16 @@
         }
       },
       "bestAt": "NBA",
-      "recordLine": "chuckles254 \u00b7 103-32 \u00b7 Best at NBA \u00b7 +$2.47k all",
+      "recordLine": "chuckles254 \u00b7 103-33 \u00b7 Best at NBA \u00b7 +$2.47k all",
       "addedAt": "2026-12-02",
       "form20": {
         "n": 20,
         "w": 16,
         "l": 4,
-        "pnl": 1444.85,
-        "dots": "WLWLWWWLWWLWWWWWWWWW"
+        "pnl": 1756.3,
+        "dots": "LWLWWWLWWLWWWWWWWWWW"
       },
-      "closedPnl30": 3248.34,
+      "closedPnl30": 3477.13,
       "hedge": {
         "events": 136,
         "ladder": 0,
@@ -451895,7 +451895,7 @@
       "followingPicks": [],
       "positionsVisible": true,
       "postsVisible": false,
-      "openPositions": 1,
+      "openPositions": 0,
       "pickSource": "positions",
       "lastChecked": 1796263658,
       "pickCount": 0,

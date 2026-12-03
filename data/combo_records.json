@@ -350,7 +350,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "whig",
-      "ts": 1796221838,
+      "ts": 1796268760,
       "boost": false
     },
     "jakem12": {
@@ -1255,7 +1255,7 @@
       "l": 4,
       "pnl": -45.82,
       "name": "lay.pipe",
-      "ts": 1796221838,
+      "ts": 1796268760,
       "boost": false
     },
     "emji.emji": {
@@ -3063,6 +3063,6 @@
     }
   },
   "minN": 30,
-  "updatedTs": 1796268161,
+  "updatedTs": 1796268760,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }

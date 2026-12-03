@@ -1,7 +1,7 @@
 {
   "startedAt": "Fri Nov 20 \u00b7 7:26 PM PT",
   "startedTs": 1795231577,
-  "updatedAt": "Wed Dec 2 \u00b7 7:22 PM PT",
+  "updatedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
   "picks": [
     {
       "id": "BWmarkets|KXNCAAFTOTAL-26NOV20UTEPAFA-50|Yes",
@@ -11150,9 +11150,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 7:02 PM PT",
       "recordedTs": 1796266961,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "loss",
+      "result": "no",
+      "settledAt": "Wed Dec 2 \u00b7 7:32 PM PT"
     },
     {
       "id": "PrettyFlacko42|KXNBAGAME-26DEC02NYKMIL-MIL|Yes",
@@ -11171,9 +11171,9 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 7:02 PM PT",
       "recordedTs": 1796266961,
-      "status": "open",
-      "result": null,
-      "settledAt": null
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 7:32 PM PT"
     },
     {
       "id": "chuckles254|KXNBAGAME-26DEC02INDATL-IND|Yes",
@@ -11192,6 +11192,48 @@
       "bt": "Moneyline",
       "recordedAt": "Wed Dec 2 \u00b7 7:02 PM PT",
       "recordedTs": 1796266961,
+      "status": "win",
+      "result": "yes",
+      "settledAt": "Wed Dec 2 \u00b7 7:32 PM PT"
+    },
+    {
+      "id": "reluctant.fox5394|KXDIMAYORGAME-26DEC02CANSFE-CAN|Yes",
+      "nickname": "reluctant.fox5394",
+      "ticker": "KXDIMAYORGAME-26DEC02CANSFE-CAN",
+      "eventTicker": "KXDIMAYORGAME-26DEC02CANSFE",
+      "game": "Atletico Nacional vs Independ. Santa Fe",
+      "backing": "Atletico Nacional",
+      "yesNo": "Yes",
+      "entry": 0.7405,
+      "price": 0.05,
+      "cost": 3407.89,
+      "contracts": 4602.0,
+      "startTs": 1796272200,
+      "league": "Sports",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
+      "recordedTs": 1796268760,
+      "status": "open",
+      "result": null,
+      "settledAt": null
+    },
+    {
+      "id": "reluctant.fox5394|KXDIMAYORGAME-26DEC02CANSFE-TIE|No",
+      "nickname": "reluctant.fox5394",
+      "ticker": "KXDIMAYORGAME-26DEC02CANSFE-TIE",
+      "eventTicker": "KXDIMAYORGAME-26DEC02CANSFE",
+      "game": "Atletico Nacional vs Independ. Santa Fe",
+      "backing": "Tie",
+      "yesNo": "No",
+      "entry": 0.9,
+      "price": 0.1,
+      "cost": 3857.4,
+      "contracts": 4286.0,
+      "startTs": 1796272200,
+      "league": "Sports",
+      "bt": "Moneyline",
+      "recordedAt": "Wed Dec 2 \u00b7 7:32 PM PT",
+      "recordedTs": 1796268760,
       "status": "open",
       "result": null,
       "settledAt": null

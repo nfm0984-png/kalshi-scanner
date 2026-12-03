@@ -4312,7 +4312,33 @@
       "game": "Kansas City vs Los Angeles R: Spread",
       "label": "Kansas City wins by over 2.5 points",
       "league": "NFL"
+    },
+    "reluctant.fox5394|KXDIMAYORGAME-26DEC02CANSFE-CAN|Yes": {
+      "capper": "reluctant.fox5394",
+      "ticker": "KXDIMAYORGAME-26DEC02CANSFE-CAN",
+      "side": "Yes",
+      "price": 0.05,
+      "startTs": 1796272200,
+      "firstTs": 1796268760,
+      "combo": false,
+      "status": "open",
+      "game": "Atletico Nacional vs Independ. Santa Fe",
+      "label": "Atletico Nacional",
+      "league": "Sports"
+    },
+    "reluctant.fox5394|KXDIMAYORGAME-26DEC02CANSFE-TIE|No": {
+      "capper": "reluctant.fox5394",
+      "ticker": "KXDIMAYORGAME-26DEC02CANSFE-TIE",
+      "side": "No",
+      "price": 0.1,
+      "startTs": 1796272200,
+      "firstTs": 1796268760,
+      "combo": false,
+      "status": "open",
+      "game": "Atletico Nacional vs Independ. Santa Fe",
+      "label": "Tie",
+      "league": "Sports"
     }
   },
-  "updatedTs": 1796268161
+  "updatedTs": 1796268760
 }
