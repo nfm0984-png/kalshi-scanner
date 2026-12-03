@@ -387,7 +387,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "lebronthanos",
-      "ts": 1796314295,
+      "ts": 1796311884,
       "boost": false
     },
     "d.palombo": {
@@ -554,7 +554,7 @@
       "l": 32,
       "pnl": 0.4,
       "name": "beaudane",
-      "ts": 1796229108,
+      "ts": 1796311884,
       "boost": true
     },
     "absolute.turtle7508": {
@@ -984,7 +984,7 @@
       "l": 0,
       "pnl": 0.0,
       "name": "dry.elk1499",
-      "ts": 1796314295,
+      "ts": 1796311884,
       "boost": false
     },
     "eatingworms": {
@@ -993,7 +993,7 @@
       "l": 1,
       "pnl": 42.4,
       "name": "Eatingworms",
-      "ts": 1796229108,
+      "ts": 1796311884,
       "boost": false
     },
     "due.clay": {
@@ -3298,9 +3298,81 @@
       "name": "BLESSEDCHAZZ",
       "ts": 1796309014,
       "boost": false
+    },
+    "munda": {
+      "n": 27,
+      "w": 8,
+      "l": 19,
+      "pnl": -268.83,
+      "name": "munda",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "bug.print": {
+      "n": 5,
+      "w": 0,
+      "l": 5,
+      "pnl": -126.01,
+      "name": "bug.print",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "ratherdapper": {
+      "n": 3,
+      "w": 0,
+      "l": 3,
+      "pnl": -31.95,
+      "name": "RatherDapper",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "j21303": {
+      "n": 2,
+      "w": 1,
+      "l": 1,
+      "pnl": -2.19,
+      "name": "j21303",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "scrumdown.99": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "pnl": 0.87,
+      "name": "scrumdown.99",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "wellinba": {
+      "n": 1,
+      "w": 0,
+      "l": 1,
+      "pnl": -31.12,
+      "name": "wellinba",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "zb.chic0": {
+      "n": 4,
+      "w": 2,
+      "l": 2,
+      "pnl": -15.28,
+      "name": "zb.chic0",
+      "ts": 1796311884,
+      "boost": false
+    },
+    "puzofan": {
+      "n": 1,
+      "w": 1,
+      "l": 0,
+      "pnl": 25.23,
+      "name": "puzofan",
+      "ts": 1796311884,
+      "boost": false
     }
   },
   "minN": 30,
-  "updatedTs": 1796314295,
+  "updatedTs": 1796311884,
   "note": "Each capper's settled Kalshi combo record from public closed holdings (W/L by realized P&L). Combo boost only when 30+ settled combos and combo P&L is positive."
 }
